@@ -156,14 +156,14 @@ for sh in SHOTS:
     if "from" in sh and sh["from"] not in done:
         print(f'skip {sh["id"]}: source {sh["from"]} failed', flush=True); continue
     src = done[sh["from"]] if "from" in sh else REFS[sh["ref"]]
-    prompt = f'{sh["prompt"]}. {CFG["style"]}'
+    prompt = f'{sh["prompt"]}. {sh.get("style", CFG["style"])}'
     for v in range(CFG.get("variants", 1)):
         t = time.time()
         try:
             for i in range(NG): torch.cuda.empty_cache()
             NANS[0] = 0
             img = pipe(image=[src], prompt=prompt, height=CFG.get("height", 576), width=CFG.get("width", 1024), negative_prompt=sh.get("negative", CFG["negative"]), true_cfg_scale=cfg_scale,
-                       num_inference_steps=steps, generator=torch.Generator("cpu").manual_seed(CFG["seed"] + v * 7919)).images[0]
+                       num_inference_steps=steps, generator=torch.Generator("cpu").manual_seed(sh.get("seed", CFG["seed"]) + v * 7919)).images[0]
         except Exception:
             traceback.print_exc(); print("mem", [f"{torch.cuda.memory_allocated(i)/1e9:.1f}GB" for i in range(NG)], flush=True); continue
         dt = time.time() - t; times.append(dt)

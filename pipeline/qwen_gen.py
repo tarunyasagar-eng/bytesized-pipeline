@@ -2,7 +2,7 @@
 usage: python pipeline/qwen_gen.py projects/<name>/qshots.json [--variants 1] [--slug bytesized-qwen-edit] [--dtype bf16|fp16|mixed]
 qshots.json: [{"id":"s01","ref":"byte","prompt":"..."}, {"id":"s02","from":"s01","prompt":"same scene, ..."}]
 Cast sheets are cast/<name>_ref.png."""
-import json, os, sys, time, shutil, base64, argparse
+import re, json, os, sys, time, shutil, base64, argparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_scenes import kaggle, OWNER, ROOT
 
@@ -16,6 +16,9 @@ NEG = ("photorealistic, 3d render, text, watermark, extra limbs, deformed hands,
        "duplicate characters, identical twins, cloned people, faceless, blank face, missing eyes, missing mouth, "
        "crowd of people, background people, realistic people in background, letters, words, garbled text, signature, caption")
 
+STYLE_EMPTY = ("2D cartoon illustration, clean thin black outlines, soft cel shading, warm muted natural colors. "
+               "A scene of objects and scenery only. No writing or letters anywhere, coins and notes have plain simple designs")
+NEG_EMPTY = ", person, people, man, woman, child, stickman, character, figure, crowd, face, head, silhouette"
 POSE_STYLE = ("clean flat 2D cartoon character art, thin black outlines, flat colors, the whole body visible from head to feet, "
               "centered, plain pure white background, no scenery, no floor, no shadow, no text. Keep the character's design exactly as in "
               "the reference: plain round white head, dot eyes, same clothes and colors")
@@ -28,16 +31,35 @@ def main():
     ap.add_argument("--no-lightning", action="store_true")
     ap.add_argument("--debug-nan", action="store_true")
     ap.add_argument("--attach", action="store_true", help="don't push; just poll and download an existing run")
+    ap.add_argument("--dry", action="store_true", help="print the final prompts and exit")
     ap.add_argument("--pose", action="store_true", help="pose-library mode: 768x768 cut-out character on plain white")
     a = ap.parse_args()
     shots = json.load(open(a.shots))
     cast = {s["ref"] for s in shots if "ref" in s}
     refs = {c: base64.b64encode(open(os.path.join(ROOT, "cast", f"{c}_ref.png"), "rb").read()).decode() for c in cast}
+    by_id = {sh["id"]: sh for sh in shots}
     for sh in shots:
+        root = sh
+        while "from" in root and root["from"] in by_id: root = by_id[root["from"]]
+        if root.get("ref") == "blank":
+            # empty scenes: the character sentence in STYLE and the word "people" both invite figures, so drop them
+            if "from" not in sh:
+                sh["prompt"] = re.sub(r",?\s*no (other )?people( visible)?", "", sh["prompt"]) + ", an empty scene showing only objects and scenery"
+            sh["style"] = STYLE_EMPTY; sh["negative"] = NEG + NEG_EMPTY
+            continue
         if "from" not in sh and not any(w in sh["prompt"].lower() for w in ("crowd", "tiny distant", "figures")):
-            sh["prompt"] += ", the background is empty with no other people"
-        if sh.get("ref") in ("stick1", "blank", "stick") and "orange cap" not in sh["prompt"]:
+            sh["prompt"] += ", nothing else in the background"
+        if root.get("ref") == "byte1" and "from" not in sh:
+            # "the only stickman in an orange cap" implied other stickmen; say Byte is alone unless the line names others
+            sh["prompt"] = sh["prompt"].replace("Byte (the only stickman in an orange cap and teal hoodie)", "Byte, a stickman in an orange cap and teal hoodie,")
+            if not re.search(r"\b(stickm[ae]n|seller|cook|chef|king|waiter|friend|someone)\b", sh["prompt"].split("hoodie,", 1)[-1], re.I):
+                sh["prompt"] += ". Byte is the only character in the whole picture, exactly one Byte"
+                sh["negative"] = NEG + ", second character, other people, background people, two Bytes, twin, duplicate character"
+        elif root.get("ref") in ("stick1", "stick") and "orange cap" not in sh["prompt"]:
             sh["negative"] = NEG + ", orange cap, orange baseball cap, teal hoodie, hoodie, beard, moustache, nose"
+    if a.dry:
+        for sh in shots: print(sh["id"], "|", sh["prompt"], "| NEG+" if sh.get("negative") else "", "| EMPTY" if sh.get("style") else "")
+        return
     cfg = dict(style=STYLE, negative=NEG, variants=a.variants, seed=1234, steps=28, true_cfg=4.0, dtype=a.dtype,
                lightning=not a.no_lightning, gguf_repo="QuantStack/Qwen-Image-Edit-2509-GGUF", gguf_quant=a.quant, debug_nan=a.debug_nan)
     if a.pose:
