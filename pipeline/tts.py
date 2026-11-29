@@ -97,6 +97,15 @@ async def main_expressive(a, S, voice):
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.concatenate(out).astype(np.int16).tobytes())
     json.dump({"seg_t": seg_t, "words": allw, "total": t}, open(os.path.join(a.project, "words.json"), "w"))
     print(f"{len(S['segments'])} segments, {len(allw)} words, {t/60:.2f} min (expressive, {voice}); every line verified")
+def kokoro_speed(txt):
+    """dynamic pacing: explanations move quickly, the moments that matter slow down"""
+    n = len(txt.split())
+    if txt.endswith("?"): return 1.04                     # questions: give the viewer a second
+    if n <= 4: return 0.95                                # punchlines / beats: slow, land them
+    if txt.endswith("..."): return 1.0                    # suspense
+    if HOOK.search(txt): return 1.10                      # hooks: energetic but clear
+    if re.search(r"\b(hundred|thousand|million|billion|trillion|percent|kilograms|tonnes)\b", txt, re.I): return 1.08   # numbers: clarity
+    return 1.22 if n >= 14 else 1.16 if n >= 8 else 1.10  # explanation: keep it moving
 def main_kokoro(a, S, voice):
     """offline Kokoro-82M (Apache-2.0) voice: no network, so no truncated or repeated clips. Same pieces/pauses as --expressive.
     Kokoro gives no word timings, so caption timing spreads each sentence's words over its trimmed audio by syllable weight."""
@@ -108,13 +117,13 @@ def main_kokoro(a, S, voice):
         if seg.get("ch") and i > 0: out.append(np.zeros(int(SR * 0.45), np.float32)); t += 0.45
         seg_t.append(round(t, 3)); ps = pieces(seg["text"])
         for j, (txt, rate, pitch, vol, pause) in enumerate(ps):
-            y, sr = k.create(txt, voice=voice, speed=1.0 + int(rate.strip("%+") or 0) * (1 if "+" in rate or rate[0].isdigit() else -1) / 100, lang="en-us")
+            y, sr = k.create(txt, voice=voice, speed=kokoro_speed(txt), lang="en-us")
             y = np.interp(np.arange(0, len(y), sr / SR), np.arange(len(y)), y).astype(np.float32) * 32767
             loud = np.where(np.abs(y) > 0.02 * np.abs(y).max())[0]
             if len(loud) == 0: raise SystemExit(f"silent clip at segment {i}: {txt!r}")
             clip = y[max(0, loud[0] - int(0.03 * SR)):loud[-1] + int(0.08 * SR)].copy()
             n_words = len(txt.split()); dur = len(clip) / SR
-            if n_words >= 4 and not (1.2 <= n_words / dur <= 5.5): raise SystemExit(f"implausible pace at segment {i}: {txt!r}")
+            if n_words >= 4 and not (1.2 <= n_words / dur <= 6.0): raise SystemExit(f"implausible pace at segment {i}: {txt!r}")
             rms = np.sqrt(np.mean(clip ** 2)) + 1e-6; clip = np.clip(clip * min(4.0, 3200 / rms) * (1.08 if vol != "+0%" else 1.0), -32000, 32000)
             f = int(SR * 0.01); clip[:f] *= np.linspace(0, 1, f); clip[-f:] *= np.linspace(1, 0, f)
             toks = txt.split(); wts = [max(1, len(re.findall(r"[aeiouy]+", w.lower()))) + 0.3 for w in toks]; c = 0.0; tot = sum(wts)
