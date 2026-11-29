@@ -1,0 +1,248 @@
+[
+{
+"id": "n027_0",
+"prompt": "aerial view of an ancient walled mud-brick city beside a wide river, fields of barley around it, golden light, no close-up people",
+"seg": 27,
+"ref": "stick1"
+},
+{
+"id": "n027_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 27,
+"from": "n027_0"
+},
+{
+"id": "n028_0",
+"prompt": "a stickman scribe with dot eyes and a small mouth in a white wrap and headband pressing marks into a clay tablet with a reed stick, temple interior, oil lamp",
+"seg": 28,
+"ref": "stick1"
+},
+{
+"id": "n028_1",
+"prompt": "same scene and camera, the scribe proudly holds up the finished tablet",
+"seg": 28,
+"from": "n028_0"
+},
+{
+"id": "n029_0",
+"prompt": "close-up of an ancient clay tablet covered in neat wedge-shaped marks on a wooden table, warm lamp light, no people",
+"seg": 29,
+"ref": "blank"
+},
+{
+"id": "n029_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding a long paper shop receipt next to a clay tablet, grinning at the viewer, plain warm background",
+"seg": 29,
+"ref": "byte1"
+},
+{
+"id": "n030_0",
+"prompt": "a stickman merchant with dot eyes and a small mouth in a striped robe weighing small pieces of silver on a balance scale next to sacks of barley, market stall",
+"seg": 30,
+"ref": "stick1"
+},
+{
+"id": "n031_0",
+"prompt": "close-up of a bronze balance scale with a small pile of silver on one side and a stone weight on the other, plain warm background, no people",
+"seg": 31,
+"ref": "blank"
+},
+{
+"id": "n032_0",
+"prompt": "a huge teetering stack of clay tablets piled up to the ceiling of a mud-brick storeroom, dramatic light, no people",
+"seg": 32,
+"ref": "blank"
+},
+{
+"id": "n033_0",
+"prompt": "a sad stickman farmer with dot eyes and a small mouth in a straw hat standing in a dry cracked barley field with wilted crops, hot sun",
+"seg": 33,
+"ref": "stick1"
+},
+{
+"id": "n033_1",
+"prompt": "same scene, the farmer drops to his knees and holds his head in his hands",
+"seg": 33,
+"from": "n033_0"
+},
+{
+"id": "n034_0",
+"prompt": "a stickman king with dot eyes and a small mouth in a tall Mesopotamian crown standing on temple steps, raising both arms in a grand announcement",
+"seg": 34,
+"ref": "stick1"
+},
+{
+"id": "n034_1",
+"prompt": "clay tablets shattering into pieces on a stone floor, dust flying, dramatic, no people",
+"seg": 34,
+"ref": "blank"
+},
+{
+"id": "n035_0",
+"prompt": "a stickman farmer with dot eyes and a small mouth in a straw hat running happily into the open arms of a stickman mother with dot eyes and a small mouth in a long blue dress outside a mud-brick house, sunset",
+"seg": 35,
+"ref": "stick1"
+},
+{
+"id": "n035_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 35,
+"from": "n035_0"
+},
+{
+"id": "n036_0",
+"prompt": "a single clay tablet glowing softly on a stone pedestal in a dark museum, spotlight, no people",
+"seg": 36,
+"ref": "blank"
+},
+{
+"id": "n037_0",
+"prompt": "a wide tropical coastline with turquoise water, wooden boats on the sand and palm trees, no people",
+"seg": 37,
+"ref": "blank"
+},
+{
+"id": "n038_0",
+"prompt": "close-up of a pile of shiny white cowrie shells spilling out of a woven basket on sand, warm light, no people",
+"seg": 38,
+"ref": "blank"
+},
+{
+"id": "n039_0",
+"prompt": "a stickman trader with dot eyes and a small mouth in a colourful wrap holding a single cowrie shell up to his eye and inspecting it, beach market",
+"seg": 39,
+"ref": "stick1"
+},
+{
+"id": "n040_0",
+"prompt": "two stickmen with dot eyes and a small mouth at a harbour market, one in a blue wrap handing a string of cowrie shells to the other in an orange wrap who holds a basket of fish",
+"seg": 40,
+"ref": "stick1"
+},
+{
+"id": "n040_1",
+"prompt": "an old sailing ship with patched sails crossing a calm ocean at sunset, no people",
+"seg": 40,
+"ref": "blank"
+},
+{
+"id": "n041_0",
+"prompt": "a stickman scholar with dot eyes and a small mouth in a dark blue robe and black cap painting a large simple shell-shaped symbol on a paper scroll with a brush, Chinese study room",
+"seg": 41,
+"ref": "stick1"
+},
+{
+"id": "n041_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 41,
+"from": "n041_0"
+},
+{
+"id": "n042_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) raising his eyebrows with a 'wait for it' face, holding a cowrie shell, plain warm background",
+"seg": 42,
+"ref": "byte1"
+},
+{
+"id": "n043_0",
+"prompt": "aerial view of a small green tropical island surrounded by coral reef and deep blue ocean, no people",
+"seg": 43,
+"ref": "blank"
+},
+{
+"id": "n044_0",
+"prompt": "a giant round stone disc with a hole in the middle standing upright in a tropical village, a small stickman with dot eyes and a small mouth in a grass skirt standing beside it for scale, palm trees",
+"seg": 44,
+"ref": "stick1"
+},
+{
+"id": "n044_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 44,
+"from": "n044_0"
+},
+{
+"id": "n045_0",
+"prompt": "a giant stone disc sitting on one side of a huge balance scale outweighing a small red car on the other side, plain warm background, no people",
+"seg": 45,
+"ref": "blank"
+},
+{
+"id": "n046_0",
+"prompt": "a stickman with dot eyes and a small mouth in a grass skirt chiselling a big round stone disc in a rocky quarry",
+"seg": 46,
+"ref": "stick1"
+},
+{
+"id": "n046_1",
+"prompt": "a huge stone disc on a bamboo raft towed by an outrigger canoe with one stickman paddler with dot eyes and a small mouth, open blue ocean, big waves",
+"seg": 46,
+"ref": "stick1"
+},
+{
+"id": "n047_0",
+"prompt": "a stickman with dot eyes and a small mouth in a grass skirt pushing hard against a huge stone disc, straining, sweat drops, palm trees",
+"seg": 47,
+"ref": "stick1"
+},
+{
+"id": "n047_1",
+"prompt": "same scene, the stone hasn't moved and the stickman sits down exhausted",
+"seg": 47,
+"from": "n047_0"
+},
+{
+"id": "n048_0",
+"prompt": "two stickmen with dot eyes and a small mouth in grass skirts, one with a flower necklace, shaking hands in front of a big stone disc in a village clearing",
+"seg": 48,
+"ref": "stick1"
+},
+{
+"id": "n048_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 48,
+"from": "n048_0"
+},
+{
+"id": "n049_0",
+"prompt": "a huge stone disc slipping off a bamboo raft and sinking into stormy dark waves, dramatic, no people visible",
+"seg": 49,
+"ref": "blank"
+},
+{
+"id": "n049_1",
+"prompt": "a giant stone disc resting on the sandy sea floor with fish swimming around it, sunbeams through the water, no people",
+"seg": 49,
+"ref": "blank"
+},
+{
+"id": "n050_0",
+"prompt": "a stickman with dot eyes and a small mouth in a grass skirt and flower necklace proudly pointing out to sea from a beach, smiling",
+"seg": 50,
+"ref": "stick1"
+},
+{
+"id": "n050_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 50,
+"from": "n050_0"
+},
+{
+"id": "n051_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) staring out at the ocean from a beach with his hand on his chin, thoughtful",
+"seg": 51,
+"ref": "byte1"
+},
+{
+"id": "n052_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) tapping the side of his head and winking at the viewer, plain warm background",
+"seg": 52,
+"ref": "byte1"
+},
+{
+"id": "n052_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 52,
+"from": "n052_0"
+}
+]

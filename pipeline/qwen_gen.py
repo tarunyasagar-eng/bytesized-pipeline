@@ -14,7 +14,7 @@ STYLE = ("2D cartoon illustration, clean thin black outlines, soft cel shading, 
 NEG = ("photorealistic, 3d render, text, watermark, extra limbs, deformed hands, blurry, messy lines, gore, "
        "realistic human, human face, detailed face, nose, wrinkles, anime face, portrait of a person, old man face, "
        "duplicate characters, identical twins, cloned people, faceless, blank face, missing eyes, missing mouth, "
-       "crowd of people, background people, realistic people in background, letters, words, garbled text")
+       "crowd of people, background people, realistic people in background, letters, words, garbled text, signature, caption")
 
 POSE_STYLE = ("clean flat 2D cartoon character art, thin black outlines, flat colors, the whole body visible from head to feet, "
               "centered, plain pure white background, no scenery, no floor, no shadow, no text. Keep the character's design exactly as in "
@@ -34,6 +34,8 @@ def main():
     cast = {s["ref"] for s in shots if "ref" in s}
     refs = {c: base64.b64encode(open(os.path.join(ROOT, "cast", f"{c}_ref.png"), "rb").read()).decode() for c in cast}
     for sh in shots:
+        if "from" not in sh and not any(w in sh["prompt"].lower() for w in ("crowd", "tiny distant", "figures")):
+            sh["prompt"] += ", the background is empty with no other people"
         if sh.get("ref") in ("stick1", "blank", "stick") and "orange cap" not in sh["prompt"]:
             sh["negative"] = NEG + ", orange cap, orange baseball cap, teal hoodie, hoodie, beard, moustache, nose"
     cfg = dict(style=STYLE, negative=NEG, variants=a.variants, seed=1234, steps=28, true_cfg=4.0, dtype=a.dtype,
