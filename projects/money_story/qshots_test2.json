@@ -1,0 +1,32 @@
+[
+{
+"id": "t000_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) walking through the door of a cosy retro burger diner, hungry face, hand on his stomach, warm lights",
+"seg": 0,
+"ref": "byte1"
+},
+{
+"id": "t001_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) sitting at the diner counter, a giant double cheeseburger on a plate in front of him, excited sparkly eyes",
+"seg": 1,
+"ref": "byte1"
+},
+{
+"id": "t003_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) pulling his empty hoodie pockets inside out, a single moth flying out, diner background",
+"seg": 3,
+"ref": "byte1"
+},
+{
+"id": "t008_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding a green banknote up to the light, squinting at it suspiciously, plain warm background",
+"seg": 8,
+"ref": "byte1"
+},
+{
+"id": "t004_0",
+"prompt": "a stickman cook with dot eyes and a small mouth in a white chef hat and apron leaning over a diner counter, pointing and grinning cheekily",
+"seg": 4,
+"ref": "stick1"
+}
+]
