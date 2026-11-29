@@ -42,6 +42,8 @@ for i, seg in enumerate(S["segments"]):
 # number callouts: big pop-in text for key figures (per project)
 CALL = json.load(open(P("callouts.json"))) if os.path.exists(P("callouts.json")) else []
 for i, seg in enumerate(S["segments"]):
+    first = [im for sid in by_seg.get(i, []) for im in picks.get(sid, [])][:1]
+    if first and first[0].startswith("d"): continue   # diagram cards already show the number; no duplicate callout
     for pat, txt in CALL:
         if re.search(pat, seg["text"], re.I):
             overlays.append({"type": "tag", "text": txt, "at": seg_t[i] + 0.3, "until": seg_t[i + 1] - 0.1, "x": 960, "y": 760, "size": 120})
