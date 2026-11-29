@@ -3,7 +3,7 @@ Writes vo.wav + words.json (word timings, segment start times).
 usage: python pipeline/tts.py projects/<name> [--voice en-US-BrianNeural] [--expressive]
 --expressive: each sentence is voiced on its own with its own energy (questions lift, short punchlines land slower,
 hook lines push faster), with natural beats between sentences, a longer breath before each chapter, and level-matched clips."""
-import argparse, asyncio, json, os, re, subprocess, wave
+import argparse, asyncio, hashlib, json, os, re, subprocess, wave
 import numpy as np, edge_tts
 SR = 48000
 async def synth(text, voice, rate, pitch):
@@ -32,7 +32,13 @@ def pieces(text):
         elif p.endswith("..."): pause = 0.5                             # suspense beat
         if n <= 4 and not p.endswith("?"): rate, pitch, pause = 2, 7, max(pause, 0.38)   # punchline: slower, lands
         out.append((p, f"{rate:+d}%", f"{pitch:+d}Hz", f"{vol:+d}%", pause))
-    return out
+    merged = []                                  # the service rejects some one-word inputs ("Fish."): voice runs of them together
+    for p in out:
+        if merged and len(p[0].split()) == 1 and len(merged[-1][0].split()) <= 3 and merged[-1][0].count(".") == len(merged[-1][0].split()):
+            q = merged[-1]; merged[-1] = (q[0] + " " + p[0], q[1], q[2], q[3], p[4])
+        else:
+            merged.append(p)
+    return merged
 def norm_words(text):
     return [w for w in (re.sub(r"[^a-z0-9']", "", x.lower().replace("’", "'")).strip("'") for x in re.split(r"[\s\-—]+", text)) if w]
 def words_match(text, ws):
@@ -54,15 +60,21 @@ async def main_expressive(a, S, voice):
         ps = pieces(seg["text"])
         for k, (txt, rate, pitch, vol, pause) in enumerate(ps):
             y = ws = None
-            for attempt in range(8):                                   # never reuse a previous clip: verify every take
+            key = hashlib.sha1(json.dumps([txt, voice, rate, pitch, vol]).encode()).hexdigest()[:16]
+            cdir = os.path.join(a.project, "tts_cache"); os.makedirs(cdir, exist_ok=True); cf = os.path.join(cdir, key)
+            if os.path.exists(cf + ".json"):
+                y = np.fromfile(cf + ".f32", np.float32); ws = json.load(open(cf + ".json"))
+            for attempt in range(0 if ws else 8):                                   # never reuse a previous clip: verify every take
                 try:
-                    yy, ww = await synth_x(txt, voice, rate, pitch, vol)
+                    plain = attempt >= 5                                   # last resort: default prosody
+                    yy, ww = await synth_x(txt, voice, "+8%" if plain else rate, "+0Hz" if plain else pitch, "+0%" if plain else vol)
                     if ww and words_match(txt, ww): y, ws = yy, ww; break
                     print(f"  seg {i} take {attempt + 1}: spoken words don't match the text, retrying", flush=True)
                 except Exception as e:
                     print(f"  seg {i} take {attempt + 1}: {e}", flush=True)
                 await asyncio.sleep(min(30, 2 * 2 ** attempt))         # back off: the free service throttles bursts
             if ws is None: raise SystemExit(f"TTS failed for segment {i}: {txt!r} (nothing written)")
+            if not os.path.exists(cf + ".json"): y.astype(np.float32).tofile(cf + ".f32"); json.dump(ws, open(cf + ".json", "w"))
             await asyncio.sleep(0.4)                                   # gentle pacing between requests
             st = max(0.0, ws[0]["t"] - 0.04); en = min(len(y) / SR, ws[-1]["t"] + ws[-1]["d"] + 0.12)
             clip = y[int(st * SR):int(en * SR)].copy()
