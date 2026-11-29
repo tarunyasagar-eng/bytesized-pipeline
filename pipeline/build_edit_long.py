@@ -11,6 +11,10 @@ ap.add_argument("--scene-dir", default="scenes_long"); a = ap.parse_args()
 proj = a.proj; P = lambda f: os.path.join(proj, f)
 S = json.load(open(P("script.json"))); Wd = json.load(open(P("words.json")))
 picks = json.load(open(P("picks.json")))
+# safety: the voiceover must say every script line exactly once, in order (catches repeated/missing TTS clips)
+_n = lambda t: [w for w in (re.sub(r"[^a-z0-9']", "", x.lower().replace("\u2019", "'")).strip("'") for x in re.split(r"[\s\-\u2014]+", t)) if w]
+_bad = [i for i, seg in enumerate(S["segments"]) if _n(seg["text"]) != _n(" ".join(w["w"] for w in Wd["words"] if w.get("seg") == i))]
+if _bad: sys.exit(f"voiceover does not match the script in segments {_bad}; re-run tts.py")
 seg_t = Wd["seg_t"] + [Wd["total"] + 0.5]
 by_seg = {}
 if os.path.exists(P("shots.json")):

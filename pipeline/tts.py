@@ -33,6 +33,10 @@ def pieces(text):
         if n <= 4 and not p.endswith("?"): rate, pitch, pause = 2, 7, max(pause, 0.38)   # punchline: slower, lands
         out.append((p, f"{rate:+d}%", f"{pitch:+d}Hz", f"{vol:+d}%", pause))
     return out
+def norm_words(text):
+    return [w for w in (re.sub(r"[^a-z0-9']", "", x.lower().replace("’", "'")).strip("'") for x in re.split(r"[\s\-—]+", text)) if w]
+def words_match(text, ws):
+    return norm_words(text) == norm_words(" ".join(w["w"] for w in ws))
 async def synth_x(text, voice, rate, pitch, vol):
     c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, volume=vol, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))
     audio = b""; words = []
@@ -49,13 +53,17 @@ async def main_expressive(a, S, voice):
         seg_t.append(round(t, 3))
         ps = pieces(seg["text"])
         for k, (txt, rate, pitch, vol, pause) in enumerate(ps):
-            for attempt in range(4):
+            y = ws = None
+            for attempt in range(8):                                   # never reuse a previous clip: verify every take
                 try:
-                    y, ws = await synth_x(txt, voice, rate, pitch, vol)
-                    if ws: break
+                    yy, ww = await synth_x(txt, voice, rate, pitch, vol)
+                    if ww and words_match(txt, ww): y, ws = yy, ww; break
+                    print(f"  seg {i} take {attempt + 1}: spoken words don't match the text, retrying", flush=True)
                 except Exception as e:
-                    print("retry", i, e)
-                await asyncio.sleep(2)
+                    print(f"  seg {i} take {attempt + 1}: {e}", flush=True)
+                await asyncio.sleep(min(30, 2 * 2 ** attempt))         # back off: the free service throttles bursts
+            if ws is None: raise SystemExit(f"TTS failed for segment {i}: {txt!r} (nothing written)")
+            await asyncio.sleep(0.4)                                   # gentle pacing between requests
             st = max(0.0, ws[0]["t"] - 0.04); en = min(len(y) / SR, ws[-1]["t"] + ws[-1]["d"] + 0.12)
             clip = y[int(st * SR):int(en * SR)].copy()
             rms = np.sqrt(np.mean(clip ** 2)) + 1e-6; clip *= min(3.0, 3200 / rms) * (1.08 if vol != "+0%" else 1.0)
@@ -64,10 +72,13 @@ async def main_expressive(a, S, voice):
             allw += [{"t": round(t + w["t"] - st, 3), "d": round(w["d"], 3), "w": w["w"], "seg": i} for w in ws]
             gap = pause if k < len(ps) - 1 else max(pause, seg.get("pause", 0.3))
             out += [clip, np.zeros(int(SR * gap), np.float32)]; t += len(clip) / SR + gap
+    for i, seg in enumerate(S["segments"]):                            # final check: every line spoken once, in order
+        if norm_words(seg["text"]) != norm_words(" ".join(w["w"] for w in allw if w["seg"] == i)):
+            raise SystemExit(f"voiceover check failed at segment {i}; nothing written")
     with wave.open(os.path.join(a.project, "vo.wav"), "wb") as f:
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.concatenate(out).astype(np.int16).tobytes())
     json.dump({"seg_t": seg_t, "words": allw, "total": t}, open(os.path.join(a.project, "words.json"), "w"))
-    print(f"{len(S['segments'])} segments, {len(allw)} words, {t/60:.2f} min (expressive, {voice})")
+    print(f"{len(S['segments'])} segments, {len(allw)} words, {t/60:.2f} min (expressive, {voice}); every line verified")
 async def main():
     ap = argparse.ArgumentParser(); ap.add_argument("project"); ap.add_argument("--voice")
     ap.add_argument("--rate", default="+9%"); ap.add_argument("--pitch", default="+2Hz")
