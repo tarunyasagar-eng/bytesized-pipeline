@@ -44,3 +44,17 @@ After the weekly Kaggle GPU quota resets (Saturday 00:00 UTC). Budget: at most a
 - **Decision:** stay on Qwen for characters and build the Byte pose library with Qwen.
 - **Next idea to test:** the fast model for **empty backgrounds only** (no characters), which the pose-library compositing needs.
   A Byte-heavy dataset (pose library frames) could fix the character for a second LoRA run later.
+
+## Retrain v2 plan (agreed 2026-11-29, runs after the 5 Dec GPU reset)
+- **Owner's dataset:** `tarunyasagar/quill-daily-v3-training-dataset` (private, 100 images with .txt captions).
+  The owner confirmed these images are their own generations (made with Antigravity's local 2D illustrator sub-agent),
+  so they can be used for training. High-quality stickman style: round white heads, dot eyes, clean outlines.
+- **Why the first run failed:** the 142 training frames came from the clock video, which had cloned, broken and
+  human-faced characters. The model learned those mistakes. Byte had too few clean examples.
+- **New mix:**
+  - The 100 owner images for style, with their captions rewritten to our style tag instead of "quill_daily style".
+  - The 46 pose-library cut-outs plus every Byte frame that passed review, all captioned with a trigger word `bytesz`.
+  - Only clean, reviewed frames from the money video. Nothing that failed review.
+- **Same settings and gate:** SDXL base + Lightning, rank 32, plus a Byte-specific gate (on-model cap and hoodie,
+  exactly one Byte, no clones). It goes into production only if it passes side by side against Qwen.
+- **Budget:** about 1 h of GPU for training and the gate.
