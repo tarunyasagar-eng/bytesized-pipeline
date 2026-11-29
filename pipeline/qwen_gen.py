@@ -35,7 +35,7 @@ def main():
     refs = {c: base64.b64encode(open(os.path.join(ROOT, "cast", f"{c}_ref.png"), "rb").read()).decode() for c in cast}
     for sh in shots:
         if sh.get("ref") in ("stick1", "blank", "stick") and "orange cap" not in sh["prompt"]:
-            sh["prompt"] += ". Nobody wears an orange cap or a teal hoodie"
+            sh["negative"] = NEG + ", orange cap, orange baseball cap, teal hoodie, hoodie, beard, moustache, nose"
     cfg = dict(style=STYLE, negative=NEG, variants=a.variants, seed=1234, steps=28, true_cfg=4.0, dtype=a.dtype,
                lightning=not a.no_lightning, gguf_repo="QuantStack/Qwen-Image-Edit-2509-GGUF", gguf_quant=a.quant, debug_nan=a.debug_nan)
     if a.pose:

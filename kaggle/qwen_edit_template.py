@@ -162,7 +162,7 @@ for sh in SHOTS:
         try:
             for i in range(NG): torch.cuda.empty_cache()
             NANS[0] = 0
-            img = pipe(image=[src], prompt=prompt, height=CFG.get("height", 576), width=CFG.get("width", 1024), negative_prompt=CFG["negative"], true_cfg_scale=cfg_scale,
+            img = pipe(image=[src], prompt=prompt, height=CFG.get("height", 576), width=CFG.get("width", 1024), negative_prompt=sh.get("negative", CFG["negative"]), true_cfg_scale=cfg_scale,
                        num_inference_steps=steps, generator=torch.Generator("cpu").manual_seed(CFG["seed"] + v * 7919)).images[0]
         except Exception:
             traceback.print_exc(); print("mem", [f"{torch.cuda.memory_allocated(i)/1e9:.1f}GB" for i in range(NG)], flush=True); continue
