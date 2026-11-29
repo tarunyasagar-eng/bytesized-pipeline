@@ -6,6 +6,14 @@
   - During curation, **reject any image with a human-style face** (e.g. clock_story c041, d057, d058, d062, d063, d064 would fail).
 - Recurring cast from `characters.json` (Byte, Nova, Boss, Gramps); keep continuity.
 - White captions. Energetic voice. Long-form gets the longer description format with chapters and sources.
+- **Voice and music (owner-approved, money video, 2026-11-29):**
+  - Voiceover: offline Kokoro voice Michael, generated with `tts.py --engine kokoro --voice am_michael`.
+    Never use the edge voice through this environment's proxy: WebSockets get cut off, which repeated and dropped lines.
+  - Dynamic pacing (`kokoro_speed`): explanations fast; questions, punchlines and "..." beats slow; a breath before chapters.
+  - Add short re-hook lines at chapter ends.
+  - Music: `music_explainer.py --style groove` (original synthesis).
+  - Mix: `music_volume` 0.075, `vo_volume` 1.15 (set in `build_edit_long.py`). The owner does not like the synthwave bed.
+  - Every voiceover must pass the script-vs-spoken-words check. `build_edit_long.py` refuses to build if it doesn't.
 - **Narration style (owner):**
   - Talk to the viewer in the second person ("Imagine you walk into..."). Make the first 30 seconds a hook with open questions
     and a teaser of the weirdest payoffs.

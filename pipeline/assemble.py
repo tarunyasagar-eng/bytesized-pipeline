@@ -16,6 +16,7 @@ E = json.load(open(P("edit.json")))
 W, H = (1920, 1080) if E.get("format") == "long" else (1080, 1920)
 CAPTIONS = E.get("captions", True)
 MUSIC_VOL = E.get("music_volume", 0.15)
+VO_VOL = E.get("vo_volume", 1.0)
 CAP = dict(y=1225, size=118, max_w=960, words=3, highlight=True, pop=True, stroke=24)
 CAP.update(E.get("caption_style", {}))
 D = json.load(open(P("words.json")))
@@ -295,7 +296,7 @@ if __name__ == "__main__":
     SFX_VOL = E.get("sfx_volume", 1.1)   # reaction voices play at full level; the other effects are scaled per event
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-i", P("vo.wav"), "-i", P("music.wav"), "-i", P("sfx.wav"), "-filter_complex",
-                           f"[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,apad=pad_dur=1[vo];[2:a]volume={MUSIC_VOL}[mu];[3:a]volume={SFX_VOL}[fx];"
+                           f"[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,volume={VO_VOL},apad=pad_dur=1[vo];[2:a]volume={MUSIC_VOL}[mu];[3:a]volume={SFX_VOL}[fx];"
                            "[vo][mu][fx]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]",
                            "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)

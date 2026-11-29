@@ -53,7 +53,7 @@ for i, seg in enumerate(S["segments"]):
             overlays.append({"type": "tag", "text": txt, "at": seg_t[i] + 0.3, "until": seg_t[i + 1] - 0.1, "x": 960, "y": 760, "size": 120})
             break
 E0 = {"format": "long", "captions": True,
-      "caption_style": {"y": 1000, "size": 64, "max_w": 1500, "words": 6, "highlight": False, "pop": False, "stroke": 14, "gap": 2.0}, "music_volume": 0.10, "scene_dir": a.scene_dir,
+      "caption_style": {"y": 1000, "size": 64, "max_w": 1500, "words": 6, "highlight": False, "pop": False, "stroke": 14, "gap": 2.0}, "music_volume": 0.075, "vo_volume": 1.15, "scene_dir": a.scene_dir,
       "output": "final_long.mp4", "keywords": [], "shots": out_shots, "overlays": overlays}
 if os.path.exists(P("hook.json")): E0["hook"] = json.load(open(P("hook.json")))   # {"lines": [l1, l2], "until": 2.8}
 json.dump(E0, open(P("edit.json"), "w"), indent=1)
