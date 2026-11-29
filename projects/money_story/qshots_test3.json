@@ -1,0 +1,32 @@
+[
+{
+"id": "u062_0",
+"prompt": "a stickman emperor with dot eyes and a small mouth in a laurel wreath and white toga admiring a coin with a stickman head on it, Roman forum behind",
+"seg": 62,
+"ref": "stick1"
+},
+{
+"id": "u066_0",
+"prompt": "an angry stickman shopper with dot eyes and a small mouth in a toga holding up a dull grey coin at a Roman bread stall, the baker stickman with dot eyes and a small mouth in an apron shaking his head",
+"seg": 66,
+"ref": "stick1"
+},
+{
+"id": "u080_0",
+"prompt": "a stickman customer with dot eyes and a small mouth in a brown coat handing a paper note across a bank counter to a stickman clerk with dot eyes and a small mouth in a black vest who slides back a gold coin",
+"seg": 80,
+"ref": "stick1"
+},
+{
+"id": "u082_0",
+"prompt": "a stickman president with dot eyes and a small mouth in a dark suit at a desk speaking into old microphones, a flag behind him, 1970s office",
+"seg": 82,
+"ref": "stick1"
+},
+{
+"id": "u065_0",
+"prompt": "a row of six plain smooth Roman coins without any letters, from left to right going from shiny bright silver to dull dark grey, plain warm background, no people",
+"seg": 65,
+"ref": "blank"
+}
+]

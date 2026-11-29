@@ -10,7 +10,7 @@ STYLE = ("2D cartoon illustration, clean thin black outlines, soft cel shading, 
          "Draw ONLY the characters the description mentions, no extra people and no background crowds unless the description asks for them. "
          "EVERY character, including historical figures and any background figures, is a stickman with a plain round white head, "
          "dot eyes and a small mouth (hats, wigs, beards and costumes are fine); never draw realistic humans or human faces. "
-         "Keep Byte's design exactly as in the reference: round white head, dot eyes, orange cap, teal hoodie. No writing or letters anywhere")
+         "Characters wear exactly the clothes the description gives them. No writing or letters anywhere, coins and notes have plain simple designs")
 NEG = ("photorealistic, 3d render, text, watermark, extra limbs, deformed hands, blurry, messy lines, gore, "
        "realistic human, human face, detailed face, nose, wrinkles, anime face, portrait of a person, old man face, "
        "duplicate characters, identical twins, cloned people, faceless, blank face, missing eyes, missing mouth, "
@@ -33,6 +33,9 @@ def main():
     shots = json.load(open(a.shots))
     cast = {s["ref"] for s in shots if "ref" in s}
     refs = {c: base64.b64encode(open(os.path.join(ROOT, "cast", f"{c}_ref.png"), "rb").read()).decode() for c in cast}
+    for sh in shots:
+        if sh.get("ref") in ("stick1", "blank", "stick") and "orange cap" not in sh["prompt"]:
+            sh["prompt"] += ". Nobody wears an orange cap or a teal hoodie"
     cfg = dict(style=STYLE, negative=NEG, variants=a.variants, seed=1234, steps=28, true_cfg=4.0, dtype=a.dtype,
                lightning=not a.no_lightning, gguf_repo="QuantStack/Qwen-Image-Edit-2509-GGUF", gguf_quant=a.quant, debug_nan=a.debug_nan)
     if a.pose:
