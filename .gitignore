@@ -7,3 +7,4 @@ __pycache__/
 *.mp4
 projects/fast_lora/
 cast/library/scenes_qwen/
+projects/*/old_vo/*.wav
