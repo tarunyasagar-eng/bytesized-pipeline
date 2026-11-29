@@ -1,0 +1,182 @@
+[
+ {
+  "id": "r005_0",
+  "seg": 5,
+  "ref": "byte1",
+  "seed": 777,
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) sitting in a red diner booth with a thinking face, tugging the front of his own teal hoodie with one hand and pointing at a burger on the table with the other, diner"
+ },
+ {
+  "id": "r007_1",
+  "seg": 7,
+  "ref": "blank",
+  "seed": 777,
+  "prompt": "close-up of a glowing smartphone lying on a dark table, the screen shows a big green tick, small glowing digits floating up out of it, dark background, no people"
+ },
+ {
+  "id": "r009_0",
+  "seg": 9,
+  "ref": "byte1",
+  "seed": 777,
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) leaning toward the viewer with a mischievous grin, one finger raised, plain warm background"
+ },
+ {
+  "id": "r010_2",
+  "seg": 10,
+  "ref": "blank",
+  "seed": 777,
+  "prompt": "two open pizza boxes on a wooden table with shiny golden coins spilling out of them, glowing, plain warm background, no people"
+ },
+ {
+  "id": "r011_0",
+  "seg": 11,
+  "ref": "byte1",
+  "seed": 777,
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) being sucked into a swirling blue time portal full of flying coins and banknotes, comedic panic, plain warm background"
+ },
+ {
+  "id": "r010_0",
+  "seg": 10,
+  "ref": "blank",
+  "seed": 777,
+  "prompt": "a giant round stone disc with a hole in the middle resting on the sandy sea floor, fish swimming past, sunbeams shining down through the blue water, no people"
+ },
+ {
+  "id": "r016_0",
+  "seg": 16,
+  "ref": "stick1",
+  "seed": 777,
+  "prompt": "a stickman with dot eyes and a small mouth in a straw hat and green tunic dragging a stubborn goat on a rope past empty wooden market stalls, looking around, quiet early morning, the stalls are empty"
+ },
+ {
+  "id": "r016_1",
+  "seg": 16,
+  "from": "r016_0",
+  "prompt": "same scene, the stickman looks exhausted and the goat chews his sleeve"
+ },
+ {
+  "id": "r018_0",
+  "seg": 18,
+  "ref": "byte1",
+  "seed": 777,
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) slamming a big school textbook shut with both hands, dramatic face, plain warm background"
+ },
+ {
+  "id": "r021_0",
+  "seg": 21,
+  "ref": "blank",
+  "seed": 777,
+  "prompt": "a peaceful small ancient village of round thatched huts at golden hour, smoke rising from the roofs, no people"
+ },
+ {
+  "id": "r023_1",
+  "seg": 23,
+  "ref": "blank",
+  "seed": 777,
+  "prompt": "close-up of a wooden post with simple straight tally marks carved into it in neat groups of five lines, no numbers, village huts in the background, no people"
+ },
+ {
+  "id": "r029_0",
+  "prompt": "close-up of an ancient clay tablet covered in neat wedge-shaped marks on a wooden table, warm lamp light, no people",
+  "seg": 29,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r031_0",
+  "prompt": "close-up of a bronze balance scale with a small pile of silver on one side and a stone weight on the other, plain warm background, no people",
+  "seg": 31,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r032_0",
+  "prompt": "a huge teetering stack of clay tablets piled up to the ceiling of a mud-brick storeroom, dramatic light, no people",
+  "seg": 32,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r034_0",
+  "prompt": "a stickman king with dot eyes and a small mouth in a tall Mesopotamian crown standing alone on empty temple steps, raising both arms in a grand announcement",
+  "seg": 34,
+  "ref": "stick1",
+  "seed": 777
+ },
+ {
+  "id": "r034_1",
+  "prompt": "clay tablets shattering into pieces on a stone floor, dust flying, dramatic, no people",
+  "seg": 34,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r036_0",
+  "prompt": "a single clay tablet glowing softly on a stone pedestal in a dark museum, spotlight, no people",
+  "seg": 36,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r037_0",
+  "prompt": "a wide tropical coastline with turquoise water, wooden boats on the sand and palm trees, no people",
+  "seg": 37,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r038_0",
+  "prompt": "close-up of a pile of shiny white cowrie shells spilling out of a woven basket on sand, warm light, no people",
+  "seg": 38,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r040_1",
+  "prompt": "an old sailing ship with patched sails crossing a calm ocean at sunset, no people",
+  "seg": 40,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r043_0",
+  "prompt": "aerial view of a small green tropical island surrounded by coral reef and deep blue ocean, no people",
+  "seg": 43,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r045_0",
+  "prompt": "a giant stone disc sitting on one side of a huge balance scale outweighing a small red car on the other side, plain warm background, no people",
+  "seg": 45,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r049_0",
+  "prompt": "a huge stone disc slipping off a bamboo raft and sinking into stormy dark waves, dramatic, no people visible",
+  "seg": 49,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r049_1",
+  "prompt": "a giant stone disc resting on the sandy sea floor with fish swimming around it, sunbeams through the water, no people",
+  "seg": 49,
+  "ref": "blank",
+  "seed": 777
+ },
+ {
+  "id": "r052_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) tapping the side of his head and winking at the viewer, plain warm background",
+  "seg": 52,
+  "ref": "byte1",
+  "seed": 777
+ },
+ {
+  "id": "r052_1",
+  "prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+  "seg": 52,
+  "from": "r052_0"
+ }
+]
