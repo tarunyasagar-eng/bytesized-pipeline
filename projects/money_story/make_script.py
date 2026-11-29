@@ -73,7 +73,7 @@ SEG = [
   "S: close-up of a wooden post with neat tally marks carved into it, village background, no people"]),
 (None, "Next month, when you need help fixing your roof, guess who shows up.", 0.3,
  [f"B: {BYTE} on a ladder fixing a thatched roof, the stickman woman {F} with a red headscarf passing him straw from below, both smiling"]),
-(None, "That's not barter. That's credit. In other words, debt came before coins.", 0.5,
+(None, "That's not barter. That's credit. In other words, debt came before coins. And that's just the beginning. Because the next part of the story is written... in clay.", 0.5,
  [f"B: {BYTE} looking at the viewer with a raised eyebrow, a big glowing IOU note floating beside him, plain warm background"]),
 # ---------------- chapter 2: clay receipts ----------------
 ("Chapter 2: Clay receipts", "But memory only works in a small village. What happens when your village grows into a city?", 0.3,
@@ -100,7 +100,7 @@ SEG = [
   "S: clay tablets shattering into pieces on a stone floor, dust flying, dramatic, no people"]),
 (None, "The Sumerians had a word for it. Amargi. It literally means 'return to mother', because people freed from debt could go home to their families.", 0.3,
  [f"S: a stickman farmer {F} in a straw hat running happily into the open arms of a stickman mother {F} in a long blue dress outside a mud-brick house, sunset"]),
-(None, "Some historians call it one of the earliest written words we have for freedom.", 0.45,
+(None, "Some historians call it one of the earliest written words we have for freedom. But some people didn't write money down at all. They used something much, much stranger.", 0.45,
  ["S: a single clay tablet glowing softly on a stone pedestal in a dark museum, spotlight, no people"]),
 # ---------------- chapter 3: shells and stones ----------------
 ("Chapter 3: Shells and stones", "Meanwhile, in other parts of the world, people found other things to count with.", 0.2,
@@ -170,7 +170,7 @@ SEG = [
  ["S: a row of Roman coins from left to right going from shiny bright silver to dull dark grey, plain warm background, no people"]),
 (None, "People noticed. Prices soared. And trust in Roman money crumbled.", 0.3,
  [f"S: an angry stickman shopper {F} in a toga holding up a dull grey coin at a Roman bread stall, the baker stickman {F} in an apron shaking his head"]),
-(None, "Remember that word. Trust. It's the secret ingredient of all money.", 0.5,
+(None, "Remember that word. Trust. It's the secret ingredient of all money. And trust was about to be tested. Big time.", 0.5,
  [f"B: {BYTE} holding up a small glowing golden heart in both hands, looking seriously at the viewer, plain warm background"]),
 # ---------------- chapter 5: paper money ----------------
 ("Chapter 5: Paper", "There's another problem with coins. They're heavy.", 0.25,
@@ -221,7 +221,7 @@ SEG = [
  [f"B: {BYTE} shrugging with a grin, surrounded by floating shells, a stone disc, a coin and a fish, plain warm background"]),
 (None, "In some American prisons, where cash isn't allowed, inmates have used packets of mackerel as money.", 0.3,
  ["S: a neat stack of small sealed foil fish packets on a metal table, plain grey background, no people"]),
-(None, "Fish. Shells. Stones. Paper. Money is anything enough people agree it is.", 0.5,
+(None, "Fish. Shells. Stones. Paper. Money is anything enough people agree it is. But the biggest change was still coming. And it's sitting in your pocket right now.", 0.5,
  ["S: a row of a fish packet, a cowrie shell, a small stone disc and a paper banknote lined up on a wooden table, soft spotlight, no people"]),
 # ---------------- chapter 7: invisible money ----------------
 ("Chapter 7: Invisible money", "Now let's fast forward to you.", 0.25,
