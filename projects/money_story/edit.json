@@ -30,789 +30,789 @@
   },
   {
    "img": "m001_1_a.png",
-   "at": 4.962,
+   "at": 5.354,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "m002_0_a.png",
-   "at": 6.745,
+   "at": 7.531,
    "move": "drift",
    "group": 2
   },
   {
    "img": "m002_1_a.png",
-   "at": 8.515,
+   "at": 9.012,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
    "img": "m003_0_a.png",
-   "at": 10.285,
+   "at": 10.494,
    "move": "drift_l",
    "group": 3
   },
   {
    "img": "m004_0_a.png",
-   "at": 15.178,
+   "at": 15.387,
    "move": "drift",
    "group": 4
   },
   {
    "img": "m004_1_a.png",
-   "at": 15.611,
+   "at": 17.829,
    "move": "drift",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "k005.png",
-   "at": 16.043,
+   "at": 20.272,
    "move": "drift_r",
    "group": 5
   },
   {
    "img": "m006_0_a.png",
-   "at": 19.768,
+   "at": 24.12,
    "move": "drift",
    "group": 6
   },
   {
    "img": "m006_1_a.png",
-   "at": 23.105,
+   "at": 27.47,
    "move": "drift",
    "group": 6,
    "transition": "cut"
   },
   {
    "img": "m007_0_a.png",
-   "at": 26.442,
+   "at": 30.819,
    "move": "drift_l",
    "group": 7
   },
   {
    "img": "d007.png",
-   "at": 29.212,
+   "at": 33.59,
    "move": "drift_l",
    "group": 7,
    "transition": "cut"
   },
   {
    "img": "m008_0_a.png",
-   "at": 31.982,
+   "at": 36.36,
    "move": "drift",
    "group": 8
   },
   {
    "img": "k009.png",
-   "at": 35.396,
+   "at": 39.774,
    "move": "drift_r",
    "group": 9
   },
   {
    "img": "d010s.png",
-   "at": 38.399,
+   "at": 42.776,
    "move": "drift",
    "group": 10
   },
   {
    "img": "m010_1_a.png",
-   "at": 41.202,
+   "at": 45.579,
    "move": "drift",
    "group": 10,
    "transition": "cut"
   },
   {
    "img": "d010p.png",
-   "at": 44.004,
+   "at": 48.381,
    "move": "drift",
    "group": 10,
    "transition": "cut"
   },
   {
    "img": "k011.png",
-   "at": 46.807,
+   "at": 51.184,
    "move": "drift_l",
    "group": 11
   },
   {
    "img": "m012_0_a.png",
-   "at": 49.672,
+   "at": 54.049,
    "move": "drift",
    "group": 12
   },
   {
    "img": "m013_0_a.png",
-   "at": 50.56,
+   "at": 56.111,
    "move": "drift_r",
    "group": 13
   },
   {
    "img": "m013_1_a.png",
-   "at": 53.858,
+   "at": 59.409,
    "move": "drift_r",
    "group": 13,
    "transition": "cut"
   },
   {
    "img": "m014_0_a.png",
-   "at": 57.157,
+   "at": 62.708,
    "move": "drift",
    "group": 14
   },
   {
    "img": "m015_0_a.png",
-   "at": 58.765,
+   "at": 64.316,
    "move": "drift_l",
    "group": 15
   },
   {
    "img": "d016.png",
-   "at": 62.075,
+   "at": 67.626,
    "move": "drift",
    "group": 16
   },
   {
    "img": "m017_0_a.png",
-   "at": 65.547,
+   "at": 71.098,
    "move": "drift_r",
    "group": 17
   },
   {
    "img": "k018.png",
-   "at": 70.114,
+   "at": 75.665,
    "move": "drift",
    "group": 18
   },
   {
    "img": "m019_0_a.png",
-   "at": 72.231,
+   "at": 77.782,
    "move": "drift_l",
    "group": 19
   },
   {
    "img": "m019_1_a.png",
-   "at": 75.067,
+   "at": 80.618,
    "move": "drift_l",
    "group": 19,
    "transition": "cut"
   },
   {
    "img": "d020.png",
-   "at": 77.903,
+   "at": 83.454,
    "move": "drift",
    "group": 20
   },
   {
    "img": "k021.png",
-   "at": 78.953,
+   "at": 84.504,
    "move": "drift_r",
    "group": 21
   },
   {
    "img": "m022_0_a.png",
-   "at": 81.659,
+   "at": 87.83,
    "move": "drift",
    "group": 22
   },
   {
    "img": "m023_0_a.png",
-   "at": 86.482,
+   "at": 92.653,
    "move": "drift_l",
    "group": 23
   },
   {
    "img": "m024_0_a.png",
-   "at": 90.912,
+   "at": 97.255,
    "move": "drift",
    "group": 24
   },
   {
    "img": "m025_0_a.png",
-   "at": 94.497,
+   "at": 100.84,
    "move": "drift_r",
    "group": 25
   },
   {
    "img": "m026_0_c.png",
-   "at": 105.036,
+   "at": 111.51,
    "move": "drift",
    "group": 26
   },
   {
    "img": "m026_1_c.png",
-   "at": 107.737,
+   "at": 114.21,
    "move": "drift",
    "group": 26,
    "transition": "cut"
   },
   {
    "img": "n027_0_a.png",
-   "at": 110.437,
+   "at": 116.911,
    "move": "drift_l",
    "group": 27
   },
   {
    "img": "n027_1_a.png",
-   "at": 113.44,
+   "at": 119.913,
    "move": "drift_l",
    "group": 27,
    "transition": "cut"
   },
   {
    "img": "n028_0_a.png",
-   "at": 116.443,
+   "at": 122.916,
    "move": "drift",
    "group": 28
   },
   {
    "img": "n028_1_a.png",
-   "at": 119.187,
+   "at": 125.02,
    "move": "drift",
    "group": 28,
    "transition": "cut"
   },
   {
    "img": "n029_1_a.png",
-   "at": 121.931,
+   "at": 127.125,
    "move": "drift_r",
    "group": 29
   },
   {
    "img": "n030_0_a.png",
-   "at": 126.062,
+   "at": 133.677,
    "move": "drift",
    "group": 30
   },
   {
    "img": "d031.png",
-   "at": 127.257,
+   "at": 138.428,
    "move": "drift_l",
    "group": 31
   },
   {
    "img": "d032.png",
-   "at": 132.075,
+   "at": 143.246,
    "move": "drift",
    "group": 32
   },
   {
    "img": "n033_0_a.png",
-   "at": 135.612,
+   "at": 146.783,
    "move": "drift_r",
    "group": 33
   },
   {
    "img": "n033_1_a.png",
-   "at": 138.314,
+   "at": 150.127,
    "move": "drift_r",
    "group": 33,
    "transition": "cut"
   },
   {
    "img": "d034.png",
-   "at": 141.016,
+   "at": 153.471,
    "move": "drift",
    "group": 34
   },
   {
    "img": "n035_0_a.png",
-   "at": 148.695,
+   "at": 161.149,
    "move": "drift_l",
    "group": 35
   },
   {
    "img": "n035_1_a.png",
-   "at": 152.949,
+   "at": 165.404,
    "move": "drift_l",
    "group": 35,
    "transition": "cut"
   },
   {
    "img": "d036.png",
-   "at": 157.203,
+   "at": 169.658,
    "move": "drift",
    "group": 36
   },
   {
    "img": "k037.png",
-   "at": 166.621,
+   "at": 179.076,
    "move": "drift_r",
    "group": 37
   },
   {
    "img": "d038.png",
-   "at": 171.103,
+   "at": 183.558,
    "move": "drift",
    "group": 38
   },
   {
    "img": "n039_0_a.png",
-   "at": 172.378,
+   "at": 184.833,
    "move": "drift_l",
    "group": 39
   },
   {
    "img": "d040.png",
-   "at": 177.288,
+   "at": 189.743,
    "move": "drift",
    "group": 40
   },
   {
    "img": "n041_0_a.png",
-   "at": 182.812,
+   "at": 195.267,
    "move": "drift_r",
    "group": 41
   },
   {
    "img": "n041_1_a.png",
-   "at": 186.05,
+   "at": 198.505,
    "move": "drift_r",
    "group": 41,
    "transition": "cut"
   },
   {
    "img": "n042_0_a.png",
-   "at": 189.288,
+   "at": 201.743,
    "move": "drift",
    "group": 42
   },
   {
    "img": "d043.png",
-   "at": 195.664,
+   "at": 206.159,
    "move": "drift_l",
    "group": 43
   },
   {
    "img": "n044_0_a.png",
-   "at": 201.119,
+   "at": 211.615,
    "move": "drift",
    "group": 44
   },
   {
    "img": "n044_1_a.png",
-   "at": 204.162,
+   "at": 214.657,
    "move": "drift",
    "group": 44,
    "transition": "cut"
   },
   {
    "img": "d045.png",
-   "at": 207.205,
+   "at": 217.7,
    "move": "drift_r",
    "group": 45
   },
   {
    "img": "n046_0_a.png",
-   "at": 208.744,
+   "at": 219.24,
    "move": "drift",
    "group": 46
   },
   {
    "img": "n046_1_a.png",
-   "at": 212.525,
+   "at": 223.021,
    "move": "drift",
    "group": 46,
    "transition": "cut"
   },
   {
    "img": "n047_0_a.png",
-   "at": 216.307,
+   "at": 226.802,
    "move": "drift_l",
    "group": 47
   },
   {
    "img": "n047_1_a.png",
-   "at": 218.407,
+   "at": 228.902,
    "move": "drift_l",
    "group": 47,
    "transition": "cut"
   },
   {
    "img": "n048_1_a.png",
-   "at": 220.507,
+   "at": 231.003,
    "move": "drift",
    "group": 48
   },
   {
    "img": "d049.png",
-   "at": 226.45,
+   "at": 236.945,
    "move": "drift_r",
    "group": 49
   },
   {
    "img": "n050_0_a.png",
-   "at": 228.667,
+   "at": 241.469,
    "move": "drift",
    "group": 50
   },
   {
    "img": "n050_1_a.png",
-   "at": 232.692,
+   "at": 244.942,
    "move": "drift",
    "group": 50,
    "transition": "cut"
   },
   {
    "img": "n051_0_a.png",
-   "at": 236.716,
+   "at": 248.416,
    "move": "drift_l",
    "group": 51
   },
   {
    "img": "k052.png",
-   "at": 243.466,
+   "at": 253.613,
    "move": "drift",
    "group": 52
   },
   {
    "img": "k053.png",
-   "at": 253.4,
+   "at": 261.542,
    "move": "drift_r",
    "group": 53
   },
   {
    "img": "d054.png",
-   "at": 255.833,
+   "at": 263.975,
    "move": "drift",
    "group": 54
   },
   {
    "img": "d055.png",
-   "at": 262.243,
+   "at": 270.385,
    "move": "drift_l",
    "group": 55
   },
   {
    "img": "d056.png",
-   "at": 267.812,
+   "at": 275.954,
    "move": "drift",
    "group": 56
   },
   {
    "img": "k057.png",
-   "at": 276.647,
+   "at": 281.255,
    "move": "drift_r",
    "group": 57
   },
   {
    "img": "d058.png",
-   "at": 282.647,
+   "at": 287.254,
    "move": "drift",
    "group": 58
   },
   {
    "img": "d059.png",
-   "at": 284.857,
+   "at": 289.464,
    "move": "drift_l",
    "group": 59
   },
   {
    "img": "m010_1_a.png",
-   "at": 291.226,
+   "at": 295.834,
    "move": "drift",
    "group": 60
   },
   {
    "img": "d061.png",
-   "at": 297.857,
+   "at": 302.464,
    "move": "drift_r",
    "group": 61
   },
   {
    "img": "d062.png",
-   "at": 313.51,
+   "at": 307.345,
    "move": "drift",
    "group": 62
   },
   {
    "img": "k063.png",
-   "at": 320.759,
+   "at": 313.412,
    "move": "drift_l",
    "group": 63
   },
   {
    "img": "d064.png",
-   "at": 322.509,
+   "at": 315.163,
    "move": "drift",
    "group": 64
   },
   {
    "img": "d065.png",
-   "at": 327.021,
+   "at": 319.675,
    "move": "drift_r",
    "group": 65
   },
   {
    "img": "d066.png",
-   "at": 330.27,
+   "at": 327.299,
    "move": "drift",
    "group": 66
   },
   {
    "img": "k067.png",
-   "at": 334.237,
+   "at": 331.9,
    "move": "drift_l",
    "group": 67
   },
   {
    "img": "d068.png",
-   "at": 340.71,
+   "at": 339.959,
    "move": "drift",
    "group": 68
   },
   {
    "img": "d069.png",
-   "at": 343.428,
+   "at": 342.677,
    "move": "drift_r",
    "group": 69
   },
   {
    "img": "d070.png",
-   "at": 350.224,
+   "at": 349.473,
    "move": "drift",
    "group": 70
   },
   {
    "img": "d071.png",
-   "at": 354.31,
+   "at": 356.115,
    "move": "drift_l",
    "group": 71
   },
   {
    "img": "d072.png",
-   "at": 357.551,
+   "at": 362.982,
    "move": "drift",
    "group": 72
   },
   {
    "img": "d073.png",
-   "at": 365.073,
+   "at": 370.504,
    "move": "drift_r",
    "group": 73
   },
   {
    "img": "k074.png",
-   "at": 367.203,
+   "at": 374.293,
    "move": "drift",
    "group": 74
   },
   {
    "img": "d075.png",
-   "at": 369.553,
+   "at": 376.643,
    "move": "drift_l",
    "group": 75
   },
   {
    "img": "d076.png",
-   "at": 378.784,
+   "at": 385.874,
    "move": "drift",
    "group": 76
   },
   {
    "img": "d077.png",
-   "at": 383.919,
+   "at": 391.009,
    "move": "drift_r",
    "group": 77
   },
   {
    "img": "k078.png",
-   "at": 389.84,
+   "at": 396.93,
    "move": "drift",
    "group": 78
   },
   {
    "img": "d079.png",
-   "at": 397.453,
+   "at": 402.875,
    "move": "drift_l",
    "group": 79
   },
   {
    "img": "d080.png",
-   "at": 404.781,
+   "at": 410.204,
    "move": "drift",
    "group": 80
   },
   {
    "img": "d081.png",
-   "at": 411.787,
+   "at": 417.209,
    "move": "drift_r",
    "group": 81
   },
   {
    "img": "d082.png",
-   "at": 413.361,
+   "at": 418.783,
    "move": "drift",
    "group": 82
   },
   {
    "img": "k083.png",
-   "at": 418.328,
+   "at": 423.75,
    "move": "drift_l",
    "group": 83
   },
   {
    "img": "k084.png",
-   "at": 425.695,
+   "at": 429.458,
    "move": "drift",
    "group": 84
   },
   {
    "img": "d085.png",
-   "at": 426.558,
+   "at": 432.095,
    "move": "drift_r",
    "group": 85
   },
   {
    "img": "d086.png",
-   "at": 427.472,
+   "at": 440.578,
    "move": "drift",
    "group": 86
   },
   {
    "img": "k087.png",
-   "at": 434.459,
+   "at": 447.566,
    "move": "drift_l",
    "group": 87
   },
   {
    "img": "d088.png",
-   "at": 438.71,
+   "at": 451.816,
    "move": "drift",
    "group": 88
   },
   {
    "img": "d089.png",
-   "at": 444.682,
+   "at": 457.788,
    "move": "drift_r",
    "group": 89
   },
   {
    "img": "k090.png",
-   "at": 471.456,
+   "at": 469.215,
    "move": "drift",
    "group": 90
   },
   {
    "img": "d091.png",
-   "at": 473.093,
+   "at": 470.852,
    "move": "drift_l",
    "group": 91
   },
   {
    "img": "d092.png",
-   "at": 480.479,
+   "at": 478.237,
    "move": "drift",
    "group": 92
   },
   {
    "img": "k093.png",
-   "at": 484.32,
+   "at": 482.079,
    "move": "drift_r",
    "group": 93
   },
   {
    "img": "d094.png",
-   "at": 491.427,
+   "at": 489.24,
    "move": "drift",
    "group": 94
   },
   {
    "img": "d095.png",
-   "at": 495.796,
+   "at": 493.609,
    "move": "drift_l",
    "group": 95
   },
   {
    "img": "d010s.png",
-   "at": 499.71,
+   "at": 497.523,
    "move": "drift",
    "group": 96
   },
   {
    "img": "k097.png",
-   "at": 506.444,
+   "at": 504.257,
    "move": "drift_r",
    "group": 97
   },
   {
    "img": "k098.png",
-   "at": 508.132,
+   "at": 505.946,
    "move": "drift",
    "group": 98
   },
   {
    "img": "d099.png",
-   "at": 511.792,
+   "at": 509.605,
    "move": "drift_l",
    "group": 99
   },
   {
    "img": "d100.png",
-   "at": 519.018,
+   "at": 516.831,
    "move": "drift",
    "group": 100
   },
   {
    "img": "d101.png",
-   "at": 524.564,
+   "at": 522.377,
    "move": "drift_r",
    "group": 101
   },
   {
    "img": "m000_0_a.png",
-   "at": 532.345,
+   "at": 530.158,
    "move": "drift",
    "group": 102
   },
   {
    "img": "m004_0_a.png",
-   "at": 534.346,
+   "at": 532.159,
    "move": "drift_l",
    "group": 103
   },
   {
    "img": "m004_1_a.png",
-   "at": 535.911,
+   "at": 533.583,
    "move": "drift_l",
    "group": 103,
    "transition": "cut"
   },
   {
    "img": "k104.png",
-   "at": 537.477,
+   "at": 535.007,
    "move": "drift",
    "group": 104
   },
   {
    "img": "d105.png",
-   "at": 542.165,
+   "at": 539.694,
    "move": "drift_r",
    "group": 105
   },
   {
    "img": "d106.png",
-   "at": 546.088,
+   "at": 543.346,
    "move": "drift",
    "group": 106
   },
   {
    "img": "d107.png",
-   "at": 552.765,
+   "at": 550.024,
    "move": "drift_l",
    "group": 107
   },
   {
    "img": "k108.png",
-   "at": 559.545,
+   "at": 556.803,
    "move": "drift",
    "group": 108
   },
   {
    "img": "k109.png",
-   "at": 563.594,
+   "at": 560.852,
    "move": "drift_r",
    "group": 109
   }
@@ -822,63 +822,63 @@
    "type": "chapter",
    "kicker": "CHAPTER 1",
    "text": "THE BARTER MYTH",
-   "at": 49.872,
-   "until": 53.272
+   "at": 54.249,
+   "until": 57.649
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 2",
    "text": "CLAY RECEIPTS",
-   "at": 105.236,
-   "until": 108.636
+   "at": 111.71000000000001,
+   "until": 115.11
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 3",
    "text": "SHELLS AND STONES",
-   "at": 166.821,
-   "until": 170.221
+   "at": 179.27599999999998,
+   "until": 182.676
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 4",
    "text": "THE FIRST COINS",
-   "at": 253.6,
-   "until": 257.0
+   "at": 261.74199999999996,
+   "until": 265.142
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 5",
    "text": "PAPER",
-   "at": 340.90999999999997,
-   "until": 344.31
+   "at": 340.159,
+   "until": 343.559
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 6",
    "text": "BANKS AND GOLD",
-   "at": 378.984,
-   "until": 382.384
+   "at": 386.074,
+   "until": 389.47400000000005
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 7",
    "text": "INVISIBLE MONEY",
-   "at": 471.656,
-   "until": 475.05600000000004
+   "at": 469.41499999999996,
+   "until": 472.815
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER",
    "text": "BACK TO THE BURGER JOINT",
-   "at": 532.5450000000001,
-   "until": 535.945
+   "at": 530.3580000000001,
+   "until": 533.758
   },
   {
    "type": "tag",
    "text": "DOUBLE COINCIDENCE OF WANTS",
-   "at": 65.847,
-   "until": 70.01400000000001,
+   "at": 71.398,
+   "until": 75.56500000000001,
    "x": 960,
    "y": 760,
    "size": 120
@@ -886,8 +886,8 @@
   {
    "type": "tag",
    "text": "~4 TONNES",
-   "at": 201.419,
-   "until": 207.10500000000002,
+   "at": 211.91500000000002,
+   "until": 217.6,
    "x": 960,
    "y": 760,
    "size": 120
@@ -895,8 +895,8 @@
   {
    "type": "tag",
    "text": "~20 kg COIN",
-   "at": 390.14,
-   "until": 397.35299999999995,
+   "at": 397.23,
+   "until": 402.775,
    "x": 960,
    "y": 760,
    "size": 120

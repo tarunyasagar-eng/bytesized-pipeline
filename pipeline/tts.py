@@ -41,8 +41,13 @@ def pieces(text):
     return merged
 def norm_words(text):
     return [w for w in (re.sub(r"[^a-z0-9']", "", x.lower().replace("’", "'")).strip("'") for x in re.split(r"[\s\-—]+", text)) if w]
-def words_match(text, ws):
-    return norm_words(text) == norm_words(" ".join(w["w"] for w in ws))
+def words_match(text, ws, y=None):
+    if norm_words(text) != norm_words(" ".join(w["w"] for w in ws)): return False
+    if len(ws) >= 4:                                   # plausibility: natural speech here runs ~2.5-4.5 words/s
+        span = ws[-1]["t"] + ws[-1]["d"] - ws[0]["t"]
+        if len(ws) / max(span, 0.1) > 5.0: return False
+    if y is not None and len(y) / SR < ws[-1]["t"] + ws[-1]["d"] - 0.05: return False   # audio must cover the words
+    return True
 async def synth_x(text, voice, rate, pitch, vol):
     c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, volume=vol, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))
     audio = b""; words = []
@@ -64,15 +69,16 @@ async def main_expressive(a, S, voice):
             cdir = os.path.join(a.project, "tts_cache"); os.makedirs(cdir, exist_ok=True); cf = os.path.join(cdir, key)
             if os.path.exists(cf + ".json"):
                 y = np.fromfile(cf + ".f32", np.float32); ws = json.load(open(cf + ".json"))
-            for attempt in range(0 if ws else 8):                                   # never reuse a previous clip: verify every take
+                if not words_match(txt, ws, y): y = ws = None                     # re-verify cached takes too
+            for attempt in range(0 if ws else 16):                                   # never reuse a previous clip: verify every take
                 try:
-                    plain = attempt >= 5                                   # last resort: default prosody
+                    plain = attempt >= 10                                  # last resort: default prosody
                     yy, ww = await synth_x(txt, voice, "+8%" if plain else rate, "+0Hz" if plain else pitch, "+0%" if plain else vol)
-                    if ww and words_match(txt, ww): y, ws = yy, ww; break
+                    if ww and words_match(txt, ww, yy): y, ws = yy, ww; break
                     print(f"  seg {i} take {attempt + 1}: spoken words don't match the text, retrying", flush=True)
                 except Exception as e:
                     print(f"  seg {i} take {attempt + 1}: {e}", flush=True)
-                await asyncio.sleep(min(30, 2 * 2 ** attempt))         # back off: the free service throttles bursts
+                await asyncio.sleep(min(20, 1.5 * 2 ** min(attempt, 4)))         # back off: the free service throttles bursts
             if ws is None: raise SystemExit(f"TTS failed for segment {i}: {txt!r} (nothing written)")
             if not os.path.exists(cf + ".json"): y.astype(np.float32).tofile(cf + ".f32"); json.dump(ws, open(cf + ".json", "w"))
             await asyncio.sleep(0.4)                                   # gentle pacing between requests
