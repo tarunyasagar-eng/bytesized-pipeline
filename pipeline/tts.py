@@ -97,13 +97,46 @@ async def main_expressive(a, S, voice):
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.concatenate(out).astype(np.int16).tobytes())
     json.dump({"seg_t": seg_t, "words": allw, "total": t}, open(os.path.join(a.project, "words.json"), "w"))
     print(f"{len(S['segments'])} segments, {len(allw)} words, {t/60:.2f} min (expressive, {voice}); every line verified")
+def main_kokoro(a, S, voice):
+    """offline Kokoro-82M (Apache-2.0) voice: no network, so no truncated or repeated clips. Same pieces/pauses as --expressive.
+    Kokoro gives no word timings, so caption timing spreads each sentence's words over its trimmed audio by syllable weight."""
+    from kokoro_onnx import Kokoro
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    k = Kokoro(os.path.join(root, "assets/tts/kokoro-v1.0.onnx"), os.path.join(root, "assets/tts/voices-v1.0.bin"))
+    out = [np.zeros(int(SR * 0.05), np.float32)]; t = 0.05; allw = []; seg_t = []
+    for i, seg in enumerate(S["segments"]):
+        if seg.get("ch") and i > 0: out.append(np.zeros(int(SR * 0.45), np.float32)); t += 0.45
+        seg_t.append(round(t, 3)); ps = pieces(seg["text"])
+        for j, (txt, rate, pitch, vol, pause) in enumerate(ps):
+            y, sr = k.create(txt, voice=voice, speed=1.0 + int(rate.strip("%+") or 0) * (1 if "+" in rate or rate[0].isdigit() else -1) / 100, lang="en-us")
+            y = np.interp(np.arange(0, len(y), sr / SR), np.arange(len(y)), y).astype(np.float32) * 32767
+            loud = np.where(np.abs(y) > 0.02 * np.abs(y).max())[0]
+            if len(loud) == 0: raise SystemExit(f"silent clip at segment {i}: {txt!r}")
+            clip = y[max(0, loud[0] - int(0.03 * SR)):loud[-1] + int(0.08 * SR)].copy()
+            n_words = len(txt.split()); dur = len(clip) / SR
+            if n_words >= 4 and not (1.2 <= n_words / dur <= 5.5): raise SystemExit(f"implausible pace at segment {i}: {txt!r}")
+            rms = np.sqrt(np.mean(clip ** 2)) + 1e-6; clip = np.clip(clip * min(4.0, 3200 / rms) * (1.08 if vol != "+0%" else 1.0), -32000, 32000)
+            f = int(SR * 0.01); clip[:f] *= np.linspace(0, 1, f); clip[-f:] *= np.linspace(1, 0, f)
+            toks = txt.split(); wts = [max(1, len(re.findall(r"[aeiouy]+", w.lower()))) + 0.3 for w in toks]; c = 0.0; tot = sum(wts)
+            for w, wt in zip(toks, wts):
+                allw.append({"t": round(t + dur * c / tot, 3), "d": round(dur * wt / tot * 0.9, 3), "w": w.strip('.,!?;:"'), "seg": i}); c += wt
+            gap = pause if j < len(ps) - 1 else max(pause, seg.get("pause", 0.3))
+            out += [clip, np.zeros(int(SR * gap), np.float32)]; t += dur + gap
+    for i, seg in enumerate(S["segments"]):
+        if norm_words(seg["text"]) != norm_words(" ".join(w["w"] for w in allw if w["seg"] == i)):
+            raise SystemExit(f"voiceover check failed at segment {i}; nothing written")
+    with wave.open(os.path.join(a.project, "vo.wav"), "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.concatenate(out).astype(np.int16).tobytes())
+    json.dump({"seg_t": seg_t, "words": allw, "total": t}, open(os.path.join(a.project, "words.json"), "w"))
+    print(f"{len(S['segments'])} segments, {len(allw)} words, {t/60:.2f} min (kokoro {voice}); every line verified")
 async def main():
     ap = argparse.ArgumentParser(); ap.add_argument("project"); ap.add_argument("--voice")
     ap.add_argument("--rate", default="+9%"); ap.add_argument("--pitch", default="+2Hz")
-    ap.add_argument("--expressive", action="store_true")
+    ap.add_argument("--expressive", action="store_true"); ap.add_argument("--engine", default="edge", choices=["edge", "kokoro"])
     a = ap.parse_args()
     S = json.load(open(os.path.join(a.project, "script.json")))
     voice = a.voice or S.get("voice", "en-US-BrianNeural")
+    if a.engine == "kokoro": return main_kokoro(a, S, a.voice or "am_michael")
     if a.expressive: return await main_expressive(a, S, voice)
     out = [np.zeros(int(SR * 0.05), np.float32)]; t = 0.05; allw = []; seg_t = []
     for i, seg in enumerate(S["segments"]):

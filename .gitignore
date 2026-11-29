@@ -9,3 +9,5 @@ projects/fast_lora/
 cast/library/scenes_qwen/
 projects/*/old_vo/*.wav
 projects/*/tts_cache/
+assets/tts/*.onnx
+assets/tts/*.bin
