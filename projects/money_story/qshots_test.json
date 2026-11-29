@@ -1,0 +1,56 @@
+[
+{
+"id": "t056_0",
+"prompt": "a stickman shopkeeper with dot eyes and a small mouth in a striped tunic happily accepting a small gold coin and tossing his balance scale aside, market stall",
+"seg": 56,
+"ref": "stick1"
+},
+{
+"id": "t062_0",
+"prompt": "a stickman emperor with dot eyes and a small mouth in a laurel wreath and white toga admiring a coin with a stickman head on it, Roman forum behind",
+"seg": 62,
+"ref": "stick1"
+},
+{
+"id": "t066_0",
+"prompt": "an angry stickman shopper with dot eyes and a small mouth in a toga holding up a dull grey coin at a Roman bread stall, the baker stickman with dot eyes and a small mouth in an apron shaking his head",
+"seg": 66,
+"ref": "stick1"
+},
+{
+"id": "t069_0",
+"prompt": "a stickman merchant with dot eyes and a small mouth in a blue Chinese robe pushing a wooden cart overloaded with strings of round iron coins with square holes, old Chinese street, a few tiny distant figures",
+"seg": 69,
+"ref": "stick1"
+},
+{
+"id": "t080_0",
+"prompt": "a stickman customer with dot eyes and a small mouth in a brown coat handing a paper note across a bank counter to a stickman clerk with dot eyes and a small mouth in a black vest who slides back a gold coin",
+"seg": 80,
+"ref": "stick1"
+},
+{
+"id": "t082_0",
+"prompt": "a stickman president with dot eyes and a small mouth in a dark suit at a desk speaking into old microphones, a flag behind him, 1970s office",
+"seg": 82,
+"ref": "stick1"
+},
+{
+"id": "t085_0",
+"prompt": "a stickman worker with dot eyes and a small mouth in a 1920s flat cap pushing a wheelbarrow full of paper money down a cobbled street, worried face",
+"seg": 85,
+"ref": "stick1"
+},
+{
+"id": "t081_0",
+"prompt": "a bank vault full of neatly stacked shiny gold bars, a heavy round vault door open, dramatic light, no people",
+"seg": 81,
+"ref": "blank"
+},
+{
+"id": "t065_0",
+"prompt": "a row of Roman coins from left to right going from shiny bright silver to dull dark grey, plain warm background, no people",
+"seg": 65,
+"ref": "blank"
+}
+]

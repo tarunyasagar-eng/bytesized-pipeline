@@ -27,7 +27,7 @@ for i, seg in enumerate(S["segments"]):
         sid = f"{a.prefix}{i:03d}_{j}"
         sh = {"id": sid, "prompt": prompt.strip(), "seg": i}
         if kind == "B": sh["ref"] = "byte"
-        elif kind == "S": sh["ref"] = "stick"
+        elif kind == "S": sh["ref"] = "blank" if "no people" in prompt.lower() else "stick1"   # 1-stickman ref (the 3-stickman sheet caused trios)
         else: sh["from"] = shots[-1]["id"]
         shots.append(sh); ids.append(f"{sid}_a.png")
     picks[f"g{i+1:03d}"] = ids

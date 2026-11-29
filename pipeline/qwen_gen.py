@@ -6,13 +6,15 @@ import json, os, sys, time, shutil, base64, argparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_scenes import kaggle, OWNER, ROOT
 
-STYLE = ("2D cartoon illustration, clean thin black outlines, soft cel shading, detailed background, warm muted natural colors, "
-         "keep each character's design exactly as in the reference: round white head, dot eyes, same clothes and colors. "
-         "EVERY character, including historical figures, crowds and background people, is a stickman with a plain round white head "
-         "and dot eyes (hats, wigs, beards and costumes are fine); no realistic human faces")
+STYLE = ("2D cartoon illustration, clean thin black outlines, soft cel shading, simple clean background scenery, warm muted natural colors. "
+         "Draw ONLY the characters the description mentions, no extra people and no background crowds unless the description asks for them. "
+         "EVERY character, including historical figures and any background figures, is a stickman with a plain round white head, "
+         "dot eyes and a small mouth (hats, wigs, beards and costumes are fine); never draw realistic humans or human faces. "
+         "Keep Byte's design exactly as in the reference: round white head, dot eyes, orange cap, teal hoodie. No writing or letters anywhere")
 NEG = ("photorealistic, 3d render, text, watermark, extra limbs, deformed hands, blurry, messy lines, gore, "
        "realistic human, human face, detailed face, nose, wrinkles, anime face, portrait of a person, old man face, "
-       "duplicate characters, identical twins, cloned people, faceless, blank face, missing eyes, missing mouth")
+       "duplicate characters, identical twins, cloned people, faceless, blank face, missing eyes, missing mouth, "
+       "crowd of people, background people, realistic people in background, letters, words, garbled text")
 
 POSE_STYLE = ("clean flat 2D cartoon character art, thin black outlines, flat colors, the whole body visible from head to feet, "
               "centered, plain pure white background, no scenery, no floor, no shadow, no text. Keep the character's design exactly as in "
