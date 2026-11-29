@@ -1,0 +1,200 @@
+[
+ {
+  "id": "pbg_museum",
+  "prompt": "a warm wooden museum hall with glass display cases of ancient coins along the walls, soft spotlights, empty floor in the foreground, no people",
+  "seg": 0,
+  "ref": "blank"
+ },
+ {
+  "id": "pbg_room",
+  "prompt": "a cozy modern bedroom with a desk, laptop and a window at dusk, empty floor in the foreground, no people",
+  "seg": 0,
+  "ref": "blank"
+ },
+ {
+  "id": "pbg_fire",
+  "prompt": "a pile of banknotes catching fire on a dark stone floor on the left side of the picture, dark background, empty space on the right, no people",
+  "seg": 0,
+  "ref": "blank"
+ },
+ {
+  "id": "pbg_city",
+  "prompt": "a sunny modern city street with shops, a bank and a cash machine, empty pavement in the foreground, no people",
+  "seg": 0,
+  "ref": "blank"
+ },
+ {
+  "id": "pbg_burger",
+  "prompt": "an empty retro burger joint interior with a red counter, menu boards with only pictures, stools, empty floor in the foreground, no people",
+  "seg": 0,
+  "ref": "blank"
+ },
+ {
+  "id": "p054_0",
+  "prompt": "a stickman craftsman with dot eyes and a small mouth in an ancient Lydian red tunic and headband, standing at a workbench in a sunny ancient workshop, a glowing light bulb idea above his head",
+  "seg": 54,
+  "ref": "stick1"
+ },
+ {
+  "id": "p055_0",
+  "prompt": "close-up of a hammer striking a metal stamp onto a small lump of pale gold electrum, a simple lion head shape pressed into the metal, sparks, wooden anvil, no people",
+  "seg": 55,
+  "ref": "blank"
+ },
+ {
+  "id": "p056_0",
+  "prompt": "a stickman king with dot eyes and a small mouth in a gold crown and purple robe proudly holding up a small stamped gold lump, palace hall",
+  "seg": 56,
+  "ref": "stick1"
+ },
+ {
+  "id": "p057_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) handing a small gold coin to a stickman fruit seller with dot eyes and a small mouth in a green tunic and straw hat at an ancient market stall, both smiling",
+  "seg": 57,
+  "ref": "byte1"
+ },
+ {
+  "id": "p058_0",
+  "prompt": "a few small ancient gold and silver coins glowing on a museum display stand, dark background, spotlight, no people",
+  "seg": 58,
+  "ref": "blank"
+ },
+ {
+  "id": "p059_0",
+  "prompt": "a stickman king with dot eyes and a small mouth in a tall gold crown and red robe standing between two big piles of shiny gold coins and silver coins, treasury room",
+  "seg": 59,
+  "ref": "stick1"
+ },
+ {
+  "id": "p060_0",
+  "prompt": "a stickman king with dot eyes and a small mouth in a tall gold crown and red robe lounging happily on top of a huge mountain of gold coins, treasury room",
+  "seg": 60,
+  "ref": "stick1"
+ },
+ {
+  "id": "p062_0",
+  "prompt": "a stickman emperor with dot eyes and a small mouth in a laurel wreath and white toga proudly holding up a giant silver coin that shows a simple drawing of his own round stickman head, palace",
+  "seg": 62,
+  "ref": "stick1"
+ },
+ {
+  "id": "p064_0",
+  "prompt": "a stickman Roman emperor with dot eyes and a small mouth in a laurel wreath and purple toga sneakily pouring dull grey metal into a pot of melted silver, dark mint workshop",
+  "seg": 64,
+  "ref": "stick1"
+ },
+ {
+  "id": "p066_0",
+  "prompt": "a stickman market seller with dot eyes and a small mouth in a brown apron frowning and shaking his head at a stickman customer with dot eyes and a small mouth in a blue toga holding out dull grey coins, Roman market stall",
+  "seg": 66,
+  "ref": "stick1"
+ },
+ {
+  "id": "p068_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) struggling to carry a heavy bulging sack of coins, sweating, plain warm background",
+  "seg": 68,
+  "ref": "byte1"
+ },
+ {
+  "id": "p069_0",
+  "prompt": "a stickman merchant with dot eyes and a small mouth in a blue Chinese robe and black cap pushing a wooden cart overloaded with long strings of iron coins, old Chinese street",
+  "seg": 69,
+  "ref": "stick1"
+ },
+ {
+  "id": "p070_0",
+  "prompt": "a stickman shopkeeper with dot eyes and a small mouth in a brown robe behind a counter with chests of coins handing a paper receipt to a stickman merchant with dot eyes and a small mouth in a blue robe and black cap, old Chinese shop",
+  "seg": 70,
+  "ref": "stick1"
+ },
+ {
+  "id": "p071_0",
+  "prompt": "close-up of an old paper banknote with simple wave patterns and a red square seal stamp, no writing, on a wooden table, no people",
+  "seg": 71,
+  "ref": "blank"
+ },
+ {
+  "id": "p072_0",
+  "prompt": "a stickman traveller with dot eyes and a small mouth in a medieval European green cap and brown cloak staring in amazement at a paper banknote in his hands, Chinese palace courtyard",
+  "seg": 72,
+  "ref": "stick1"
+ },
+ {
+  "id": "p073_0",
+  "prompt": "a stickman official with dot eyes and a small mouth in a red robe and black hat staring at a wooden printing press with a greedy grin, dark workshop",
+  "seg": 73,
+  "ref": "stick1"
+ },
+ {
+  "id": "p074_0",
+  "prompt": "same scene and camera, piles of paper banknotes now fly out of the printing press and the official throws his arms up happily",
+  "seg": 74,
+  "from": "p073_0"
+ },
+ {
+  "id": "p076_0",
+  "prompt": "a snowy 1600s Swedish town with red wooden houses and a church, a copper mine entrance on a hill, no people",
+  "seg": 76,
+  "ref": "blank"
+ },
+ {
+  "id": "p077_0",
+  "prompt": "a huge stack of giant square copper plates in a lantern-lit copper mine, no people",
+  "seg": 77,
+  "ref": "blank"
+ },
+ {
+  "id": "p078_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) straining to carry a huge heavy square copper plate past a grocery stall full of vegetables",
+  "seg": 78,
+  "ref": "byte1"
+ },
+ {
+  "id": "p079_0",
+  "prompt": "a stickman banker with dot eyes and a small mouth in a black 1600s coat and white collar handing a paper banknote across a wooden bank counter to a stickman customer with dot eyes and a small mouth in a brown coat and green hat",
+  "seg": 79,
+  "ref": "stick1"
+ },
+ {
+  "id": "p088_0",
+  "prompt": "a neat stack of small sealed foil fish packets on a metal table, plain grey background, no people",
+  "seg": 88,
+  "ref": "blank"
+ },
+ {
+  "id": "p091_0",
+  "prompt": "a stickman diner with dot eyes and a small mouth in a grey 1950s suit and hat handing a small plain card to a stickman waiter with dot eyes and a small mouth in a white jacket and bow tie, 1950s restaurant",
+  "seg": 91,
+  "ref": "stick1"
+ },
+ {
+  "id": "p092_0",
+  "prompt": "a cash machine, a laptop showing a simple bank screen with no writing, and a smartphone being tapped on a card reader, arranged on a counter, bright modern style, no people",
+  "seg": 92,
+  "ref": "blank"
+ },
+ {
+  "id": "p099_0",
+  "prompt": "a mysterious stickman with dot eyes and a small mouth in a dark grey hoodie with the hood up typing on a laptop at night, a glowing plain gold coin floating above the laptop, dark room",
+  "seg": 99,
+  "ref": "stick1"
+ },
+ {
+  "id": "p104_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) at a burger joint counter looking at his smartphone and slapping his forehead",
+  "seg": 104,
+  "ref": "byte1"
+ },
+ {
+  "id": "p105_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) tapping his smartphone on a card reader that shows a big green tick, burger joint counter, smiling",
+  "seg": 105,
+  "ref": "byte1"
+ },
+ {
+  "id": "p106_0",
+  "prompt": "two smartphones side by side with a glowing number flying from one screen to the other, plain warm background, no people",
+  "seg": 106,
+  "ref": "blank"
+ }
+]

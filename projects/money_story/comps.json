@@ -1,0 +1,86 @@
+[
+ {
+  "id": "k053",
+  "bg": "pbg_museum_a.png",
+  "pose": "07_presenting_something_with_both",
+  "x": 0.5,
+  "h": 0.62
+ },
+ {
+  "id": "k063",
+  "bg": "pbg_museum_a.png",
+  "pose": "15_smug_grin_with_arms",
+  "x": 0.3,
+  "h": 0.62
+ },
+ {
+  "id": "k067",
+  "bg": "pbg_museum_a.png",
+  "pose": "04_pointing_straight_up",
+  "x": 0.68,
+  "h": 0.62
+ },
+ {
+  "id": "k083",
+  "bg": "pbg_room_a.png",
+  "pose": "30_holding_both_hands_out",
+  "x": 0.62,
+  "h": 0.62
+ },
+ {
+  "id": "k084",
+  "bg": "pbg_fire_a.png",
+  "pose": "10_shocked_with_both_hands",
+  "x": 0.72,
+  "h": 0.62
+ },
+ {
+  "id": "k087",
+  "bg": "pbg_city_a.png",
+  "pose": "20_having_an_idea_with",
+  "x": 0.35,
+  "h": 0.62
+ },
+ {
+  "id": "k090",
+  "bg": "pbg_city_a.png",
+  "pose": "27_running_fast_to_the",
+  "x": 0.55,
+  "h": 0.62
+ },
+ {
+  "id": "k093",
+  "bg": "pbg_room_a.png",
+  "pose": "19_thinking_with_a_hand",
+  "x": 0.66,
+  "h": 0.62
+ },
+ {
+  "id": "k097",
+  "bg": "pbg_room_a.png",
+  "pose": "06_open_palm_shrug",
+  "x": 0.38,
+  "h": 0.62
+ },
+ {
+  "id": "k098",
+  "bg": "pbg_city_a.png",
+  "pose": "21_looking_up_at_the",
+  "x": 0.62,
+  "h": 0.62
+ },
+ {
+  "id": "k108",
+  "bg": "pbg_burger_a.png",
+  "pose": "32_thumbs_up",
+  "x": 0.5,
+  "h": 0.62
+ },
+ {
+  "id": "k109",
+  "bg": "pbg_burger_a.png",
+  "pose": "31_waving_hello",
+  "x": 0.5,
+  "h": 0.62
+ }
+]
