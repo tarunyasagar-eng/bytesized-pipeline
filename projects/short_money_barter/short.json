@@ -1,0 +1,91 @@
+{
+ "title": "Barter Probably Never Existed",
+ "src": "../money_story/scenes_qwen",
+ "hook": [
+  "YOUR TEXTBOOK",
+  "WAS WRONG"
+ ],
+ "top_title": "THE BARTER MYTH",
+ "segments": [
+  {
+   "text": "Your textbook said that before money, people bartered. A goat for some wheat.",
+   "imgs": [
+    "m013_0_a.png",
+    "m013_1_a.png"
+   ]
+  },
+  {
+   "text": "But what if I don't want a goat? I want shoes.",
+   "imgs": [
+    "m015_0_a.png"
+   ]
+  },
+  {
+   "text": "Now you need someone who has shoes, and also wants a goat. Good luck.",
+   "imgs": [
+    "d016.png"
+   ]
+  },
+  {
+   "text": "When anthropologists looked for a society that really ran on barter like this... they couldn't find one.",
+   "imgs": [
+    "m019_0_a.png",
+    "m019_1_a.png"
+   ]
+  },
+  {
+   "text": "Not one.",
+   "imgs": [
+    "d020.png"
+   ]
+  },
+  {
+   "text": "Instead, you give your neighbour bread. She doesn't pay you. She owes you.",
+   "imgs": [
+    "m022_0_a.png",
+    "m023_0_a.png"
+   ]
+  },
+  {
+   "text": "And when your roof needs fixing, guess who shows up.",
+   "imgs": [
+    "m024_0_a.png"
+   ]
+  },
+  {
+   "text": "That's not barter. That's credit. Debt came before coins.",
+   "imgs": [
+    "m025_0_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHOA!",
+   "seg": 0,
+   "off": 0.6,
+   "sfx": "voice/whoa_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "seg": 4,
+   "off": 0.2,
+   "sfx": "voice/what_m",
+   "rot": 6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "seg": 7,
+   "off": 1.0,
+   "sfx": "voice/omg_m",
+   "rot": -6,
+   "color": "#e63946"
+  }
+ ]
+}

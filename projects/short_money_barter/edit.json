@@ -1,0 +1,131 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../money_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "YOUR TEXTBOOK",
+   "WAS WRONG"
+  ],
+  "until": 2.6
+ },
+ "top_title": "THE BARTER MYTH",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "m013_0_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "m013_1_a.png",
+   "at": 2.272,
+   "move": "push",
+   "group": 0,
+   "transition": "cut"
+  },
+  {
+   "img": "m015_0_a.png",
+   "at": 4.493,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "d016.png",
+   "at": 7.829,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "m019_0_a.png",
+   "at": 12.14,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "m019_1_a.png",
+   "at": 15.552,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "d020.png",
+   "at": 18.964,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "m022_0_a.png",
+   "at": 20.143,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "m023_0_a.png",
+   "at": 22.444,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "m024_0_a.png",
+   "at": 24.745,
+   "move": "drift_r",
+   "group": 6,
+   "transition": "cut"
+  },
+  {
+   "img": "m025_0_a.png",
+   "at": 27.563,
+   "move": "drift",
+   "group": 7,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHOA!",
+   "sfx": "voice/whoa_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 0.65
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
+   "rot": 6,
+   "color": "#e63946",
+   "at": 19.16
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "sfx": "voice/omg_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 28.56
+  }
+ ]
+}

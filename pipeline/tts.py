@@ -117,7 +117,7 @@ def main_kokoro(a, S, voice):
         if seg.get("ch") and i > 0: out.append(np.zeros(int(SR * 0.45), np.float32)); t += 0.45
         seg_t.append(round(t, 3)); ps = pieces(seg["text"])
         for j, (txt, rate, pitch, vol, pause) in enumerate(ps):
-            y, sr = k.create(txt, voice=voice, speed=kokoro_speed(txt), lang="en-us")
+            y, sr = k.create(txt, voice=voice, speed=min(1.45, kokoro_speed(txt) * a.pace), lang="en-us")
             y = np.interp(np.arange(0, len(y), sr / SR), np.arange(len(y)), y).astype(np.float32) * 32767
             loud = np.where(np.abs(y) > 0.02 * np.abs(y).max())[0]
             if len(loud) == 0: raise SystemExit(f"silent clip at segment {i}: {txt!r}")
@@ -142,6 +142,7 @@ async def main():
     ap = argparse.ArgumentParser(); ap.add_argument("project"); ap.add_argument("--voice")
     ap.add_argument("--rate", default="+9%"); ap.add_argument("--pitch", default="+2Hz")
     ap.add_argument("--expressive", action="store_true"); ap.add_argument("--engine", default="edge", choices=["edge", "kokoro"])
+    ap.add_argument("--pace", type=float, default=1.0, help="kokoro: overall pace multiplier (Shorts use ~1.08)")
     a = ap.parse_args()
     S = json.load(open(os.path.join(a.project, "script.json")))
     voice = a.voice or S.get("voice", "en-US-BrianNeural")

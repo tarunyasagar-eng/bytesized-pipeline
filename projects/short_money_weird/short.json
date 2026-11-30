@@ -1,0 +1,87 @@
+{
+ "title": "People Used These as Money",
+ "src": "../money_story/scenes_qwen",
+ "hook": [
+  "FISH WAS",
+  "MONEY?!"
+ ],
+ "top_title": "THE WEIRDEST MONEY",
+ "segments": [
+  {
+   "text": "Shells were money for centuries, across Asia, Africa and the Indian Ocean.",
+   "imgs": [
+    "d038.png",
+    "d040.png"
+   ]
+  },
+  {
+   "text": "Small, shiny, tough, and almost impossible to fake.",
+   "imgs": [
+    "n039_0_a.png"
+   ]
+  },
+  {
+   "text": "In the sixteen hundreds, Sweden made copper money. Giant copper money.",
+   "imgs": [
+    "d077.png"
+   ]
+  },
+  {
+   "text": "The biggest coin weighed almost twenty kilograms. Imagine paying for groceries with that.",
+   "imgs": [
+    "k078.png"
+   ]
+  },
+  {
+   "text": "And in some American prisons, where cash isn't allowed, inmates have used packets of mackerel as money.",
+   "imgs": [
+    "d088.png"
+   ]
+  },
+  {
+   "text": "Fish. Shells. Stones. Paper. Money is anything enough people agree it is.",
+   "imgs": [
+    "d089.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHOA!",
+   "seg": 0,
+   "off": 0.6,
+   "sfx": "voice/whoa_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "tag",
+   "text": "~20 kg COIN",
+   "seg": 3,
+   "off": 0.8,
+   "dur": 3.0,
+   "x": 540,
+   "y": 620,
+   "size": 96
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "seg": 4,
+   "off": 2.5,
+   "sfx": "voice/what_m",
+   "rot": 6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "seg": 5,
+   "off": 1.5,
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

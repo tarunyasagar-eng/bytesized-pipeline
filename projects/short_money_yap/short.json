@@ -1,0 +1,103 @@
+{
+ "title": "This Money Weighed 4 Tonnes",
+ "src": "../money_story/scenes_qwen",
+ "hook": [
+  "THIS MONEY",
+  "WEIGHS 4 TONNES"
+ ],
+ "top_title": "THE STONE MONEY OF YAP",
+ "segments": [
+  {
+   "text": "Imagine paying for something with a stone heavier than a car.",
+   "imgs": [
+    "d045.png"
+   ]
+  },
+  {
+   "text": "On the tiny Pacific island of Yap, that was real money. Giant stone discs called rai.",
+   "imgs": [
+    "d043.png",
+    "n044_0_a.png"
+   ]
+  },
+  {
+   "text": "The biggest are three and a half metres wide, and weigh around four tonnes.",
+   "imgs": [
+    "n044_1_a.png"
+   ]
+  },
+  {
+   "text": "They were carved on another island, and brought home across the open ocean.",
+   "imgs": [
+    "n046_0_a.png",
+    "n046_1_a.png"
+   ]
+  },
+  {
+   "text": "Way too heavy to move. So when a stone changed owners... it just stayed put. Everyone remembered who owned it.",
+   "imgs": [
+    "n047_0_a.png",
+    "n048_1_a.png"
+   ]
+  },
+  {
+   "text": "And one stone sank to the bottom of the sea on the way home.",
+   "imgs": [
+    "d049.png",
+    "d010s.png"
+   ]
+  },
+  {
+   "text": "Nobody ever saw it again. But the family was still considered rich. Because everyone agreed it was theirs.",
+   "imgs": [
+    "n050_0_a.png",
+    "n050_1_a.png"
+   ]
+  },
+  {
+   "text": "Money nobody can see, that everybody agrees exists. Sound familiar? That's your bank balance.",
+   "imgs": [
+    "n051_0_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "seg": 0,
+   "off": 0.6,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "tag",
+   "text": "~4 TONNES",
+   "seg": 2,
+   "off": 0.3,
+   "dur": 3.0,
+   "x": 540,
+   "y": 620,
+   "size": 96
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "seg": 5,
+   "off": 1.2,
+   "sfx": "voice/omg_long",
+   "rot": 6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "seg": 7,
+   "off": 1.5,
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

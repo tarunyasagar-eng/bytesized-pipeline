@@ -1,0 +1,83 @@
+{
+ "title": "How Rome Ruined Its Own Money",
+ "src": "../money_story/scenes_qwen",
+ "hook": [
+  "ROME CHEATED",
+  "ITS OWN MONEY"
+ ],
+ "top_title": "SHRINKING SILVER",
+ "segments": [
+  {
+   "text": "If you're an emperor and you need more money, why not just put less silver in each coin?",
+   "imgs": [
+    "d064.png"
+   ]
+  },
+  {
+   "text": "That's exactly what Rome did.",
+   "imgs": [
+    "k063.png"
+   ]
+  },
+  {
+   "text": "Over a couple of hundred years, the silver in Roman coins fell from almost pure, to just a few percent.",
+   "imgs": [
+    "d065.png"
+   ]
+  },
+  {
+   "text": "People noticed. Prices soared. And trust in Roman money crumbled.",
+   "imgs": [
+    "d066.png"
+   ]
+  },
+  {
+   "text": "Centuries later, governments found an even easier trick. Just print more.",
+   "imgs": [
+    "d073.png",
+    "k074.png"
+   ]
+  },
+  {
+   "text": "Print too much, and every note buys less and less. That's inflation.",
+   "imgs": [
+    "d075.png"
+   ]
+  },
+  {
+   "text": "In two thousand nine, Zimbabwe printed a one hundred trillion dollar note. Within weeks, it was almost worthless.",
+   "imgs": [
+    "d086.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHOA!",
+   "seg": 0,
+   "off": 0.6,
+   "sfx": "voice/whoa_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "seg": 2,
+   "off": 3.0,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "seg": 6,
+   "off": 2.5,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  }
+ ]
+}

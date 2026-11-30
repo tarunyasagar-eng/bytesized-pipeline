@@ -1,0 +1,112 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../money_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "FISH WAS",
+   "MONEY?!"
+  ],
+  "until": 2.6
+ },
+ "top_title": "THE WEIRDEST MONEY",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "d038.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "d040.png",
+   "at": 2.225,
+   "move": "push",
+   "group": 0,
+   "transition": "cut"
+  },
+  {
+   "img": "n039_0_a.png",
+   "at": 4.401,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "d077.png",
+   "at": 7.592,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "k078.png",
+   "at": 11.961,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "d088.png",
+   "at": 17.02,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "d089.png",
+   "at": 22.545,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHOA!",
+   "sfx": "voice/whoa_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 0.65
+  },
+  {
+   "type": "tag",
+   "text": "~20 kg COIN",
+   "x": 540,
+   "y": 620,
+   "size": 96,
+   "at": 12.76,
+   "until": 15.76
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
+   "rot": 6,
+   "color": "#e63946",
+   "at": 19.52
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f",
+   "at": 24.05
+  }
+ ]
+}
