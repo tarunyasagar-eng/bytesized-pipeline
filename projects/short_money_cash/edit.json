@@ -84,15 +84,6 @@
    "at": 0.65
   },
   {
-   "type": "tag",
-   "text": "ONLY ~3% IS CASH",
-   "x": 540,
-   "y": 620,
-   "size": 90,
-   "at": 7.55,
-   "until": 10.55
-  },
-  {
    "type": "react",
    "text": "WHAT?!",
    "sfx": "voice/what_m",

@@ -56,16 +56,6 @@
    "color": "#e63946"
   },
   {
-   "type": "tag",
-   "text": "ONLY ~3% IS CASH",
-   "seg": 1,
-   "off": 1.2,
-   "dur": 3.0,
-   "x": 540,
-   "y": 620,
-   "size": 90
-  },
-  {
    "type": "react",
    "text": "WHAT?!",
    "seg": 2,
