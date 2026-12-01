@@ -72,7 +72,7 @@ def check(path):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("dir"); ap.add_argument("--sheets"); ap.add_argument("--json"); ap.add_argument("--only", nargs="*")
     a = ap.parse_args()
-    fs = sorted(f for f in os.listdir(a.dir) if f.endswith(".png") and (not a.only or any(f.startswith(o) for o in a.only)))
+    fs = sorted(f for f in os.listdir(a.dir) if f.lower().endswith((".png", ".jpg", ".jpeg", ".webp")) and (not a.only or any(f.startswith(o) for o in a.only)))
     rep = {f: check(os.path.join(a.dir, f)) for f in fs}
     for f, r in rep.items():
         if r["flags"]: print(f, r["flags"], "heads", r["heads"], "eyes", r["eyes"])
