@@ -58,3 +58,7 @@ After the weekly Kaggle GPU quota resets (Saturday 00:00 UTC). Budget: at most a
 - **Same settings and gate:** SDXL base + Lightning, rank 32, plus a Byte-specific gate (on-model cap and hoodie,
   exactly one Byte, no clones). It goes into production only if it passes side by side against Qwen.
 - **Budget:** about 1 h of GPU for training and the gate.
+
+## Parallax test (2026-12-01): owner declined
+2.5D parallax (Depth Anything V2 Small on Kaggle CPU, `pipeline/parallax.py`, `pipeline/depth_maps.py`) was tested on 5 money frames.
+The owner said not to add it. Keep the flat camera moves. The tools are kept but unused; don't propose parallax again unless asked.
