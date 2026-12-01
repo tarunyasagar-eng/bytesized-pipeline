@@ -3,6 +3,10 @@
  "voice": "en-US-BrianNeural",
  "segments": [
   {
+   "text": "Your textbook lied to you about money.",
+   "pause": 1.03
+  },
+  {
    "text": "Your textbook said that before money, people bartered. A goat for some wheat."
   },
   {
@@ -15,7 +19,8 @@
    "text": "When anthropologists looked for a society that really ran on barter like this... they couldn't find one."
   },
   {
-   "text": "Not one."
+   "text": "Not one.",
+   "pause": 1.35
   },
   {
    "text": "Instead, you give your neighbour bread. She doesn't pay you. She owes you."
@@ -24,7 +29,8 @@
    "text": "And when your roof needs fixing, guess who shows up."
   },
   {
-   "text": "That's not barter. That's credit. Debt came before coins."
+   "text": "That's not barter. That's credit. Debt came before coins.",
+   "pause": 1.54
   }
  ]
 }

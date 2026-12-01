@@ -20,112 +20,122 @@
    "YOUR TEXTBOOK",
    "WAS WRONG"
   ],
-  "until": 2.6
+  "until": 1.96
  },
  "top_title": "THE BARTER MYTH",
  "keywords": [],
  "shots": [
   {
-   "img": "m013_0_a.png",
+   "img": "k018.png",
    "at": 0.05,
    "move": "punch",
    "group": 0
   },
   {
-   "img": "m013_1_a.png",
-   "at": 2.272,
-   "move": "push",
-   "group": 0,
-   "transition": "cut"
-  },
-  {
-   "img": "m015_0_a.png",
-   "at": 4.493,
+   "img": "m013_0_a.png",
+   "at": 2.966,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
-   "img": "d016.png",
-   "at": 7.829,
+   "img": "m013_1_a.png",
+   "at": 5.188,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "m015_0_a.png",
+   "at": 7.409,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
+   "img": "d016.png",
+   "at": 10.745,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
    "img": "m019_0_a.png",
-   "at": 12.14,
-   "move": "drift_l",
-   "group": 3,
-   "transition": "cut"
-  },
-  {
-   "img": "m019_1_a.png",
-   "at": 15.552,
-   "move": "drift_l",
-   "group": 3,
-   "transition": "cut"
-  },
-  {
-   "img": "d020.png",
-   "at": 18.964,
+   "at": 15.056,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
+   "img": "m019_1_a.png",
+   "at": 18.468,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "d020.png",
+   "at": 21.88,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
    "img": "m022_0_a.png",
-   "at": 20.143,
-   "move": "push",
-   "group": 5,
-   "transition": "cut"
-  },
-  {
-   "img": "m023_0_a.png",
-   "at": 22.444,
-   "move": "push",
-   "group": 5,
-   "transition": "cut"
-  },
-  {
-   "img": "m024_0_a.png",
-   "at": 24.745,
+   "at": 24.029,
    "move": "drift_r",
    "group": 6,
    "transition": "cut"
   },
   {
-   "img": "m025_0_a.png",
-   "at": 27.563,
+   "img": "m023_0_a.png",
+   "at": 26.33,
+   "move": "drift_r",
+   "group": 6,
+   "transition": "cut"
+  },
+  {
+   "img": "m024_0_a.png",
+   "at": 28.631,
    "move": "drift",
    "group": 7,
+   "transition": "cut"
+  },
+  {
+   "img": "m025_0_a.png",
+   "at": 31.449,
+   "move": "drift_l",
+   "group": 8,
    "transition": "cut"
   }
  ],
  "overlays": [
   {
    "type": "react",
-   "text": "WHOA!",
-   "sfx": "voice/whoa_m",
-   "rot": -6,
-   "color": "#e63946",
-   "at": 0.65
-  },
-  {
-   "type": "react",
    "text": "WHAT?!",
    "sfx": "voice/what_m",
-   "rot": 6,
+   "rot": -6,
    "color": "#e63946",
-   "at": 19.16
+   "at": 1.96,
+   "dur": 1.0
   },
   {
    "type": "react",
    "text": "OMGG!",
    "sfx": "voice/omg_m",
-   "rot": -6,
+   "rot": 6,
    "color": "#e63946",
-   "at": 28.56
+   "at": 22.69,
+   "dur": 1.1
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m",
+   "rot": -6,
+   "color": "#2a9d8f",
+   "at": 35.72,
+   "dur": 1.29
   }
  ]
 }

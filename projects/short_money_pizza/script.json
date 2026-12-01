@@ -3,6 +3,10 @@
  "voice": "en-US-BrianNeural",
  "segments": [
   {
+   "text": "Two pizzas. Hundreds of millions of dollars.",
+   "pause": 1.03
+  },
+  {
    "text": "These might be the most expensive pizzas in history."
   },
   {
@@ -15,10 +19,12 @@
    "text": "Back then, that was a fun experiment."
   },
   {
-   "text": "But years later, those same ten thousand bitcoins were worth hundreds of millions of dollars."
+   "text": "But years later, those same ten thousand bitcoins were worth hundreds of millions of dollars.",
+   "pause": 1.79
   },
   {
-   "text": "Two pizzas. Would you still have eaten them?"
+   "text": "Two pizzas. Would you still have eaten them?",
+   "pause": 1.69
   }
  ]
 }

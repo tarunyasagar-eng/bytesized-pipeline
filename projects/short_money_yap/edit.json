@@ -20,127 +20,136 @@
    "THIS MONEY",
    "WEIGHS 4 TONNES"
   ],
-  "until": 2.6
+  "until": 1.54
  },
  "top_title": "THE STONE MONEY OF YAP",
  "keywords": [],
  "shots": [
   {
-   "img": "d045.png",
+   "img": "n047_0_a.png",
    "at": 0.05,
    "move": "punch",
    "group": 0
   },
   {
+   "img": "d045.png",
+   "at": 2.54,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
    "img": "d043.png",
-   "at": 3.385,
-   "move": "drift_r",
-   "group": 1,
-   "transition": "cut"
-  },
-  {
-   "img": "n044_0_a.png",
-   "at": 6.05,
-   "move": "drift_r",
-   "group": 1,
-   "transition": "cut"
-  },
-  {
-   "img": "n044_1_a.png",
-   "at": 8.716,
+   "at": 5.876,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
-   "img": "n046_0_a.png",
-   "at": 12.912,
+   "img": "n044_0_a.png",
+   "at": 8.541,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n044_1_a.png",
+   "at": 11.206,
    "move": "drift_l",
    "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "n046_0_a.png",
+   "at": 15.403,
+   "move": "pull",
+   "group": 4,
    "transition": "cut"
   },
   {
    "img": "n046_1_a.png",
-   "at": 14.91,
-   "move": "drift_l",
-   "group": 3,
+   "at": 17.401,
+   "move": "pull",
+   "group": 4,
    "transition": "cut"
   },
   {
    "img": "n047_0_a.png",
-   "at": 16.908,
-   "move": "pull",
-   "group": 4,
+   "at": 19.398,
+   "move": "push",
+   "group": 5,
    "transition": "cut"
   },
   {
    "img": "n048_1_a.png",
-   "at": 20.538,
-   "move": "pull",
-   "group": 4,
+   "at": 23.028,
+   "move": "push",
+   "group": 5,
    "transition": "cut"
   },
   {
    "img": "d049.png",
-   "at": 24.168,
-   "move": "push",
-   "group": 5,
+   "at": 26.658,
+   "move": "drift_r",
+   "group": 6,
    "transition": "cut"
   },
   {
    "img": "d010s.png",
-   "at": 25.626,
-   "move": "push",
-   "group": 5,
+   "at": 28.641,
+   "move": "drift_r",
+   "group": 6,
    "transition": "cut"
   },
   {
    "img": "n050_0_a.png",
-   "at": 27.084,
-   "move": "drift_r",
-   "group": 6,
+   "at": 30.624,
+   "move": "drift",
+   "group": 7,
    "transition": "cut"
   },
   {
    "img": "n050_1_a.png",
-   "at": 30.192,
-   "move": "drift_r",
-   "group": 6,
+   "at": 33.733,
+   "move": "drift",
+   "group": 7,
    "transition": "cut"
   },
   {
    "img": "n051_0_a.png",
-   "at": 33.3,
-   "move": "drift",
-   "group": 7,
+   "at": 36.841,
+   "move": "drift_l",
+   "group": 8,
    "transition": "cut"
   }
  ],
  "overlays": [
-  {
-   "type": "react",
-   "text": "WHAT?!",
-   "sfx": "voice/what_m",
-   "rot": -6,
-   "color": "#e63946",
-   "at": 0.65
-  },
   {
    "type": "tag",
    "text": "~4 TONNES",
    "x": 540,
    "y": 620,
    "size": 96,
-   "at": 9.02,
-   "until": 12.02
+   "at": 11.51,
+   "until": 14.51
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 1.54,
+   "dur": 1.0
   },
   {
    "type": "react",
    "text": "OMGG!",
-   "sfx": "voice/omg_long",
+   "sfx": "voice/omg_m",
    "rot": 6,
    "color": "#e63946",
-   "at": 25.37
+   "at": 29.31,
+   "dur": 1.1
   },
   {
    "type": "react",
@@ -148,7 +157,8 @@
    "sfx": "voice/wow_m2",
    "rot": -6,
    "color": "#2a9d8f",
-   "at": 34.8
+   "at": 42.95,
+   "dur": 1.44
   }
  ]
 }

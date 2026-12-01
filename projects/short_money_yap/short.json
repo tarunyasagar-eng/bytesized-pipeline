@@ -8,6 +8,12 @@
  "top_title": "THE STONE MONEY OF YAP",
  "segments": [
   {
+   "text": "This money weighed four tonnes.",
+   "imgs": [
+    "n047_0_a.png"
+   ]
+  },
+  {
    "text": "Imagine paying for something with a stone heavier than a car.",
    "imgs": [
     "d045.png"
@@ -63,18 +69,9 @@
  ],
  "overlays": [
   {
-   "type": "react",
-   "text": "WHAT?!",
-   "seg": 0,
-   "off": 0.6,
-   "sfx": "voice/what_m",
-   "rot": -6,
-   "color": "#e63946"
-  },
-  {
    "type": "tag",
    "text": "~4 TONNES",
-   "seg": 2,
+   "seg": 3,
    "off": 0.3,
    "dur": 3.0,
    "x": 540,
@@ -83,18 +80,24 @@
   },
   {
    "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
    "text": "OMGG!",
-   "seg": 5,
-   "off": 1.2,
-   "sfx": "voice/omg_long",
+   "after": 6,
+   "sfx": "voice/omg_m",
    "rot": 6,
    "color": "#e63946"
   },
   {
    "type": "react",
    "text": "WOWWW!",
-   "seg": 7,
-   "off": 1.5,
+   "after": 8,
    "sfx": "voice/wow_m2",
    "rot": -6,
    "color": "#2a9d8f"

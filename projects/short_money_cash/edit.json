@@ -20,76 +20,85 @@
    "97% OF MONEY",
    "ISN'T REAL?"
   ],
-  "until": 2.6
+  "until": 1.76
  },
  "top_title": "WHERE IS ALL THE MONEY?",
  "keywords": [],
  "shots": [
   {
-   "img": "k093.png",
+   "img": "d095.png",
    "at": 0.05,
    "move": "punch",
    "group": 0
   },
   {
-   "img": "d094.png",
-   "at": 6.35,
+   "img": "k093.png",
+   "at": 2.75,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
-   "img": "d095.png",
-   "at": 10.55,
+   "img": "d094.png",
+   "at": 9.05,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
+   "img": "d095.png",
+   "at": 13.25,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
    "img": "d082.png",
-   "at": 14.179,
-   "move": "drift_l",
-   "group": 3,
-   "transition": "cut"
-  },
-  {
-   "img": "k083.png",
-   "at": 17.302,
-   "move": "drift_l",
-   "group": 3,
-   "transition": "cut"
-  },
-  {
-   "img": "d106.png",
-   "at": 20.425,
+   "at": 17.929,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
-   "img": "k108.png",
-   "at": 27.677,
+   "img": "k083.png",
+   "at": 21.051,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "d106.png",
+   "at": 24.174,
    "move": "push",
    "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "k108.png",
+   "at": 31.426,
+   "move": "drift_r",
+   "group": 6,
    "transition": "cut"
   }
  ],
  "overlays": [
   {
    "type": "react",
-   "text": "WHOA!",
-   "sfx": "voice/whoa_m",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
    "rot": -6,
    "color": "#e63946",
-   "at": 0.65
+   "at": 1.76,
+   "dur": 1.0
   },
   {
    "type": "react",
-   "text": "WHAT?!",
-   "sfx": "voice/what_m",
+   "text": "OMGG!",
+   "sfx": "voice/omg_m",
    "rot": 6,
    "color": "#e63946",
-   "at": 11.15
+   "at": 16.58,
+   "dur": 1.1
   },
   {
    "type": "react",
@@ -97,7 +106,8 @@
    "sfx": "voice/wow_m",
    "rot": -6,
    "color": "#2a9d8f",
-   "at": 28.68
+   "at": 35.02,
+   "dur": 1.29
   }
  ]
 }

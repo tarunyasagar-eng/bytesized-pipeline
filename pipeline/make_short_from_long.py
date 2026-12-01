@@ -15,8 +15,16 @@ S = json.load(open(P("short.json")))
 for seg in S["segments"]:
     for im in seg["imgs"]:
         assert os.path.exists(os.path.join(a.proj, S["src"], im)), im
+import wave as _wave
+VOICE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "sfx")
+def clip_len(name):
+    with _wave.open(os.path.join(VOICE_DIR, name + ".wav")) as w: return w.getnframes() / w.getframerate()
+REACT_AFTER = {o["after"]: o for o in S.get("overlays", []) if o.get("type") == "react" and "after" in o}
+bad = [o for o in S.get("overlays", []) if o.get("type") == "react" and "after" not in o]
+if bad: sys.exit("react overlays must use {'after': <segment index>} so they play in a gap, never over speech")
 json.dump({"title": S["title"], "voice": S.get("voice", "en-US-BrianNeural"),
-           "segments": [{"text": s["text"]} for s in S["segments"]]}, open(P("script.json"), "w"), indent=1)
+           "segments": [dict({"text": s["text"]}, **({"pause": round(clip_len(REACT_AFTER[i]["sfx"]) + 0.25, 2)} if i in REACT_AFTER else {}))
+                        for i, s in enumerate(S["segments"])]}, open(P("script.json"), "w"), indent=1)
 py = sys.executable; here = os.path.dirname(os.path.abspath(__file__))
 tts_cmd = [py, os.path.join(here, "tts.py"), a.proj] + (["--engine", "kokoro", "--voice", a.voice, "--pace", a.pace] if a.engine == "kokoro" else ["--rate", a.rate])
 subprocess.run(tts_cmd, check=True)
@@ -28,15 +36,24 @@ for i, seg in enumerate(S["segments"]):
     for k, im in enumerate(seg["imgs"]):
         shots.append({"img": im, "at": round(t0 + k * (t1 - t0) / n, 3), "move": "punch" if i == 0 and k == 0 else MOVES[i % len(MOVES)],
                       "group": i, **({"transition": "cut"} if k or i else {})})
+seg_end = {i: max(w["t"] + w["d"] for w in Wd["words"] if w["seg"] == i) for i in range(len(S["segments"]))}
+reacts = []
+for i, o in sorted(REACT_AFTER.items()):
+    at = round(seg_end[i] + 0.06, 2); ln = clip_len(o["sfx"])
+    if ln > 1.6: sys.exit(f"reaction clip {o['sfx']} is {ln:.1f}s; use a short one (<=1.6s) so the pause stays snappy")
+    nxt = min([w["t"] for w in Wd["words"] if w["t"] > seg_end[i] + 0.01] or [1e9])
+    if at + ln > nxt + 0.02: sys.exit(f"reaction after segment {i} would overlap the next line ({at + ln:.2f} > {nxt:.2f})")
+    reacts.append(dict({k: v for k, v in o.items() if k != "after"}, at=at, dur=round(max(1.0, ln), 2)))
+first_react = min([r["at"] for r in reacts if r["at"] < seg_end[0] + 0.2] or [None]) if 0 in REACT_AFTER else None
 E0 = {"layout": "panel", "panel_y": 520, "scene_dir": S["src"], "output": "final_short.mp4", "captions": True,
       "caption_style": {"y": 1520, "size": 108, "max_w": 980, "words": 3, "highlight": False, "pop": True, "stroke": 22},
-      "music_volume": 0.075, "vo_volume": 1.15, "hook": {"lines": S["hook"], "until": 2.6}, "top_title": S.get("top_title", ""),
+      "music_volume": 0.075, "vo_volume": 1.15, "hook": {"lines": S["hook"], "until": round(first_react, 2) if first_react else 2.6}, "top_title": S.get("top_title", ""),
       "keywords": S.get("keywords", []), "shots": shots,
       # overlays may be anchored to a segment: {"seg": 3, "off": 0.4, ...} -> absolute time after TTS
       "overlays": [dict({k: v for k, v in o.items() if k not in ("seg", "off", "dur")},
                         **({"at": round(seg_t[o["seg"]] + o.get("off", 0.3), 2)} if "seg" in o else {}),
                         **({"until": round(seg_t[o["seg"]] + o.get("off", 0.3) + o["dur"], 2)} if "dur" in o else {}))
-                   for o in S.get("overlays", [])]}
+                   for o in S.get("overlays", []) if o.get("type") != "react"] + reacts}
 json.dump(E0, open(P("edit.json"), "w"), indent=1)
 subprocess.run([py, os.path.join(here, "music_explainer.py"), P("music.wav"), "--seconds", str(round(Wd["total"] + 3, 1)), "--style", "groove"], check=True)
 print(len(shots), "shots, avg", round(seg_t[-1] / len(shots), 2), "s, length", round(Wd["total"], 1), "s")

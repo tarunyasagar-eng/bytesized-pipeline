@@ -8,6 +8,12 @@
  "top_title": "SHRINKING SILVER",
  "segments": [
   {
+   "text": "Rome secretly cheated its own people.",
+   "imgs": [
+    "d062.png"
+   ]
+  },
+  {
    "text": "If you're an emperor and you need more money, why not just put less silver in each coin?",
    "imgs": [
     "d064.png"
@@ -54,30 +60,27 @@
  "overlays": [
   {
    "type": "react",
-   "text": "WHOA!",
-   "seg": 0,
-   "off": 0.6,
-   "sfx": "voice/whoa_m",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
    "rot": -6,
    "color": "#e63946"
   },
   {
    "type": "react",
    "text": "OMGG!",
-   "seg": 2,
-   "off": 3.0,
+   "after": 3,
    "sfx": "voice/omg_m",
    "rot": 6,
    "color": "#e63946"
   },
   {
    "type": "react",
-   "text": "WHAT?!",
-   "seg": 6,
-   "off": 2.5,
-   "sfx": "voice/what_m",
+   "text": "WOWWW!",
+   "after": 7,
+   "sfx": "voice/wow_m2",
    "rot": -6,
-   "color": "#e63946"
+   "color": "#2a9d8f"
   }
  ]
 }

@@ -8,6 +8,12 @@
  "top_title": "THE WEIRDEST MONEY",
  "segments": [
   {
+   "text": "People once paid with fish.",
+   "imgs": [
+    "d088.png"
+   ]
+  },
+  {
    "text": "Shells were money for centuries, across Asia, Africa and the Indian Ocean.",
    "imgs": [
     "d038.png",
@@ -47,18 +53,9 @@
  ],
  "overlays": [
   {
-   "type": "react",
-   "text": "WHOA!",
-   "seg": 0,
-   "off": 0.6,
-   "sfx": "voice/whoa_m",
-   "rot": -6,
-   "color": "#e63946"
-  },
-  {
    "type": "tag",
    "text": "~20 kg COIN",
-   "seg": 3,
+   "seg": 4,
    "off": 0.8,
    "dur": 3.0,
    "x": 540,
@@ -68,18 +65,24 @@
   {
    "type": "react",
    "text": "WHAT?!",
-   "seg": 4,
-   "off": 2.5,
+   "after": 0,
    "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 5,
+   "sfx": "voice/omg_m",
    "rot": 6,
    "color": "#e63946"
   },
   {
    "type": "react",
    "text": "WOWWW!",
-   "seg": 5,
-   "off": 1.5,
-   "sfx": "voice/wow_m2",
+   "after": 6,
+   "sfx": "voice/wow_m",
    "rot": -6,
    "color": "#2a9d8f"
   }

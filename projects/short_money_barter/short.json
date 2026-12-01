@@ -8,6 +8,12 @@
  "top_title": "THE BARTER MYTH",
  "segments": [
   {
+   "text": "Your textbook lied to you about money.",
+   "imgs": [
+    "k018.png"
+   ]
+  },
+  {
    "text": "Your textbook said that before money, people bartered. A goat for some wheat.",
    "imgs": [
     "m013_0_a.png",
@@ -62,30 +68,27 @@
  "overlays": [
   {
    "type": "react",
-   "text": "WHOA!",
-   "seg": 0,
-   "off": 0.6,
-   "sfx": "voice/whoa_m",
-   "rot": -6,
-   "color": "#e63946"
-  },
-  {
-   "type": "react",
    "text": "WHAT?!",
-   "seg": 4,
-   "off": 0.2,
+   "after": 0,
    "sfx": "voice/what_m",
-   "rot": 6,
+   "rot": -6,
    "color": "#e63946"
   },
   {
    "type": "react",
    "text": "OMGG!",
-   "seg": 7,
-   "off": 1.0,
+   "after": 5,
    "sfx": "voice/omg_m",
-   "rot": -6,
+   "rot": 6,
    "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 8,
+   "sfx": "voice/wow_m",
+   "rot": -6,
+   "color": "#2a9d8f"
   }
  ]
 }

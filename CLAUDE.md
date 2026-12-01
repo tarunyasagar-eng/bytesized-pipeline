@@ -34,7 +34,12 @@
      If a frame still fails, swap in a pose-library composite or drop it (hold the previous frame).
 - Shorts:
   - Hook card plus impact SFX in the first second, and a meme reaction voice by about 1 s.
-  - Reactions on key moments (`react` overlays; CC0 clips in `assets/sfx/voice`).
+  - First line is a short hook (8 words or fewer) that pulls the viewer in.
+  - Reactions on key moments (`react` overlays; CC0 clips in `assets/sfx/voice`, 1.6 s or shorter).
+    **Never over speech** (owner, 2026-12-01).
+    - Anchor each reaction with `{"after": <segment>}`. `make_short_from_long.py` adds a pause to that line, plays the reaction
+      right after its last word, and refuses to build if a reaction would overlap the next line.
+    - The first reaction comes right after the hook line.
   - No profanity (no "WTF"), to protect monetisation.
 - Sound effects/music: only original synthesis or CC0/clearly licensed for commercial use. No Content-ID evasion.
 - Uploads:

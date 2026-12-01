@@ -3,6 +3,10 @@
  "voice": "en-US-BrianNeural",
  "segments": [
   {
+   "text": "This money weighed four tonnes.",
+   "pause": 1.03
+  },
+  {
    "text": "Imagine paying for something with a stone heavier than a car."
   },
   {
@@ -18,13 +22,15 @@
    "text": "Way too heavy to move. So when a stone changed owners... it just stayed put. Everyone remembered who owned it."
   },
   {
-   "text": "And one stone sank to the bottom of the sea on the way home."
+   "text": "And one stone sank to the bottom of the sea on the way home.",
+   "pause": 1.35
   },
   {
    "text": "Nobody ever saw it again. But the family was still considered rich. Because everyone agreed it was theirs."
   },
   {
-   "text": "Money nobody can see, that everybody agrees exists. Sound familiar? That's your bank balance."
+   "text": "Money nobody can see, that everybody agrees exists. Sound familiar? That's your bank balance.",
+   "pause": 1.69
   }
  ]
 }

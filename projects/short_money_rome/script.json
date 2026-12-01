@@ -3,13 +3,18 @@
  "voice": "en-US-BrianNeural",
  "segments": [
   {
+   "text": "Rome secretly cheated its own people.",
+   "pause": 1.03
+  },
+  {
    "text": "If you're an emperor and you need more money, why not just put less silver in each coin?"
   },
   {
    "text": "That's exactly what Rome did."
   },
   {
-   "text": "Over a couple of hundred years, the silver in Roman coins fell from almost pure, to just a few percent."
+   "text": "Over a couple of hundred years, the silver in Roman coins fell from almost pure, to just a few percent.",
+   "pause": 1.35
   },
   {
    "text": "People noticed. Prices soared. And trust in Roman money crumbled."
@@ -21,7 +26,8 @@
    "text": "Print too much, and every note buys less and less. That's inflation."
   },
   {
-   "text": "In two thousand nine, Zimbabwe printed a one hundred trillion dollar note. Within weeks, it was almost worthless."
+   "text": "In two thousand nine, Zimbabwe printed a one hundred trillion dollar note. Within weeks, it was almost worthless.",
+   "pause": 1.69
   }
  ]
 }

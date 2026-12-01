@@ -3,6 +3,10 @@
  "voice": "en-US-BrianNeural",
  "segments": [
   {
+   "text": "People once paid with fish.",
+   "pause": 1.03
+  },
+  {
    "text": "Shells were money for centuries, across Asia, Africa and the Indian Ocean."
   },
   {
@@ -15,10 +19,12 @@
    "text": "The biggest coin weighed almost twenty kilograms. Imagine paying for groceries with that."
   },
   {
-   "text": "And in some American prisons, where cash isn't allowed, inmates have used packets of mackerel as money."
+   "text": "And in some American prisons, where cash isn't allowed, inmates have used packets of mackerel as money.",
+   "pause": 1.35
   },
   {
-   "text": "Fish. Shells. Stones. Paper. Money is anything enough people agree it is."
+   "text": "Fish. Shells. Stones. Paper. Money is anything enough people agree it is.",
+   "pause": 1.54
   }
  ]
 }

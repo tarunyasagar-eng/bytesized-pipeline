@@ -20,75 +20,83 @@
    "ROME CHEATED",
    "ITS OWN MONEY"
   ],
-  "until": 2.6
+  "until": 2.14
  },
  "top_title": "SHRINKING SILVER",
  "keywords": [],
  "shots": [
   {
-   "img": "d064.png",
+   "img": "d062.png",
    "at": 0.05,
    "move": "punch",
    "group": 0
   },
   {
-   "img": "k063.png",
-   "at": 5.269,
+   "img": "d064.png",
+   "at": 3.149,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
-   "img": "d065.png",
-   "at": 7.092,
+   "img": "k063.png",
+   "at": 8.368,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
-   "img": "d066.png",
-   "at": 13.692,
+   "img": "d065.png",
+   "at": 10.191,
    "move": "drift_l",
    "group": 3,
    "transition": "cut"
   },
   {
+   "img": "d066.png",
+   "at": 17.841,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
    "img": "d073.png",
-   "at": 18.641,
-   "move": "pull",
-   "group": 4,
-   "transition": "cut"
-  },
-  {
-   "img": "k074.png",
-   "at": 20.902,
-   "move": "pull",
-   "group": 4,
-   "transition": "cut"
-  },
-  {
-   "img": "d075.png",
-   "at": 23.163,
+   "at": 22.79,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
-   "img": "d086.png",
-   "at": 27.531,
+   "img": "k074.png",
+   "at": 25.051,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "d075.png",
+   "at": 27.312,
    "move": "drift_r",
    "group": 6,
+   "transition": "cut"
+  },
+  {
+   "img": "d086.png",
+   "at": 31.68,
+   "move": "drift",
+   "group": 7,
    "transition": "cut"
   }
  ],
  "overlays": [
   {
    "type": "react",
-   "text": "WHOA!",
-   "sfx": "voice/whoa_m",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
    "rot": -6,
    "color": "#e63946",
-   "at": 0.65
+   "at": 2.14,
+   "dur": 1.0
   },
   {
    "type": "react",
@@ -96,15 +104,17 @@
    "sfx": "voice/omg_m",
    "rot": 6,
    "color": "#e63946",
-   "at": 10.09
+   "at": 16.51,
+   "dur": 1.1
   },
   {
    "type": "react",
-   "text": "WHAT?!",
-   "sfx": "voice/what_m",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m2",
    "rot": -6,
-   "color": "#e63946",
-   "at": 30.03
+   "color": "#2a9d8f",
+   "at": 38.16,
+   "dur": 1.44
   }
  ]
 }
