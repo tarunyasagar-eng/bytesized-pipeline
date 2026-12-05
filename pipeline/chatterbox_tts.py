@@ -6,7 +6,7 @@ import argparse, json, os, shutil, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_scenes import kaggle, OWNER
 ap = argparse.ArgumentParser(); ap.add_argument("lines"); ap.add_argument("out"); ap.add_argument("--settings", nargs="+", default=["0.5:0.5", "0.7:0.3", "0.9:0.3"])
-ap.add_argument("--slug", default="bytesized-chatterbox"); a = ap.parse_args()
+ap.add_argument("--slug", default="bytesized-chatterbox"); ap.add_argument("--attach", action="store_true"); a = ap.parse_args()
 lines = json.load(open(a.lines))
 SRC = r'''
 import subprocess, sys, json, os
@@ -31,10 +31,10 @@ open(f"{work}/tts.py", "w").write(SRC)
 json.dump({"id": f"{OWNER}/{a.slug}", "title": a.slug.replace("-", " ").title(), "code_file": "tts.py", "language": "python", "kernel_type": "script",
            "is_private": True, "enable_gpu": True, "enable_internet": True, "dataset_sources": [], "machine_shape": "NvidiaTeslaT4"},
           open(f"{work}/kernel-metadata.json", "w"), indent=1)
-out = kaggle("kernels", "push", "-p", work); print(out[-200:])
+out = "" if a.attach else kaggle("kernels", "push", "-p", work); print(out[-200:])
 if "error" in out.lower(): sys.exit("push rejected")
 ref = f"{OWNER}/{a.slug}"
-for _ in range(160):
+for _ in range(400):
     time.sleep(30); st = kaggle("kernels", "status", ref, check=False); print(st.strip().splitlines()[-1], flush=True)
     if any(k in st for k in ("COMPLETE", "ERROR", "CANCEL")): break
 dl = f"/tmp/kaggle_out_{a.slug}"; shutil.rmtree(dl, ignore_errors=True); os.makedirs(dl); kaggle("kernels", "output", ref, "-p", dl, check=False)
