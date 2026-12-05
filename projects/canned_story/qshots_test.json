@@ -1,0 +1,104 @@
+[
+ {
+  "id": "a000_0",
+  "prompt": "two old wooden sailing ships with three masts trapped in thick white sea ice under a grey sky, no people",
+  "seg": 0,
+  "ref": "blank"
+ },
+ {
+  "id": "a001_0",
+  "prompt": "the dark wooden hold of an old ship packed floor to ceiling with stacks of plain metal cans with blank labels and no writing, a lantern glowing, no people",
+  "seg": 1,
+  "ref": "blank"
+ },
+ {
+  "id": "a010_0",
+  "prompt": "a tired stickman soldier with dot eyes and a small mouth in a blue French army coat and tall black hat marching along a muddy road, rain, hungry face",
+  "seg": 10,
+  "ref": "stick1"
+ },
+ {
+  "id": "a005_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) in a modern kitchen trying to open a big metal can with a hammer and a chisel, frustrated face, can with a blank label",
+  "seg": 5,
+  "ref": "byte1"
+ },
+ {
+  "id": "a007_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding up a can with a blank label in a cosy kitchen, looking at the viewer with a curious raised eyebrow",
+  "seg": 7,
+  "ref": "byte1"
+ },
+ {
+  "id": "a019_0",
+  "prompt": "a stickman confectioner with dot eyes and a small mouth with a curly moustache, a brown waistcoat and a white apron, standing in a sweet shop full of jars of colourful candies, a light bulb glowing above his head",
+  "seg": 19,
+  "ref": "stick1"
+ },
+ {
+  "id": "a021_0",
+  "prompt": "the stickman confectioner with dot eyes and a small mouth with a curly moustache and brown waistcoat lowering corked glass bottles of soup and peas into a big pot of boiling water, steam rising",
+  "seg": 21,
+  "ref": "stick1"
+ },
+ {
+  "id": "a033_0",
+  "prompt": "a stickman merchant with dot eyes and a small mouth in a black top hat and dark green coat shaking hands with two stickman engineers with dot eyes and a small mouth, one in a brown coat with a tool belt and one in a grey waistcoat with spectacles, a bag of coins on the table",
+  "seg": 33,
+  "ref": "stick1"
+ },
+ {
+  "id": "a050_0",
+  "prompt": "a stickman factory owner with dot eyes and a small mouth in a brown suit sweating and rushing between towers of plain metal cans with blank labels and no writing, a clock on the wall, chaotic workshop",
+  "seg": 50,
+  "ref": "stick1"
+ },
+ {
+  "id": "a070_0",
+  "prompt": "a stickman shopkeeper with dot eyes and a small mouth in a striped apron opening a customer's can with a big curved blade behind a shop counter, while a stickman customer with dot eyes and a small mouth in a yellow dress and bonnet watches nervously",
+  "seg": 70,
+  "ref": "stick1"
+ },
+ {
+  "id": "a054_0",
+  "prompt": "a line of four tired stickman sailors with dot eyes and a small mouth in heavy coats, each with a different coloured scarf (red, blue, green, yellow), pulling a wooden sledge across endless ice",
+  "seg": 54,
+  "ref": "stick1"
+ },
+ {
+  "id": "a019_1",
+  "prompt": "same scene and camera, the confectioner now sits at a workbench covered in glass bottles, deep in thought",
+  "seg": 19,
+  "from": "a019_0"
+ },
+ {
+  "id": "a012_0",
+  "prompt": "an old wooden supply wagon full of mouldy bread loaves and rotten meat with green flies buzzing, no people",
+  "seg": 12,
+  "ref": "blank"
+ },
+ {
+  "id": "a014_0",
+  "prompt": "a stickman sailor with dot eyes and a small mouth in a striped shirt biting a rock-hard square biscuit with a pained face, a tiny cartoon weevil peeking out of it, ship deck",
+  "seg": 14,
+  "ref": "stick1"
+ },
+ {
+  "id": "a047_0",
+  "prompt": "three thin stickman explorers with dot eyes and a small mouth in ragged fur coats, one in a red hat, one in a blue scarf and one in a brown cap, sitting around a tiny campfire chewing on leather boots, snowy wilderness",
+  "seg": 47,
+  "ref": "stick1"
+ },
+ {
+  "id": "a063_0",
+  "prompt": "an old wooden shipwreck resting on the sea floor in green-blue water, fish swimming, sunbeams, no people",
+  "seg": 63,
+  "ref": "blank"
+ },
+ {
+  "id": "a064_0",
+  "prompt": "an Inuit stickman elder with dot eyes and a small mouth in a warm fur parka with a decorated hood telling a story beside a glowing oil lamp, inside a snow house",
+  "seg": 64,
+  "ref": "stick1"
+ }
+]
