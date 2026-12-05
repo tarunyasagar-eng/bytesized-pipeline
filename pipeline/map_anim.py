@@ -19,6 +19,7 @@ def polys(path, names=None):
         g = f["geometry"]; cs = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
         for p in cs: out.append(np.radians(np.array(p[0])[:, ::-1]))     # (lat, lon) radians, outer ring
     return out
+TEX = np.asarray(Image.open(os.path.join(ROOT, "assets", "geo", "terrain_4096.png")).convert("RGB")); TH_, TW_ = TEX.shape[:2]
 LANDP = polys("ne_50m_land.geojson"); HIGH = polys("ne_50m_admin_0_countries.geojson", set(S.get("highlight", [])))
 def ortho(latlon, lat0, lon0):
     lat, lon = latlon[..., 0], latlon[..., 1] - lon0
@@ -51,31 +52,34 @@ def frame(t):
     for sx, sy, sb in STARS: d.ellipse([sx * w - 2, sy * h - 2, sx * w + 2, sy * h + 2], fill=(int(140 + 100 * sb),) * 3)
     glow = Image.new("L", (w, h), 0); ImageDraw.Draw(glow).ellipse([cx - R * 1.06, cy - R * 1.06, cx + R * 1.06, cy + R * 1.06], fill=150)
     im.paste((90, 170, 255), mask=glow.filter(ImageFilter.GaussianBlur(R * 0.05)))
-    # ocean with a lit-from-top-left shading
-    yy, xx = np.mgrid[0:h, 0:w]; rr = np.hypot(xx - cx, yy - cy) / R; inside = rr <= 1
-    shade = np.clip(1 - 0.55 * np.hypot((xx - cx) / R + 0.35, (yy - cy) / R + 0.35) / 1.6, 0, 1)[..., None]
-    ocean = (np.array(OCEAN_B) + (np.array(OCEAN_A) - np.array(OCEAN_B)) * shade).astype(np.uint8)
-    arr = np.asarray(im).copy(); arr[inside] = ocean[inside]; im = Image.fromarray(arr); d = ImageDraw.Draw(im)
-    # graticule
-    for gl in range(-80, 90, 20):
-        ll = np.radians(np.stack([np.full(181, gl), np.linspace(-180, 180, 181)], 1)); x, y, v = ortho(ll, la, lo)
-        pts = [(cx + R * a_, cy - R * b_) for a_, b_, vv in zip(x, y, v) if vv]
-        if len(pts) > 1: d.line(pts, fill=(60, 110, 160), width=SS)
+    # globe surface: inverse orthographic projection, sampling the terrain texture (with light from the top-left)
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); X = (xx - cx) / R; Y = (cy - yy) / R; rr = np.hypot(X, Y); inside = rr <= 1
+    rho = np.clip(rr, 1e-6, 1); c = np.arcsin(rho)
+    latp = np.arcsin(np.clip(np.cos(c) * np.sin(la) + Y * np.sin(c) * np.cos(la) / rho, -1, 1))
+    lonp = lo + np.arctan2(X * np.sin(c), rho * np.cos(la) * np.cos(c) - Y * np.sin(la) * np.sin(c))
+    ti = np.clip(((90 - np.degrees(latp)) / 180 * TH_).astype(np.int32), 0, TH_ - 1)
+    tj = (((np.degrees(lonp) + 180) % 360) / 360 * TW_).astype(np.int32) % TW_
+    surf = TEX[ti, tj].astype(np.float32)
+    light = np.clip(0.55 + 0.45 * (np.sqrt(np.clip(1 - rr ** 2, 0, 1)) * 0.75 + (-X * 0.25 + Y * 0.25)), 0.35, 1.08)[..., None]
+    arr = np.asarray(im).astype(np.float32); arr[inside] = (surf * light)[inside]; im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im)
     def draw_polys(PS, fill, outline, width):
         for p in PS:
             x, y, v = ortho(p, la, lo)
             if not v.any(): continue
             pts = list(zip(cx + R * x, cy - R * y))
             if len(pts) > 2: d.polygon(pts, fill=fill, outline=outline, width=width)
-    draw_polys(LANDP, LAND, INK, 2 * SS)
+    for p in LANDP:                                    # thin coastline
+        x, y, v = ortho(p, la, lo)
+        if v.sum() < 2: continue
+        pts = [(cx + R * a_, cy - R * b_) for a_, b_, vv in zip(x, y, v) if vv]
+        if len(pts) > 2: d.line(pts + [pts[0]], fill=(40, 52, 40), width=SS)
     if HIGH:
         k = min(1, max(0, (t - S.get("highlight_t", 0)) / 0.6))
         col = tuple(int(LAND[i] + (LAND_HI[i] - LAND[i]) * k) for i in range(3))
         draw_polys(HIGH, col, INK, 3 * SS)
     # terminator-style rim shading for a 3D feel
-    rim = Image.new("L", (w, h), 0); ImageDraw.Draw(rim).ellipse([cx - R, cy - R, cx + R, cy + R], fill=255)
-    edge = np.clip((rr - 0.82) / 0.18, 0, 1) * inside * 110 + np.clip(np.hypot((xx - cx) / R - 0.45, (yy - cy) / R - 0.45) - 0.9, 0, 1) * inside * 90
-    dark = Image.fromarray(np.clip(edge, 0, 200).astype(np.uint8)); im.paste((5, 10, 25), mask=dark)
+    edge = np.clip((rr - 0.9) / 0.1, 0, 1) * inside * 90
+    im.paste((10, 20, 45), mask=Image.fromarray(edge.astype(np.uint8)))
     d = ImageDraw.Draw(im)
     # route drawing itself
     if RD is not None:
@@ -85,9 +89,21 @@ def frame(t):
         for k_ in range(0, len(pts) - 1, 2):
             if v[k_] and v[k_ + 1]: d.line([pts[k_], pts[k_ + 1]], fill=(230, 57, 70), width=7 * SS)
         if u > 0:
-            mx, my = pts[-1]; rM = 16 * SS
-            d.ellipse([mx - rM * 1.7, my - rM * 1.7, mx + rM * 1.7, my + rM * 1.7], fill=(255, 255, 255))
-            d.ellipse([mx - rM, my - rM, mx + rM, my + rM], fill=(230, 57, 70), outline=INK, width=3 * SS)
+            mx, my = pts[-1]; px_, py_ = pts[max(0, len(pts) - 6)]
+            facing = 1 if mx >= px_ else -1
+            bob = math.sin(t * 5) * 3 * SS; tilt = math.sin(t * 3.3) * 4
+            for k_ in range(1, 4):                                   # wake ripples behind the ship
+                wx, wy = pts[max(0, len(pts) - 1 - k_ * 4)]
+                d.arc([wx - 10 * SS * k_, wy - 4 * SS * k_ + 14 * SS, wx + 10 * SS * k_, wy + 4 * SS * k_ + 14 * SS], 20, 160, fill=(235, 245, 255), width=2 * SS)
+            sh = Image.new("RGBA", (140 * SS, 140 * SS), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh); o = 70 * SS; s_ = SS
+            sd.polygon([(o - 46 * s_, o + 10 * s_), (o + 52 * s_, o + 10 * s_), (o + 36 * s_, o + 32 * s_), (o - 34 * s_, o + 32 * s_)], fill=(120, 72, 40), outline=INK, width=3 * s_)
+            sd.line([(o, o + 10 * s_), (o, o - 48 * s_)], fill=INK, width=4 * s_)
+            sd.polygon([(o + 4 * s_, o - 44 * s_), (o + 40 * s_, o + 2 * s_), (o + 4 * s_, o + 2 * s_)], fill=(250, 248, 240), outline=INK, width=3 * s_)
+            sd.polygon([(o - 4 * s_, o - 36 * s_), (o - 32 * s_, o + 2 * s_), (o - 4 * s_, o + 2 * s_)], fill=(240, 236, 226), outline=INK, width=3 * s_)
+            sd.polygon([(o, o - 48 * s_), (o + 18 * s_, o - 42 * s_), (o, o - 36 * s_)], fill=(230, 57, 70), outline=INK, width=2 * s_)
+            if facing < 0: sh = sh.transpose(Image.FLIP_LEFT_RIGHT)
+            sh = sh.rotate(tilt, resample=Image.BICUBIC)
+            im.paste(sh, (int(mx - o), int(my - o - 18 * SS + bob)), sh); d = ImageDraw.Draw(im)
     LB = S.get("labels", []); shown = [l for l in LB if l[0] <= t][-S.get("max_labels", 2):]
     for lt, llat, llon, txt in shown:
         k = (t - lt) / 0.35

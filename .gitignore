@@ -11,3 +11,4 @@ projects/*/old_vo/*.wav
 projects/*/tts_cache/
 assets/tts/*.onnx
 assets/tts/*.bin
+assets/geo/terrain_4096.png
