@@ -6,7 +6,7 @@
 <filter id="velvetf"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.004" numOctaves="3" seed="2"/>
  <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0.05  0 0 0 0.45 0"/></filter>
 <filter id="icef"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="4" seed="9"/>
- <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.35 0"/></filter>
+ <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.35 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
 <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/></filter>
 <filter id="shs" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000" flood-opacity="0.4"/></filter>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
