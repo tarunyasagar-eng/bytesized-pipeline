@@ -3,7 +3,7 @@
 # earlier output (pose swap / same scene). Placeholders are filled by pipeline/qwen_gen.py.
 import subprocess, sys, os, time, json, base64, io, traceback
 os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers", "transformers", "accelerate",
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "diffusers==0.43.0", "transformers==5.24.1", "accelerate",   # pinned: transformers 5.26 broke loading (2026-12-05)
                 "bitsandbytes", "gguf", "peft"], check=False)
 import torch
 import torch.nn.functional as F
@@ -55,7 +55,7 @@ transformer = QwenImageTransformer2DModel.from_single_file(
     config=BASE, subfolder="transformer")
 te_dev = 1 if NG > 1 else 0
 text_encoder = Qwen2_5_VLForConditionalGeneration.from_pretrained(
-    BASE, subfolder="text_encoder", torch_dtype=DT, device_map={"": te_dev},
+    BASE, subfolder="text_encoder", torch_dtype=DT, device_map={"": f"cuda:{te_dev}"},
     quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=DT))
 pipe = QwenImageEditPlusPipeline.from_pretrained(BASE, transformer=transformer, text_encoder=text_encoder, torch_dtype=DT)
 pipe.transformer.to("cuda:0")
