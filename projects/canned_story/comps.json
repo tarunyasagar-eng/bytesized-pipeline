@@ -1,0 +1,82 @@
+[
+ {
+  "id": "k_004_10",
+  "bg": "bg_warm.png",
+  "pose": "10_shocked_with_both_hands",
+  "x": 0.5,
+  "h": 0.64,
+  "floor": 0.87
+ },
+ {
+  "id": "k_009_31",
+  "bg": "bg_warm.png",
+  "pose": "31_waving_hello",
+  "x": 0.45,
+  "h": 0.64,
+  "floor": 0.87
+ },
+ {
+  "id": "k_011_04",
+  "bg": "bg_warm.png",
+  "pose": "04_pointing_straight_up",
+  "x": 0.55,
+  "h": 0.64,
+  "floor": 0.87
+ },
+ {
+  "id": "k_028_14",
+  "bg": "bg_warm.png",
+  "pose": "14_confused",
+  "x": 0.5,
+  "h": 0.64,
+  "floor": 0.87
+ },
+ {
+  "id": "k_037_19",
+  "bg": "bg_warm.png",
+  "pose": "19_thinking_with_a_hand",
+  "x": 0.45,
+  "h": 0.64,
+  "floor": 0.87
+ },
+ {
+  "id": "k_048_18",
+  "bg": "bg_warm.png",
+  "pose": "18_facepalm_with_one_hand",
+  "x": 0.55,
+  "h": 0.64,
+  "floor": 0.87
+ },
+ {
+  "id": "k_060_11",
+  "bg": "bg_warm.png",
+  "pose": "11_scared",
+  "x": 0.5,
+  "h": 0.64,
+  "floor": 0.87
+ },
+ {
+  "id": "k_066_06",
+  "bg": "bg_warm.png",
+  "pose": "06_open_palm_shrug",
+  "x": 0.45,
+  "h": 0.64,
+  "floor": 0.87
+ },
+ {
+  "id": "k_078_08",
+  "bg": "bg_warm.png",
+  "pose": "08_very_happy_with_a",
+  "x": 0.55,
+  "h": 0.64,
+  "floor": 0.87
+ },
+ {
+  "id": "k_079_32",
+  "bg": "bg_warm.png",
+  "pose": "32_thumbs_up",
+  "x": 0.5,
+  "h": 0.64,
+  "floor": 0.87
+ }
+]
