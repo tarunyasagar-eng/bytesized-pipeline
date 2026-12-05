@@ -19,7 +19,8 @@ def polys(path, names=None):
         g = f["geometry"]; cs = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
         for p in cs: out.append(np.radians(np.array(p[0])[:, ::-1]))     # (lat, lon) radians, outer ring
     return out
-TEX = np.asarray(Image.open(os.path.join(ROOT, "assets", "geo", "terrain_4096.png")).convert("RGB")); TH_, TW_ = TEX.shape[:2]
+_tp = os.path.join(ROOT, "assets", "geo", "terrain_8192.png")
+TEX = np.asarray(Image.open(_tp if os.path.exists(_tp) else _tp.replace("8192", "4096")).convert("RGB")); TH_, TW_ = TEX.shape[:2]
 LANDP = polys("ne_50m_land.geojson"); HIGH = polys("ne_50m_admin_0_countries.geojson", set(S.get("highlight", [])))
 def ortho(latlon, lat0, lon0):
     lat, lon = latlon[..., 0], latlon[..., 1] - lon0

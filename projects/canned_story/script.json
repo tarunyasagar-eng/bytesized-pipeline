@@ -1,0 +1,619 @@
+{
+ "title": "The Can Was Invented 50 Years Before the Can Opener",
+ "voice": "kokoro:am_michael",
+ "notes": "Story format (owner feedback 2026-12-05). Voice may switch to Chatterbox after the owner hears the sample.",
+ "segments": [
+  {
+   "text": "Eighteen forty-five. Two British ships sail into the frozen Arctic.",
+   "pause": 0.3,
+   "shots": [
+    "S: two old wooden sailing ships with three masts trapped in thick white sea ice under a grey sky, no people",
+    "E: same scene and camera, snow starts blowing hard across the ice"
+   ],
+   "ch": "Cold open"
+  },
+  {
+   "text": "On board: a hundred and twenty-nine men... and around eight thousand tins of food.",
+   "pause": 0.3,
+   "shots": [
+    "S: the dark wooden hold of an old ship packed floor to ceiling with stacks of plain metal cans with blank labels and no writing, a lantern glowing, no people"
+   ]
+  },
+  {
+   "text": "Not one of those men ever came home.",
+   "pause": 0.5,
+   "shots": [
+    "S: an empty frozen shore with three small wooden grave markers half buried in snow, grey sky, no people"
+   ]
+  },
+  {
+   "text": "And some scientists think the food that was meant to save them... might have helped kill them.",
+   "pause": 0.35,
+   "shots": [
+    "S: close-up of one old dented metal can with a blank label lying in the snow, a thin dark crack along its seam, no people"
+   ]
+  },
+  {
+   "text": "Wait. Tin cans? Killers?",
+   "pause": 0.35,
+   "shots": [
+    "K: 10_shocked_with_both_hands | bg_warm"
+   ]
+  },
+  {
+   "text": "Here's the even weirder part. Back then, nobody could open a can without a hammer.",
+   "pause": 0.3,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) in a modern kitchen trying to open a big metal can with a hammer and a chisel, frustrated face, can with a blank label"
+   ]
+  },
+  {
+   "text": "Because the can was invented almost fifty years before anyone invented the can opener.",
+   "pause": 0.4,
+   "shots": [
+    "D: d_gap | timeline: can 1810 ... can opener 1855-1858, a big '~50 YEARS' gap"
+   ]
+  },
+  {
+   "text": "So how did a starving army, a candy maker and a frozen mystery give you the can sitting in your kitchen right now?",
+   "pause": 0.4,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) holding up a can with a blank label in a cosy kitchen, looking at the viewer with a curious raised eyebrow"
+   ]
+  },
+  {
+   "text": "On the way, you'll meet a man who sealed a whole sheep in a jar, sailors attacking cans with bayonets, and an explorer famous for eating his own boots.",
+   "pause": 0.3,
+   "shots": [
+    "D: d_teaser | three quick icons with captions: a sheep in a jar, a bayonet stabbing a can, a boot with a bite out of it"
+   ]
+  },
+  {
+   "text": "Let's find out.",
+   "pause": 0.5,
+   "shots": [
+    "K: 31_waving_hello | bg_warm"
+   ]
+  },
+  {
+   "text": "Imagine you're a soldier in seventeen ninety-five. You've marched for weeks. You're starving.",
+   "pause": 0.3,
+   "shots": [
+    "S: a tired stickman soldier with dot eyes and a small mouth in a blue French army coat and tall black hat marching along a muddy road, rain, hungry face"
+   ],
+   "ch": "Chapter 1: Napoleon's problem"
+  },
+  {
+   "text": "There's a famous line, often credited to Napoleon: an army marches on its stomach. If the food goes bad, the army stops.",
+   "pause": 0.3,
+   "shots": [
+    "K: 04_pointing_straight_up | bg_warm"
+   ]
+  },
+  {
+   "text": "And your food? It's rotting in the wagons.",
+   "pause": 0.3,
+   "shots": [
+    "S: an old wooden supply wagon full of mouldy bread loaves and rotten meat with green flies buzzing, no people"
+   ]
+  },
+  {
+   "text": "Back then, keeping food meant salting it, smoking it, or drying it until it was hard as a rock.",
+   "pause": 0.3,
+   "shots": [
+    "S: an old wooden storeroom with barrels of salted meat, hanging smoked hams and a sack of rock-hard biscuits, dusty light, no people"
+   ]
+  },
+  {
+   "text": "Sailors chewed salted meat from barrels, and ship's biscuits so hard they could break a tooth. Often with bugs inside.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman sailor with dot eyes and a small mouth in a striped shirt biting a rock-hard square biscuit with a pained face, a tiny cartoon weevil peeking out of it, ship deck"
+   ]
+  },
+  {
+   "text": "Armies lost more men to hunger and disease than to battles.",
+   "pause": 0.3,
+   "shots": [
+    "D: d_hunger | two stacks of stickman icons: 'BATTLE' small stack vs 'HUNGER & DISEASE' bigger stack (qualitative, no numbers)"
+   ]
+  },
+  {
+   "text": "So France made an offer. Twelve thousand francs, to anyone who could keep food fresh for an army on the march.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman general with dot eyes and a small mouth in a dark blue uniform with gold epaulettes holding up a big purse of gold coins, standing in a tent, determined face"
+   ]
+  },
+  {
+   "text": "That's a fortune. Enough to change your life.",
+   "pause": 0.3,
+   "shots": [
+    "D: d_prize | a big gold purse with '12,000 FRANCS' and '1795'"
+   ]
+  },
+  {
+   "text": "Scientists tried. Cooks tried. Everyone failed.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman cook with dot eyes and a small mouth in a white apron sniffing a jar of spoiled food and holding his nose, disgusted face, old kitchen"
+   ]
+  },
+  {
+   "text": "Until a man who made sweets for a living had a crazy idea.",
+   "pause": 0.4,
+   "shots": [
+    "S: a stickman confectioner with dot eyes and a small mouth with a curly moustache, a brown waistcoat and a white apron, standing in a sweet shop full of jars of colourful candies, a light bulb glowing above his head"
+   ]
+  },
+  {
+   "text": "His name was Nicolas Appert. And he spent fourteen years on one question.",
+   "pause": 0.3,
+   "shots": [
+    "E: same scene and camera, the confectioner now sits at a workbench covered in glass bottles, deep in thought, chin on his hand"
+   ],
+   "ch": "Chapter 2: The candy maker"
+  },
+  {
+   "text": "What if you put food in a glass bottle, sealed it tight with a cork, and boiled the whole thing?",
+   "pause": 0.3,
+   "shots": [
+    "S: the stickman confectioner with dot eyes and a small mouth with a curly moustache and brown waistcoat lowering corked glass bottles of soup and peas into a big pot of boiling water, steam rising"
+   ]
+  },
+  {
+   "text": "He set up a workshop near Paris, often called the world's first canning factory.",
+   "pause": 0.3,
+   "shots": [
+    "S: a small old French workshop with rows of corked glass bottles on wooden shelves and big copper pots of boiling water, steam, no people"
+   ]
+  },
+  {
+   "text": "He tried soups. Vegetables. Milk. Even a whole sheep.",
+   "pause": 0.3,
+   "shots": [
+    "S: the stickman confectioner with dot eyes and a small mouth with a curly moustache proudly presenting a giant glass jar containing a whole cooked sheep, his workshop behind him"
+   ]
+  },
+  {
+   "text": "Months later, he opened the bottles... and the food was still good.",
+   "pause": 0.3,
+   "shots": [
+    "S: the stickman confectioner with dot eyes and a small mouth with a curly moustache opening a glass bottle of soup and smelling it with a delighted smile, sparkles"
+   ]
+  },
+  {
+   "text": "In eighteen-ten, he won the prize.",
+   "pause": 0.3,
+   "shots": [
+    "S: the stickman confectioner with dot eyes and a small mouth with a curly moustache receiving a big purse of gold coins from the stickman general in a dark blue uniform with gold epaulettes, both smiling"
+   ]
+  },
+  {
+   "text": "But there was a catch. To get the money, he had to publish his secret, for the whole world to read.",
+   "pause": 0.3,
+   "shots": [
+    "S: the stickman confectioner with dot eyes and a small mouth with a curly moustache holding up a thick leather-bound book with a plain cover, a printing press behind him, slightly worried smile"
+   ]
+  },
+  {
+   "text": "So he did. And that book would travel much further than he ever imagined.",
+   "pause": 0.3,
+   "shots": [
+    "S: a plain leather-bound book lying open on a wooden table with a glass bottle of preserved peas beside it, warm candlelight, no people"
+   ]
+  },
+  {
+   "text": "And here's the twist. Appert had no idea why it worked.",
+   "pause": 0.3,
+   "shots": [
+    "K: 14_confused | bg_warm"
+   ]
+  },
+  {
+   "text": "Nobody knew about germs yet. It would take another fifty years, and a scientist called Louis Pasteur, to explain it.",
+   "pause": 0.3,
+   "shots": [
+    "D: d_germs | a jar with tiny cartoon microbes, heat waves killing them, a seal stopping new ones: 'HEAT KILLS GERMS / SEAL KEEPS THEM OUT'"
+   ]
+  },
+  {
+   "text": "And meanwhile, someone across the sea was already copying him.",
+   "pause": 0.45,
+   "shots": [
+    "M: m_channel | camera slides from Paris across the English Channel to London"
+   ]
+  },
+  {
+   "text": "In eighteen-ten, an English merchant named Peter Durand patented the same idea. But with a twist.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman merchant with dot eyes and a small mouth in a black top hat and dark green coat holding up a shiny metal can with a blank label, London street behind him"
+   ],
+   "ch": "Chapter 3: Britain grabs the idea"
+  },
+  {
+   "text": "Not glass. Metal. Iron, coated in tin.",
+   "pause": 0.3,
+   "shots": [
+    "S: close-up of a heavy grey iron can with thick soldered seams on a wooden workbench next to a hammer and a soldering iron, no people"
+   ]
+  },
+  {
+   "text": "Durand sold his patent for a thousand pounds, to two engineers, Bryan Donkin and John Hall. And they got to work.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman merchant with dot eyes and a small mouth in a black top hat and dark green coat shaking hands with two stickman engineers with dot eyes and a small mouth, one in a brown coat with a tool belt and one in a grey waistcoat with spectacles, a bag of coins on the table"
+   ]
+  },
+  {
+   "text": "Every single can was cut, bent and soldered by hand.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman tinsmith with dot eyes and a small mouth in a leather apron bending a sheet of tin into a can shape on an anvil, a soldering iron glowing beside him, workshop"
+   ]
+  },
+  {
+   "text": "Glass breaks. Metal doesn't. Perfect for ships and soldiers.",
+   "pause": 0.3,
+   "shots": [
+    "S: a sailor stickman with dot eyes and a small mouth in a striped shirt and blue sailor cap loading wooden crates of plain metal cans with blank labels and no writing onto an old sailing ship at a dock"
+   ]
+  },
+  {
+   "text": "Soon, factories in London were sealing meat, carrots and soup into cans for the Royal Navy.",
+   "pause": 0.3,
+   "shots": [
+    "S: an old brick factory workshop with two stickman workers with dot eyes and a small mouth, one in a brown apron and one in a grey cap, filling and sealing plain metal cans with blank labels and no writing on a long table"
+   ]
+  },
+  {
+   "text": "There was just one problem.",
+   "pause": 0.35,
+   "shots": [
+    "K: 19_thinking_with_a_hand | bg_warm"
+   ]
+  },
+  {
+   "text": "Imagine you're a sailor, months from land. Dinner is sealed inside a lump of iron. And all you've got... is a hammer.",
+   "pause": 0.3,
+   "shots": [
+    "S: a hungry stickman sailor with dot eyes and a small mouth in a blue sailor cap staring at a heavy iron can with a blank label on a ship's table, holding a hammer, stormy sea through the porthole"
+   ]
+  },
+  {
+   "text": "How do you open it?",
+   "pause": 0.4,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) turning a heavy iron can with a blank label over and over in his hands, puzzled face, plain warm background"
+   ]
+  },
+  {
+   "text": "The cans were thick, heavy iron. The official advice? Cut round the top with a hammer and a chisel.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman sailor with dot eyes and a small mouth in a striped shirt hammering a chisel into the top of a big iron can on a ship's deck, sparks flying, determined face"
+   ]
+  },
+  {
+   "text": "Soldiers stabbed them open with bayonets.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman soldier with dot eyes and a small mouth in a red British army coat stabbing a metal can with the bayonet on his musket, food splashing out, comic face"
+   ]
+  },
+  {
+   "text": "Some cans were so tough, people just smashed them with rocks.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman sailor with dot eyes and a small mouth in a blue sailor cap smashing a dented metal can with a big rock on a beach, frustrated face"
+   ]
+  },
+  {
+   "text": "Annoying? Sure. But cans still worked. So when Britain planned its most daring expedition ever... it packed thousands of them.",
+   "pause": 0.45,
+   "shots": [
+    "S: two old wooden three-masted sailing ships at a London dock being loaded with wooden crates, flags flying, sunny day, no people"
+   ]
+  },
+  {
+   "text": "Remember those two ships? HMS Erebus and HMS Terror.",
+   "pause": 0.3,
+   "shots": [
+    "S: two old wooden three-masted sailing ships sailing on a dark blue sea past white icebergs, no people"
+   ],
+   "ch": "Chapter 4: The frozen mystery"
+  },
+  {
+   "text": "Their mission: find the Northwest Passage, a sea route through the Arctic, over the top of Canada.",
+   "pause": 0.3,
+   "shots": [
+    "M: m_franklin | globe from England over Greenland to the Canadian Arctic, ship icon, 'TRAPPED IN ICE'"
+   ]
+  },
+  {
+   "text": "The leader was Sir John Franklin. And he knew exactly how bad Arctic hunger could get.",
+   "pause": 0.3,
+   "shots": [
+    "S: an older stickman naval captain with dot eyes and a small mouth in a dark blue coat with gold buttons and a bicorne hat standing proudly on a ship's deck, icebergs behind"
+   ]
+  },
+  {
+   "text": "Years earlier, on another Arctic journey, his team ran so low on food that they ate their own leather boots.",
+   "pause": 0.3,
+   "shots": [
+    "S: three thin stickman explorers with dot eyes and a small mouth in ragged fur coats, one in a red hat, one in a blue scarf and one in a brown cap, sitting around a tiny campfire chewing on leather boots, snowy wilderness"
+   ]
+  },
+  {
+   "text": "Back home, people called him: the man who ate his boots.",
+   "pause": 0.4,
+   "shots": [
+    "K: 18_facepalm_with_one_hand | bg_warm"
+   ]
+  },
+  {
+   "text": "This time, he wanted no surprises. Three years of food. Including thousands of cans.",
+   "pause": 0.3,
+   "shots": [
+    "E: same scene and camera, the captain now stands beside tall stacks of crates and plain metal cans with blank labels on the deck, confident smile"
+   ]
+  },
+  {
+   "text": "But those cans were made in a rush. The supplier got the order just seven weeks before the ships sailed.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman factory owner with dot eyes and a small mouth in a brown suit sweating and rushing between towers of plain metal cans with blank labels and no writing, a clock on the wall, chaotic workshop"
+   ]
+  },
+  {
+   "text": "And to seal them, the workers used solder. Made with lead.",
+   "pause": 0.35,
+   "shots": [
+    "S: close-up of a metal can with a thick messy grey seam of solder dripping down its side, a soldering iron next to it, no people"
+   ]
+  },
+  {
+   "text": "In eighteen forty-six, both ships got stuck in the ice. And they never got out.",
+   "pause": 0.35,
+   "shots": [
+    "S: two old wooden sailing ships frozen solid in endless white sea ice at dusk, masts covered in frost, no people",
+    "E: same scene and camera, it is now night with a dark sky and stars, the ships even more buried in snow"
+   ]
+  },
+  {
+   "text": "Three men had already died in the first winter. They were buried on a tiny frozen island called Beechey Island.",
+   "pause": 0.3,
+   "shots": [
+    "S: three small wooden grave markers on a bleak gravel shore with snowy cliffs behind, grey sky, no people"
+   ]
+  },
+  {
+   "text": "Franklin himself died on board. And in eighteen forty-eight, the survivors left the ships and tried to walk south.",
+   "pause": 0.3,
+   "shots": [
+    "S: a line of four tired stickman sailors with dot eyes and a small mouth in heavy coats, each with a different coloured scarf (red, blue, green, yellow), pulling a wooden sledge across endless ice"
+   ]
+  },
+  {
+   "text": "None of them made it home.",
+   "pause": 0.5,
+   "shots": [
+    "S: an empty wooden sledge left alone on a vast frozen plain under a pale sun, no people"
+   ]
+  },
+  {
+   "text": "Search teams looked for years. All they found were graves, notes... and piles of empty cans.",
+   "pause": 0.3,
+   "shots": [
+    "S: a rocky frozen beach with three small wooden grave markers and a pile of old empty plain metal cans with blank labels and no writing next to a stone cairn, no people"
+   ]
+  },
+  {
+   "text": "Then, in nineteen eighty-four, scientists went back to those three graves on Beechey Island.",
+   "pause": 0.3,
+   "shots": [
+    "S: two stickman scientists with dot eyes and a small mouth in bright orange parkas, one with a red beanie and one with goggles, kneeling beside a small grave marker on a frozen beach with tools, no other people"
+   ]
+  },
+  {
+   "text": "The permafrost had kept the sailors almost perfectly preserved, for nearly a hundred and forty years.",
+   "pause": 0.3,
+   "shots": [
+    "D: d_ice | a block of ice icon with '1846 -> 1984' and 'ALMOST 140 YEARS'"
+   ]
+  },
+  {
+   "text": "And when they tested them... the sailors had very high levels of lead.",
+   "pause": 0.3,
+   "shots": [
+    "D: d_lead | a simple bar chart 'LEAD LEVELS': 'NORMAL' short bar vs 'FRANKLIN CREW' very tall red bar"
+   ]
+  },
+  {
+   "text": "So... did the cans kill them?",
+   "pause": 0.45,
+   "shots": [
+    "K: 11_scared | bg_warm"
+   ]
+  },
+  {
+   "text": "Maybe. Some studies say the lead came from the ships' water system, or from their whole lives back home.",
+   "pause": 0.3,
+   "shots": [
+    "D: d_suspects | three suspect cards: 'THE CANS?' 'THE WATER PIPES?' 'LIFE BACK HOME?' with question marks"
+   ]
+  },
+  {
+   "text": "Most experts think it was cold, hunger, scurvy and lead, all at once. The mystery still isn't fully solved.",
+   "pause": 0.3,
+   "shots": [
+    "S: a single lonely stickman sailor with dot eyes and a small mouth in a heavy fur coat and hat walking across endless white ice in a blizzard, tiny in the frame"
+   ]
+  },
+  {
+   "text": "But the ships themselves? Found. Erebus in twenty-fourteen. Terror in twenty-sixteen. With help from Inuit knowledge passed down for generations.",
+   "pause": 0.4,
+   "shots": [
+    "S: an old wooden shipwreck resting on the sea floor in green-blue water, fish swimming, sunbeams, no people"
+   ]
+  },
+  {
+   "text": "Inuit hunters had told stories for generations about a ship trapped in the ice, and starving men walking. They were right.",
+   "pause": 0.35,
+   "shots": [
+    "S: an Inuit stickman elder with dot eyes and a small mouth in a warm fur parka with a decorated hood telling a story beside a glowing oil lamp, inside a snow house"
+   ]
+  },
+  {
+   "text": "Back to that hammer and chisel. Because for decades, nobody fixed the problem.",
+   "pause": 0.3,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) in a modern kitchen still struggling with a hammer and chisel on a can with a blank label, sweating, tired face"
+   ],
+   "ch": "Chapter 5: Finally, an opener"
+  },
+  {
+   "text": "Think about that. For almost fifty years, the easiest way to open your dinner was a hammer, a chisel... or a weapon.",
+   "pause": 0.3,
+   "shots": [
+    "K: 06_open_palm_shrug | bg_warm"
+   ]
+  },
+  {
+   "text": "Then cans got thinner. Steel replaced heavy iron. And finally, someone built a tool just for opening them.",
+   "pause": 0.3,
+   "shots": [
+    "S: close-up of a thin shiny steel can next to a heavy old iron can on a workbench, showing the difference, no people"
+   ]
+  },
+  {
+   "text": "In eighteen fifty-five, an English toolmaker called Robert Yeates made a claw-shaped can opener.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman toolmaker with dot eyes and a small mouth in a leather apron and round spectacles holding up a small claw-shaped metal tool in his workshop, proud face"
+   ]
+  },
+  {
+   "text": "In eighteen fifty-eight, an American named Ezra Warner patented one that looked like a bayonet and a sickle glued together.",
+   "pause": 0.3,
+   "shots": [
+    "D: d_warner | simple drawing of a curved blade opener: 'PART BAYONET, PART SICKLE' and '1858'"
+   ]
+  },
+  {
+   "text": "It was so dangerous, shops opened your cans for you.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman shopkeeper with dot eyes and a small mouth in a striped apron opening a customer's can with a big curved blade behind a shop counter, while a stickman customer with dot eyes and a small mouth in a yellow dress and bonnet watches nervously"
+   ]
+  },
+  {
+   "text": "Soldiers in the American Civil War used them anyway.",
+   "pause": 0.3,
+   "shots": [
+    "S: a stickman soldier with dot eyes and a small mouth in a blue American Civil War uniform and cap sitting by a campfire opening a can with a curved blade, smiling"
+   ]
+  },
+  {
+   "text": "Then, in eighteen-seventy, William Lyman invented the one with a rolling wheel. The great-great-grandfather of the opener in your drawer.",
+   "pause": 0.3,
+   "shots": [
+    "D: d_wheel | a simple rolling-wheel can opener drawing with '1870'"
+   ]
+  },
+  {
+   "text": "And today? Most cans don't even need an opener. You just pull a ring.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_openers | timeline of openers: hammer+chisel (1810s) -> claw (1855) -> bayonet-sickle (1858) -> rolling wheel (1870) -> ring pull (today)"
+   ]
+  },
+  {
+   "text": "So next time you open a can... in about three seconds...",
+   "pause": 0.3,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) in a cosy modern kitchen easily opening a can with a blank label using a modern can opener, relaxed smile"
+   ],
+   "ch": "Back in your kitchen"
+  },
+  {
+   "text": "Remember the starving soldiers. The candy maker who never knew why it worked.",
+   "pause": 0.3,
+   "shots": [
+    "S: the stickman confectioner with dot eyes and a small mouth with a curly moustache and brown waistcoat smiling proudly beside a shelf of corked glass bottles, warm light"
+   ]
+  },
+  {
+   "text": "The sailors with hammers and bayonets. And two ships still lying under the Arctic ice.",
+   "pause": 0.3,
+   "shots": [
+    "S: two old wooden sailing ships frozen in sea ice under green northern lights, no people"
+   ]
+  },
+  {
+   "text": "Fifty years of struggle... for a little tin can.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) holding up a can with a blank label and looking at it with new respect, plain warm background"
+   ]
+  },
+  {
+   "text": "The can didn't just feed armies. It fed explorers, cities... and probably you, this week.",
+   "pause": 0.35,
+   "shots": [
+    "K: 08_very_happy_with_a | bg_warm"
+   ]
+  },
+  {
+   "text": "Which everyday thing should we crack open next? Tell us in the comments, and subscribe so you don't miss it.",
+   "pause": 0.6,
+   "shots": [
+    "K: 32_thumbs_up | bg_warm"
+   ]
+  }
+ ],
+ "meta": {
+  "hook_line": "In 1845, two ships vanished in the Arctic with thousands of tins of food. And back then, nobody could even open a can without a hammer.",
+  "summary": "The surprising story of canned food: Napoleon-era France's 12,000-franc prize, the candy maker Nicolas Appert who spent 14 years sealing food in boiled glass bottles without knowing why it worked, Peter Durand's 1810 tin can, sailors opening cans with hammers, chisels and bayonets, the lost Franklin expedition and its lead-soldered cans, and the can opener that arrived almost 50 years after the can.",
+  "bullets": [
+   "Why France offered a fortune to keep food fresh",
+   "The candy maker who boiled a whole sheep in a jar",
+   "The tin can (1810) and the hammer-and-chisel era",
+   "The Franklin expedition: did lead-sealed cans help doom it?",
+   "The first can openers (1855, 1858, 1870)"
+  ],
+  "sources": [
+   "Smithsonian Magazine: The father of canning knew his process worked, but not why it worked",
+   "Encyclopaedia Britannica: Canning (food processing)",
+   "Nicolas Appert, 'The Art of Preserving All Kinds of Animal and Vegetable Substances' (1810), Project Gutenberg",
+   "History.com: What it says on the tin, a brief history of canned food",
+   "Smithsonian Magazine: Why the can opener wasn't invented until almost 50 years after the can",
+   "Royal Museums Greenwich: HMS Erebus and Terror; Goldner's patent preserved meat tins",
+   "Parks Canada: The wrecks of HMS Erebus and HMS Terror",
+   "History Today: Canned food sealed icemen's fate; CBC (2013): study challenges the lead-from-cans theory",
+   "Polar Record (Cambridge): reanalysis of lead poisoning in Franklin's last expedition"
+  ],
+  "cta": "Subscribe to ByteSized AI for the stories behind everyday things. Which everyday thing should we cover next?",
+  "hashtags": [
+   "#history",
+   "#inventions",
+   "#cannedfood",
+   "#franklinexpedition",
+   "#ByteSizedAI"
+  ],
+  "tags": [
+   "history of canned food",
+   "who invented the can",
+   "can opener history",
+   "nicolas appert",
+   "franklin expedition",
+   "hms erebus",
+   "hms terror",
+   "how did humans invent",
+   "invention history",
+   "tin can"
+  ],
+  "categoryId": 27
+ }
+}
