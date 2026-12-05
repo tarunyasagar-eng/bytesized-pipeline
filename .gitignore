@@ -14,3 +14,4 @@ assets/tts/*.bin
 assets/geo/terrain_*.png
 cast/library/byte_card/
 projects/*/voice_test/*.wav
+projects/*/voice_test/*.log
