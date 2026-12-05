@@ -10,7 +10,17 @@ ap.add_argument("--slug", default="bytesized-chatterbox"); ap.add_argument("--at
 lines = json.load(open(a.lines))
 SRC = r'''
 import subprocess, sys, json, os
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "chatterbox-tts"], check=False)
+# keep Kaggle's own torch/torchaudio/torchvision: chatterbox pins torch 2.6, which breaks the preinstalled torchvision
+import importlib.metadata as md
+pins = []
+for p in ("torch", "torchaudio", "torchvision"):
+    try: pins.append(f"{p}=={md.version(p)}")
+    except md.PackageNotFoundError: pass
+open("/tmp/pins.txt", "w").write("\n".join(pins)); print("pins", pins)
+pip = [sys.executable, "-m", "pip", "install", "-q"]
+subprocess.run(pip + ["--no-deps", "chatterbox-tts"], check=True)
+subprocess.run(pip + ["-c", "/tmp/pins.txt", "librosa==0.11.0", "s3tokenizer", "transformers==5.2.0", "diffusers==0.29.0", "resemble-perth",
+                      "conformer==0.3.2", "safetensors==0.5.3", "spacy-pkuseg", "pykakasi==2.3.0", "pyloudnorm", "omegaconf"], check=True)
 import torch, torchaudio, numpy as np
 from chatterbox.tts import ChatterboxTTS
 LINES = json.loads(r"""__LINES__"""); SETS = json.loads(r"""__SETS__""")
