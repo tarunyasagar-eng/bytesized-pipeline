@@ -50,7 +50,16 @@ def _canon(ws):
             if w in v: w = k
         out.append(w)
     return out
+def _merged_s(tokens):
+    """A plural "s" running into a word that starts with an s sound ("cans still", "ships sailed") is one sibilant in
+    speech; speech-to-text can't hear the word boundary and writes the singular. Accept only that exact case."""
+    outs = [[]]
+    for i, t in enumerate(tokens):
+        nxt = tokens[i + 1] if i + 1 < len(tokens) else ""
+        alts = [t, t[:-1]] if len(t) > 3 and t.endswith("s") and not t.endswith("ss") and nxt[:1] in ("s", "z") else [t]
+        outs = [o + [a] for o in outs for a in alts][:16]
+    return outs
 def same_words(script, heard):
     """True if the transcript says exactly the script's words (ignoring case, punctuation, number formatting, name spelling)"""
-    s_opts = {tuple(_canon(x)) for x in _expand(norm(script))}
+    s_opts = {tuple(_canon(x)) for v in _merged_s(norm(script)) for x in _expand(v)}
     return any(tuple(_canon(h)) in s_opts for h in _expand(norm(heard)))
