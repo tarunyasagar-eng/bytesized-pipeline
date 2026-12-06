@@ -166,4 +166,5 @@ async def main():
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.concatenate(out).astype(np.int16).tobytes())
     json.dump({"seg_t": seg_t, "words": allw, "total": t}, open(os.path.join(a.project, "words.json"), "w"))
     print(f"{len(S['segments'])} segments, {len(allw)} words, {t/60:.2f} min")
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())

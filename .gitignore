@@ -15,3 +15,4 @@ assets/geo/terrain_*.png
 cast/library/byte_card/
 projects/*/voice_test/*.wav
 projects/*/voice_test/*.log
+projects/*/chatterbox_vo/

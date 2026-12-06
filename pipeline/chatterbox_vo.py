@@ -1,0 +1,114 @@
+"""Full voiceover with Chatterbox (Resemble AI, MIT licence) on a Kaggle GPU, with the script-vs-spoken-words check.
+Each sentence/beat from tts.pieces() is voiced on its own; Whisper transcribes every take on the GPU and a take is
+kept only if it says exactly the script's words (pipeline/spoken_check.py). Failed takes are retried with new seeds.
+Locally the takes are joined with the same pauses as the Kokoro path, and vo.wav + words.json are written only if
+every line passed.
+usage: python pipeline/chatterbox_vo.py projects/<name> [--ex 0.5 --cfg 0.5] [--slug bytesized-chatterbox-vo] [--attach]"""
+import argparse, json, os, re, shutil, sys, time, wave
+import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gen_scenes import kaggle, OWNER
+from tts import pieces, SR
+from spoken_check import same_words, norm
+ap = argparse.ArgumentParser(); ap.add_argument("project"); ap.add_argument("--ex", type=float, default=0.5); ap.add_argument("--cfg", type=float, default=0.5)
+ap.add_argument("--tries", type=int, default=8); ap.add_argument("--slug", default="bytesized-chatterbox-vo"); ap.add_argument("--attach", action="store_true")
+a = ap.parse_args()
+S = json.load(open(os.path.join(a.project, "script.json")))
+plan = [[p[0] for p in pieces(seg["text"])] for seg in S["segments"]]
+items = [{"k": f"{i:03d}_{j:02d}", "text": t} for i, ps in enumerate(plan) for j, t in enumerate(ps)]
+CHECK = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "spoken_check.py")).read()
+SRC = r'''
+import subprocess, sys, json, os, time
+import importlib.metadata as md
+pins = []
+for p in ("torch", "torchaudio", "torchvision"):
+    try: pins.append(f"{p}=={md.version(p)}")
+    except md.PackageNotFoundError: pass
+open("/tmp/pins.txt", "w").write("\n".join(pins)); print("pins", pins, flush=True)
+pip = [sys.executable, "-m", "pip", "install", "-q"]
+subprocess.run(pip + ["--no-deps", "chatterbox-tts"], check=True)
+subprocess.run(pip + ["-c", "/tmp/pins.txt", "librosa==0.11.0", "s3tokenizer", "transformers==5.2.0", "diffusers==0.29.0", "resemble-perth",
+                      "conformer==0.3.2", "safetensors==0.5.3", "spacy-pkuseg", "pykakasi==2.3.0", "pyloudnorm", "omegaconf"], check=True)
+import torch, numpy as np, soundfile as sf, librosa
+from chatterbox.tts import ChatterboxTTS
+from transformers import pipeline
+open("/tmp/spoken_check.py", "w").write(__CHECK__); sys.path.insert(0, "/tmp")
+from spoken_check import same_words
+ITEMS = json.loads(r"""__ITEMS__"""); EX, CFG, TRIES = __EX__, __CFG__, __TRIES__
+OUT = "/kaggle/working/vo"; os.makedirs(OUT, exist_ok=True)
+m = ChatterboxTTS.from_pretrained(device="cuda")
+asr = pipeline("automatic-speech-recognition", model="openai/whisper-small.en", device="cuda:0", torch_dtype=torch.float16)
+bad = []; t0 = time.time()
+for n, it in enumerate(ITEMS):
+    ok = False
+    for tr in range(TRIES):
+        torch.manual_seed(1000 + 7919 * tr)
+        w = m.generate(it["text"], exaggeration=EX, cfg_weight=CFG).squeeze(0).cpu().numpy().astype(np.float32)
+        nz = np.where(np.abs(w) > 0.02 * np.abs(w).max())[0]
+        if len(nz) == 0: continue
+        w = w[max(0, nz[0] - int(0.03 * m.sr)): nz[-1] + int(0.08 * m.sr)]
+        y16 = librosa.resample(w, orig_sr=m.sr, target_sr=16000)
+        r = asr({"raw": y16, "sampling_rate": 16000}, return_timestamps="word")
+        heard = r["text"].strip()
+        words = [{"w": c["text"].strip(), "t": float(c["timestamp"][0] or 0), "d": float((c["timestamp"][1] or c["timestamp"][0] or 0) - (c["timestamp"][0] or 0))} for c in r.get("chunks", [])]
+        nw = len(it["text"].split()); dur = len(w) / m.sr
+        pace_ok = nw < 4 or 1.2 <= nw / dur <= 6.0
+        if same_words(it["text"], heard) and pace_ok:
+            sf.write(f"{OUT}/{it['k']}.wav", w, m.sr)
+            json.dump({"heard": heard, "words": words, "try": tr}, open(f"{OUT}/{it['k']}.json", "w")); ok = True; break
+        print(f"retry {it['k']} try {tr}: {heard!r}", flush=True)
+    if not ok: bad.append(it["k"]); print(f"FAILED {it['k']}: {it['text']!r}", flush=True)
+    if n % 10 == 0: print(f"{n+1}/{len(ITEMS)} {time.time()-t0:.0f}s", flush=True)
+json.dump({"failed": bad, "sr": m.sr}, open(f"{OUT}/summary.json", "w")); print("done; failed:", bad, flush=True)
+'''.replace("__CHECK__", repr(CHECK)).replace("__ITEMS__", json.dumps(items)).replace("__EX__", repr(a.ex)).replace("__CFG__", repr(a.cfg)).replace("__TRIES__", str(a.tries))
+
+ref = f"{OWNER}/{a.slug}"
+if not a.attach:
+    work = f"/tmp/kaggle_push_{a.slug}"; shutil.rmtree(work, ignore_errors=True); os.makedirs(work)
+    open(f"{work}/vo.py", "w").write(SRC)
+    json.dump({"id": ref, "title": a.slug.replace("-", " ").title(), "code_file": "vo.py", "language": "python", "kernel_type": "script",
+               "is_private": True, "enable_gpu": True, "enable_internet": True, "dataset_sources": [], "machine_shape": "NvidiaTeslaT4"},
+              open(f"{work}/kernel-metadata.json", "w"), indent=1)
+    out = kaggle("kernels", "push", "-p", work); print(out[-200:])
+    if "error" in out.lower(): sys.exit("push rejected")
+for _ in range(1000):
+    st = kaggle("kernels", "status", ref, check=False); print(st.strip().splitlines()[-1], flush=True)
+    if any(k in st for k in ("COMPLETE", "ERROR", "CANCEL")): break
+    time.sleep(30)
+dl = os.path.join(a.project, "chatterbox_vo"); shutil.rmtree(dl, ignore_errors=True); os.makedirs(dl)
+kaggle("kernels", "output", ref, "-p", dl, check=False)
+vo = next((r for r, _, fs in os.walk(dl) if "summary.json" in fs), None)
+if not vo: sys.exit(f"no output from {ref}; see the log in {dl}")
+summ = json.load(open(os.path.join(vo, "summary.json")))
+if summ["failed"]: sys.exit(f"{len(summ['failed'])} lines never passed the spoken-words check: {summ['failed']}; nothing written")
+
+# assemble exactly like the Kokoro path: chapter breath, per-piece pauses, level matching
+import soundfile as sf
+out = [np.zeros(int(SR * 0.05), np.float32)]; t = 0.05; allw = []; seg_t = []
+for i, seg in enumerate(S["segments"]):
+    if seg.get("ch") and i > 0: out.append(np.zeros(int(SR * 0.45), np.float32)); t += 0.45
+    seg_t.append(round(t, 3)); ps = pieces(seg["text"])
+    for j, (txt, rate, pitch, vol, pause) in enumerate(ps):
+        k = f"{i:03d}_{j:02d}"; meta = json.load(open(os.path.join(vo, k + ".json")))
+        if not same_words(txt, meta["heard"]): sys.exit(f"voiceover check failed at {k}; nothing written")
+        y, sr = sf.read(os.path.join(vo, k + ".wav"), dtype="float32")
+        clip = np.interp(np.arange(0, len(y), sr / SR), np.arange(len(y)), y).astype(np.float32) * 32767
+        rms = np.sqrt(np.mean(clip ** 2)) + 1e-6; clip = np.clip(clip * min(4.0, 3200 / rms) * (1.08 if vol != "+0%" else 1.0), -32000, 32000)
+        f = int(SR * 0.01); clip[:f] *= np.linspace(0, 1, f); clip[-f:] *= np.linspace(1, 0, f)
+        dur = len(clip) / SR; toks = txt.split(); hw = meta["words"]
+        if len(hw) == len(toks) and len(norm(txt)) == len(toks):          # Whisper's word timings line up 1:1 with the script
+            for w, h in zip(toks, hw):
+                allw.append({"t": round(t + min(h["t"], dur), 3), "d": round(max(0.05, h["d"]), 3), "w": w.strip('.,!?;:"'), "seg": i})
+        else:                                                              # e.g. "1845" vs "eighteen forty-five": spread by syllables
+            wts = [max(1, len(re.findall(r"[aeiouy]+", w.lower()))) + 0.3 for w in toks]; c = 0.0; tot = sum(wts)
+            for w, wt in zip(toks, wts):
+                allw.append({"t": round(t + dur * c / tot, 3), "d": round(dur * wt / tot * 0.9, 3), "w": w.strip('.,!?;:"'), "seg": i}); c += wt
+        gap = pause if j < len(ps) - 1 else max(pause, seg.get("pause", 0.3))
+        out += [clip, np.zeros(int(SR * gap), np.float32)]; t += dur + gap
+for i, seg in enumerate(S["segments"]):
+    if norm(seg["text"]) != norm(" ".join(w["w"] for w in allw if w["seg"] == i)):
+        sys.exit(f"voiceover check failed at segment {i}; nothing written")
+with wave.open(os.path.join(a.project, "vo.wav"), "wb") as f:
+    f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.concatenate(out).astype(np.int16).tobytes())
+json.dump({"seg_t": seg_t, "words": allw, "total": t, "voice": f"chatterbox ex{a.ex} cfg{a.cfg}"}, open(os.path.join(a.project, "words.json"), "w"))
+print(f"{len(S['segments'])} segments, {len(allw)} words, {t/60:.2f} min (chatterbox ex{a.ex} cfg{a.cfg}); every line verified by speech-to-text")
