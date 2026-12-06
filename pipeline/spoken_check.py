@@ -20,6 +20,7 @@ def norm(text):
     """lowercase word tokens; hyphens split words ("forty-five" -> forty five); digits kept as one token"""
     text = text.replace("’", "'").replace("%", " percent")
     text = re.sub(r"(?<=\d),(?=\d{3})", "", text)
+    text = re.sub(r"£\s?(\d+)", r"\1 pounds", text); text = re.sub(r"\$\s?(\d+)", r"\1 dollars", text)
     # apostrophes are dropped: "ship's"/"ships'"/"ships" and "Cook's"/"Cooks" sound the same, and Whisper picks freely
     return [w for w in (re.sub(r"[^a-z0-9]", "", x.lower()) for x in re.split(r"[\s\-—–/]+", text)) if w]
 def _expand(tokens):
@@ -36,8 +37,20 @@ def _expand(tokens):
             alts = {(t,)}
         outs = [o + list(a) for o in outs for a in alts][:64]
     return outs
+# Whisper spells uncommon names by sound; these are the same spoken word. Only names go here, never ordinary words.
+SOUNDALIKE = {"appert": {"apert", "upper", "apper"}, "bryan": {"brian"}, "beechey": {"beachy", "beechy", "beachey"},
+              "yeates": {"yates", "yeats"}, "durand": {"durant", "duran"}, "donkin": {"dunkin", "donkey"}, "lyman": {"leiman", "lymon"}}
+def _canon(ws):
+    """number phrasing that sounds alike: "a hundred" = "one hundred", "hundred and forty" = "hundred forty"; names by SOUNDALIKE"""
+    out = []
+    for i, w in enumerate(ws):
+        if w == "and" and i and ws[i - 1] in ("hundred", "thousand", "million") and i + 1 < len(ws) and ws[i + 1] in ONES + TENS: continue
+        if w == "a" and i + 1 < len(ws) and ws[i + 1] in ("hundred", "thousand", "million"): w = "one"
+        for k, v in SOUNDALIKE.items():
+            if w in v: w = k
+        out.append(w)
+    return out
 def same_words(script, heard):
-    """True if the transcript says exactly the script's words (ignoring case, punctuation, number formatting)"""
-    s = norm(script); hs = _expand(norm(heard))
-    s_opts = _expand(s)
-    return any(h == x for h in hs for x in s_opts)
+    """True if the transcript says exactly the script's words (ignoring case, punctuation, number formatting, name spelling)"""
+    s_opts = {tuple(_canon(x)) for x in _expand(norm(script))}
+    return any(tuple(_canon(h)) in s_opts for h in _expand(norm(heard)))

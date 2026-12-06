@@ -16,7 +16,7 @@ a = ap.parse_args()
 S = json.load(open(os.path.join(a.project, "script.json")))
 plan = [[p[0] for p in pieces(seg["text"])] for seg in S["segments"]]
 items = [{"k": f"{i:03d}_{j:02d}", "text": t} for i, ps in enumerate(plan) for j, t in enumerate(ps)]
-MAIN = os.path.join(a.project, "chatterbox_vo")
+MAIN = os.path.join(os.path.abspath(a.project), "chatterbox_vo")   # absolute: the Kaggle CLI runs from /tmp
 def vo_dir(d): return next((r for r, _, fs in os.walk(d) if "summary.json" in fs), None)
 def passed(vd, it):
     j = os.path.join(vd, it["k"] + ".json")
