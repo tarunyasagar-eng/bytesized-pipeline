@@ -1,0 +1,44 @@
+[
+ {
+  "id": "r000_0",
+  "prompt": "exactly two old wooden sailing ships side by side, both with three masts, trapped in thick white sea ice under a grey sky, no people",
+  "seg": 0,
+  "ref": "blank"
+ },
+ {
+  "id": "r001_0",
+  "prompt": "the dark wooden hold of an old ship packed floor to ceiling with stacks of plain metal cans with blank labels and no writing, a lantern glowing, no people",
+  "seg": 1,
+  "ref": "blank"
+ },
+ {
+  "id": "r007_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding up an old-fashioned tin food can (short wide tin with a blank paper label, not a drink can) in one hand, the other hand empty, in a cosy kitchen, looking at the viewer with a curious raised eyebrow",
+  "seg": 7,
+  "ref": "byte1"
+ },
+ {
+  "id": "r054_0",
+  "prompt": "a line of four tired stickman sailors with dot eyes and a small mouth in heavy coats, each with a different coloured scarf (red, blue, green, yellow), pulling a wooden sledge across endless ice",
+  "seg": 54,
+  "ref": "stick1"
+ },
+ {
+  "id": "r047_0",
+  "prompt": "three thin stickman explorers with dot eyes and a small mouth in ragged fur coats, one in a red hat, one in a blue scarf and one in a brown cap, sitting around a tiny campfire each gnawing on a cut-off piece of an old leather boot, snowy wilderness",
+  "seg": 47,
+  "ref": "stick1"
+ },
+ {
+  "id": "r063_0",
+  "prompt": "an old wooden shipwreck resting on the sea floor in green-blue water, fish swimming, sunbeams, no people",
+  "seg": 63,
+  "ref": "blank"
+ },
+ {
+  "id": "r064_0",
+  "prompt": "a single Inuit stickman storyteller, the only character in the picture, with dot eyes and a small mouth in a warm fur parka with a decorated hood telling a story beside a glowing oil lamp, inside a snow house",
+  "seg": 64,
+  "ref": "stick1"
+ }
+]

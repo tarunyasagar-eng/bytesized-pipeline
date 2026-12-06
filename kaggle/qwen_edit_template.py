@@ -5,6 +5,9 @@ import subprocess, sys, os, time, json, base64, io, traceback
 os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "diffusers==0.43.0", "transformers==5.24.1", "accelerate",   # pinned: transformers 5.26 broke loading (2026-12-05)
                 "bitsandbytes", "gguf", "peft"], check=False)
+# Kaggle ships torchao 0.10; newer peft refuses to load any LoRA while an old torchao is installed (2026-12-06: the
+# lightning LoRA silently failed and every image took ~32 min instead of ~4). We don't use torchao, so remove it.
+subprocess.run([sys.executable, "-m", "pip", "uninstall", "-y", "-q", "torchao"], check=False)
 import torch
 import torch.nn.functional as F
 from PIL import Image
@@ -133,8 +136,8 @@ if CFG.get("lightning"):
         pipe.load_lora_weights("lightx2v/Qwen-Image-Lightning", weight_name=sorted(lf)[-1])
         steps, cfg_scale = 8, 1.0
         print("lightning LoRA loaded", flush=True)
-    except Exception:
-        traceback.print_exc(); print("continuing without lightning", flush=True)
+    except Exception:   # never fall back silently: without it every image costs ~7x the GPU time
+        traceback.print_exc(); raise SystemExit("lightning LoRA failed to load; stopping instead of running at full steps")
 
 # T4 has no bf16 flash/mem-efficient attention, so attention is materialized: keep token count down and
 # spread the transformer over both GPUs (last SPLIT blocks on cuda:1).
@@ -167,6 +170,7 @@ for sh in SHOTS:
         except Exception:
             traceback.print_exc(); print("mem", [f"{torch.cuda.memory_allocated(i)/1e9:.1f}GB" for i in range(NG)], flush=True); continue
         dt = time.time() - t; times.append(dt)
+        if dt > CFG.get("max_sec", 900): raise SystemExit(f"{dt:.0f}s for one image (limit {CFG.get('max_sec', 900)}s): stopping to save GPU hours")
         name = f'{sh["id"]}_{"abcd"[v]}.png'
         img.save(f"{OUT}/{name}")
         px = torch.tensor(list(img.convert("L").getdata()), dtype=torch.float32)

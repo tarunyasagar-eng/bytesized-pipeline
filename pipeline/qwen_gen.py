@@ -10,14 +10,14 @@ STYLE = ("2D cartoon illustration, clean thin black outlines, soft cel shading, 
          "Draw ONLY the characters the description mentions, no extra people and no background crowds unless the description asks for them. "
          "EVERY character, including historical figures and any background figures, is a stickman with a plain round white head, "
          "dot eyes and a small mouth (hats, wigs, beards and costumes are fine); never draw realistic humans or human faces. "
-         "Characters wear exactly the clothes the description gives them. No writing or letters anywhere, coins and notes have plain simple designs")
+         "Characters wear exactly the clothes the description gives them. No writing or letters anywhere")
 NEG = ("photorealistic, 3d render, text, watermark, extra limbs, deformed hands, blurry, messy lines, gore, "
        "realistic human, human face, detailed face, nose, wrinkles, anime face, portrait of a person, old man face, "
        "duplicate characters, identical twins, cloned people, faceless, blank face, missing eyes, missing mouth, "
        "crowd of people, background people, realistic people in background, letters, words, garbled text, signature, caption")
 
 STYLE_EMPTY = ("2D cartoon illustration, clean thin black outlines, soft cel shading, warm muted natural colors. "
-               "A scene of objects and scenery only. No writing or letters anywhere, coins and notes have plain simple designs")
+               "A scene of objects and scenery only. No writing or letters anywhere")
 NEG_EMPTY = ", person, people, man, woman, child, stickman, character, figure, crowd, face, head, silhouette"
 POSE_STYLE = ("clean flat 2D cartoon character art, thin black outlines, flat colors, the whole body visible from head to feet, "
               "centered, plain pure white background, no scenery, no floor, no shadow, no text. Keep the character's design exactly as in "
@@ -57,6 +57,14 @@ def main():
                 sh["negative"] = NEG + ", second character, other people, background people, two Bytes, twin, duplicate character"
         elif root.get("ref") in ("stick1", "stick") and "orange cap" not in sh["prompt"]:
             sh["negative"] = NEG + ", orange cap, orange baseball cap, teal hoodie, hoodie, beard, moustache, nose"
+    # money only when the line asks for it: a "coins" phrase in the shared style put stray coins and dollar signs into
+    # 6 of 17 canned-food test frames (2026-12-06)
+    MONEY = re.compile(r"\b(coins?|money|cash|francs?|pounds|notes|purse|prize|reward|gold|price|paid|pay)\b", re.I)
+    for sh in shots:
+        if MONEY.search(sh["prompt"]):
+            sh["style"] = sh.get("style", STYLE) + ", coins and notes have plain simple designs with no symbols"
+        else:
+            sh["negative"] = sh.get("negative", NEG) + ", coins, money, banknotes, dollar sign, gold"
     if a.dry:
         for sh in shots: print(sh["id"], "|", sh["prompt"], "| NEG+" if sh.get("negative") else "", "| EMPTY" if sh.get("style") else "")
         return

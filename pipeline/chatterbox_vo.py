@@ -11,11 +11,21 @@ from gen_scenes import kaggle, OWNER
 from tts import pieces, SR
 from spoken_check import same_words, norm
 ap = argparse.ArgumentParser(); ap.add_argument("project"); ap.add_argument("--ex", type=float, default=0.5); ap.add_argument("--cfg", type=float, default=0.5)
-ap.add_argument("--tries", type=int, default=8); ap.add_argument("--slug", default="bytesized-chatterbox-vo"); ap.add_argument("--attach", action="store_true")
+ap.add_argument("--tries", type=int, default=8); ap.add_argument("--redo", action="store_true", help="re-voice only the lines that failed last time"); ap.add_argument("--slug", default="bytesized-chatterbox-vo"); ap.add_argument("--attach", action="store_true")
 a = ap.parse_args()
 S = json.load(open(os.path.join(a.project, "script.json")))
 plan = [[p[0] for p in pieces(seg["text"])] for seg in S["segments"]]
 items = [{"k": f"{i:03d}_{j:02d}", "text": t} for i, ps in enumerate(plan) for j, t in enumerate(ps)]
+MAIN = os.path.join(a.project, "chatterbox_vo")
+def vo_dir(d): return next((r for r, _, fs in os.walk(d) if "summary.json" in fs), None)
+def passed(vd, it):
+    j = os.path.join(vd, it["k"] + ".json")
+    return os.path.exists(j) and same_words(it["text"], json.load(open(j))["heard"])
+if a.redo:
+    old_vd = vo_dir(MAIN)
+    if not old_vd: sys.exit("nothing to redo: no earlier chatterbox_vo output")
+    items = [it for it in items if not passed(old_vd, it)]; print(f"redo {len(items)} lines:", [it["k"] for it in items])
+    if not items: print("nothing to redo")
 CHECK = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "spoken_check.py")).read()
 SRC = r'''
 import subprocess, sys, json, os, time
@@ -57,7 +67,9 @@ for n, it in enumerate(ITEMS):
             sf.write(f"{OUT}/{it['k']}.wav", w, m.sr)
             json.dump({"heard": heard, "words": words, "try": tr}, open(f"{OUT}/{it['k']}.json", "w")); ok = True; break
         print(f"retry {it['k']} try {tr}: {heard!r}", flush=True)
-    if not ok: bad.append(it["k"]); print(f"FAILED {it['k']}: {it['text']!r}", flush=True)
+    if not ok:
+        bad.append(it["k"]); print(f"FAILED {it['k']}: {it['text']!r}", flush=True)
+        if len(nz): sf.write(f"{OUT}/{it['k']}.wav", w, m.sr); json.dump({"heard": heard, "words": words, "try": tr, "failed": True}, open(f"{OUT}/{it['k']}.json", "w"))
     if n % 10 == 0: print(f"{n+1}/{len(ITEMS)} {time.time()-t0:.0f}s", flush=True)
 json.dump({"failed": bad, "sr": m.sr}, open(f"{OUT}/summary.json", "w")); print("done; failed:", bad, flush=True)
 '''.replace("__CHECK__", repr(CHECK)).replace("__ITEMS__", json.dumps(items)).replace("__EX__", repr(a.ex)).replace("__CFG__", repr(a.cfg)).replace("__TRIES__", str(a.tries))
@@ -75,12 +87,20 @@ for _ in range(1000):
     st = kaggle("kernels", "status", ref, check=False); print(st.strip().splitlines()[-1], flush=True)
     if any(k in st for k in ("COMPLETE", "ERROR", "CANCEL")): break
     time.sleep(30)
-dl = os.path.join(a.project, "chatterbox_vo"); shutil.rmtree(dl, ignore_errors=True); os.makedirs(dl)
+dl = MAIN + ("_redo" if a.redo else ""); shutil.rmtree(dl, ignore_errors=True); os.makedirs(dl)
 kaggle("kernels", "output", ref, "-p", dl, check=False)
-vo = next((r for r, _, fs in os.walk(dl) if "summary.json" in fs), None)
-if not vo: sys.exit(f"no output from {ref}; see the log in {dl}")
-summ = json.load(open(os.path.join(vo, "summary.json")))
-if summ["failed"]: sys.exit(f"{len(summ['failed'])} lines never passed the spoken-words check: {summ['failed']}; nothing written")
+got = vo_dir(dl)
+if not got: sys.exit(f"no output from {ref}; see the log in {dl}")
+if a.redo:   # merge the new passing takes into the main set
+    vo = vo_dir(MAIN)
+    for f in os.listdir(got):
+        k = f.rsplit(".", 1)[0]
+        if f != "summary.json" and any(it["k"] == k and passed(got, it) for it in items): shutil.copy(os.path.join(got, f), os.path.join(vo, f))
+else:
+    vo = got
+all_items = [{"k": f"{i:03d}_{j:02d}", "text": t} for i, ps in enumerate(plan) for j, t in enumerate(ps)]
+bad = [it["k"] for it in all_items if not passed(vo, it)]   # re-checked here with the current spoken_check rules
+if bad: sys.exit(f"{len(bad)} lines never passed the spoken-words check: {bad}; nothing written (run again with --redo)")
 
 # assemble exactly like the Kokoro path: chapter breath, per-piece pauses, level matching
 import soundfile as sf

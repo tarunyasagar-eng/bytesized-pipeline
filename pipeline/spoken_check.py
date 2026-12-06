@@ -20,7 +20,8 @@ def norm(text):
     """lowercase word tokens; hyphens split words ("forty-five" -> forty five); digits kept as one token"""
     text = text.replace("’", "'").replace("%", " percent")
     text = re.sub(r"(?<=\d),(?=\d{3})", "", text)
-    return [w for w in (re.sub(r"[^a-z0-9']", "", x.lower()).strip("'") for x in re.split(r"[\s\-—–/]+", text)) if w]
+    # apostrophes are dropped: "ship's"/"ships'"/"ships" and "Cook's"/"Cooks" sound the same, and Whisper picks freely
+    return [w for w in (re.sub(r"[^a-z0-9]", "", x.lower()) for x in re.split(r"[\s\-—–/]+", text)) if w]
 def _expand(tokens):
     """all spellings of a token list, digits spelled out year-style and cardinal-style (capped)"""
     outs = [[]]
