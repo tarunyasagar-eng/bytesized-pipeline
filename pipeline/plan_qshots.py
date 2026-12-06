@@ -19,11 +19,18 @@ for i, seg in enumerate(S["segments"]):
     if not lo <= i <= hi: continue
     dur = seg_t[i + 1] - seg_t[i]
     codes = list(seg["shots"])
-    while dur / len(codes) > a.max_hold:
+    # D: diagram card (scenes_qwen/<name>.png), K: Byte pose composite (k_<seg>_<pose>.png), M: map clip (<name>.mp4).
+    # These are made locally, not on Kaggle; extra pose/zoom swaps are only added to segments with a generated image.
+    has_gen = any(c.split(":", 1)[0] in ("B", "S") for c in codes)
+    while has_gen and dur / len(codes) > a.max_hold:
         codes.append("E: " + EXTRA[k % len(EXTRA)]); k += 1
     ids = []
     for j, c in enumerate(codes):
         kind, prompt = c.split(":", 1)
+        name = prompt.split("|")[0].strip()
+        if kind == "D": ids.append(f"{name}.png"); continue
+        if kind == "K": ids.append(f"k_{i:03d}_{name.split('_')[0]}.png"); continue
+        if kind == "M": ids.append(f"{name}.mp4"); continue
         sid = f"{a.prefix}{i:03d}_{j}"
         sh = {"id": sid, "prompt": prompt.strip(), "seg": i}
         if kind == "B": sh["ref"] = "byte1"   # single-Byte sheet (the 3-Byte sheet caused cloned Bytes)

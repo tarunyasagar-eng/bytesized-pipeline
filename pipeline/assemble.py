@@ -102,7 +102,18 @@ MOVES = {  # (zoom_start, zoom_end, pan_x -1..1 start->end, pan_y start->end)
     "drift": (1.02, 1.08, (0, 0), (0, 0)), "drift_l": (1.05, 1.07, (0.3, -0.3), (0, 0)),
     "drift_r": (1.05, 1.07, (-0.3, 0.3), (0, 0)),
 }
+_CLIP = {}
+def clip_frame(s, gt):
+    """animated map clips (.mp4): play from the shot start, hold the last frame if the shot runs longer"""
+    key = s["img"]
+    if key not in _CLIP:
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(SCENE_DIR, key), "-vf", f"fps={FPS},scale={OW}:{OH}",
+                              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+        n = len(raw) // (OW * OH * 3); _CLIP[key] = [raw[i * OW * OH * 3:(i + 1) * OW * OH * 3] for i in range(n)]
+    fr = _CLIP[key]; k = min(len(fr) - 1, max(0, int((gt - s["t"]) * FPS)))
+    return Image.frombytes("RGB", (OW, OH), fr[k])
 def camera_frame(s, gt):
+    if s.get("img", "").endswith(".mp4"): return clip_frame(s, gt)
     im = shot_image(s)
     ct, ce = s.get("cam_t", s["t"]), s.get("cam_end", s["end"])
     k = ease((gt - ct) / max(0.1, ce - ct))

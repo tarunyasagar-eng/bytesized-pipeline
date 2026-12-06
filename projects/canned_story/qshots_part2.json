@@ -1,0 +1,332 @@
+[
+{
+"id": "c041_0",
+"prompt": "a stickman soldier with dot eyes and a small mouth in a red British army coat stabbing a metal can with the bayonet on his musket, food splashing out, comic face",
+"seg": 41,
+"ref": "stick1"
+},
+{
+"id": "c042_0",
+"prompt": "a stickman sailor with dot eyes and a small mouth in a blue sailor cap smashing a dented metal can with a big rock on a beach, frustrated face",
+"seg": 42,
+"ref": "stick1"
+},
+{
+"id": "c042_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 42,
+"from": "c042_0"
+},
+{
+"id": "c043_0",
+"prompt": "two old wooden three-masted sailing ships at a London dock being loaded with wooden crates, flags flying, sunny day, no people",
+"seg": 43,
+"ref": "blank"
+},
+{
+"id": "c043_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 43,
+"from": "c043_0"
+},
+{
+"id": "c043_2",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 43,
+"from": "c043_1"
+},
+{
+"id": "c044_0",
+"prompt": "two old wooden three-masted sailing ships sailing on a dark blue sea past white icebergs, no people",
+"seg": 44,
+"ref": "blank"
+},
+{
+"id": "c044_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 44,
+"from": "c044_0"
+},
+{
+"id": "c046_0",
+"prompt": "an older stickman naval captain with dot eyes and a small mouth in a dark blue coat with gold buttons and a bicorne hat standing proudly on a ship's deck, icebergs behind",
+"seg": 46,
+"ref": "stick1"
+},
+{
+"id": "c046_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 46,
+"from": "c046_0"
+},
+{
+"id": "c047_0",
+"prompt": "three thin stickman explorers with dot eyes and a small mouth in ragged fur coats, one in a red hat, one in a blue scarf and one in a brown cap, sitting around a tiny campfire each gnawing on a cut-off piece of an old leather boot, snowy wilderness",
+"seg": 47,
+"ref": "stick1"
+},
+{
+"id": "c047_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 47,
+"from": "c047_0"
+},
+{
+"id": "c049_0",
+"prompt": "same scene and camera, the captain now stands beside tall stacks of crates and plain metal cans with blank labels on the deck, confident smile",
+"seg": 49,
+"from": "c047_1"
+},
+{
+"id": "c050_0",
+"prompt": "a stickman factory owner with dot eyes and a small mouth in a brown suit sweating and rushing between towers of plain metal cans with blank labels and no writing, a clock on the wall, chaotic workshop",
+"seg": 50,
+"ref": "stick1"
+},
+{
+"id": "c050_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 50,
+"from": "c050_0"
+},
+{
+"id": "c050_2",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 50,
+"from": "c050_1"
+},
+{
+"id": "c051_0",
+"prompt": "close-up of a metal can with a thick messy grey seam of solder dripping down its side, a soldering iron next to it, no people",
+"seg": 51,
+"ref": "blank"
+},
+{
+"id": "c051_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 51,
+"from": "c051_0"
+},
+{
+"id": "c052_0",
+"prompt": "exactly two old wooden sailing ships side by side, frozen solid in endless white sea ice at dusk, masts covered in frost, no people",
+"seg": 52,
+"ref": "blank"
+},
+{
+"id": "c052_1",
+"prompt": "same scene and camera, it is now night with a dark sky and stars, the ships even more buried in snow",
+"seg": 52,
+"from": "c052_0"
+},
+{
+"id": "c053_0",
+"prompt": "three small wooden grave markers on a bleak gravel shore with snowy cliffs behind, grey sky, no people",
+"seg": 53,
+"ref": "blank"
+},
+{
+"id": "c053_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 53,
+"from": "c053_0"
+},
+{
+"id": "c053_2",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 53,
+"from": "c053_1"
+},
+{
+"id": "c054_0",
+"prompt": "a line of four tired stickman sailors with dot eyes and a small mouth in heavy coats, each with a different coloured scarf (red, blue, green, yellow), pulling a wooden sledge across endless ice",
+"seg": 54,
+"ref": "stick1"
+},
+{
+"id": "c054_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 54,
+"from": "c054_0"
+},
+{
+"id": "c055_0",
+"prompt": "an empty wooden sledge left alone on a vast frozen plain under a pale sun, no people",
+"seg": 55,
+"ref": "blank"
+},
+{
+"id": "c056_0",
+"prompt": "a rocky frozen beach with three small wooden grave markers and a pile of old empty plain metal cans with blank labels and no writing next to a stone cairn, no people",
+"seg": 56,
+"ref": "blank"
+},
+{
+"id": "c056_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 56,
+"from": "c056_0"
+},
+{
+"id": "c057_0",
+"prompt": "two stickman scientists with dot eyes and a small mouth in bright orange parkas, one with a red beanie and one with goggles, kneeling beside a small grave marker on a frozen beach with tools, no other people",
+"seg": 57,
+"ref": "stick1"
+},
+{
+"id": "c057_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 57,
+"from": "c057_0"
+},
+{
+"id": "c062_0",
+"prompt": "a single lonely stickman sailor with dot eyes and a small mouth in a heavy fur coat and hat walking across endless white ice in a blizzard, tiny in the frame",
+"seg": 62,
+"ref": "stick1"
+},
+{
+"id": "c062_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 62,
+"from": "c062_0"
+},
+{
+"id": "c063_0",
+"prompt": "an old wooden shipwreck resting on the sea floor in green-blue water, fish swimming, sunbeams, no people",
+"seg": 63,
+"ref": "blank"
+},
+{
+"id": "c063_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 63,
+"from": "c063_0"
+},
+{
+"id": "c063_2",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 63,
+"from": "c063_1"
+},
+{
+"id": "c063_3",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 63,
+"from": "c063_2"
+},
+{
+"id": "c064_0",
+"prompt": "a single Inuit stickman storyteller, the only character in the picture, with dot eyes and a small mouth in a warm fur parka with a decorated hood telling a story beside a glowing oil lamp, inside a snow house",
+"seg": 64,
+"ref": "stick1"
+},
+{
+"id": "c064_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 64,
+"from": "c064_0"
+},
+{
+"id": "c064_2",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 64,
+"from": "c064_1"
+},
+{
+"id": "c065_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) in a modern kitchen still struggling with a hammer and chisel on a can with a blank label, sweating, tired face",
+"seg": 65,
+"ref": "byte1"
+},
+{
+"id": "c065_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 65,
+"from": "c065_0"
+},
+{
+"id": "c067_0",
+"prompt": "close-up of a thin shiny steel can next to a heavy old iron can on a workbench, showing the difference, no people",
+"seg": 67,
+"ref": "blank"
+},
+{
+"id": "c067_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 67,
+"from": "c067_0"
+},
+{
+"id": "c067_2",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 67,
+"from": "c067_1"
+},
+{
+"id": "c068_0",
+"prompt": "a stickman toolmaker with dot eyes and a small mouth in a leather apron and round spectacles holding up a small claw-shaped metal tool in his workshop, proud face",
+"seg": 68,
+"ref": "stick1"
+},
+{
+"id": "c068_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 68,
+"from": "c068_0"
+},
+{
+"id": "c070_0",
+"prompt": "a stickman shopkeeper with dot eyes and a small mouth in a striped apron opening a customer's can with a big curved blade behind a shop counter, while a stickman customer with dot eyes and a small mouth in a yellow dress and bonnet watches nervously",
+"seg": 70,
+"ref": "stick1"
+},
+{
+"id": "c071_0",
+"prompt": "a stickman soldier with dot eyes and a small mouth in a blue American Civil War uniform and cap sitting by a campfire opening a can with a curved blade, smiling",
+"seg": 71,
+"ref": "stick1"
+},
+{
+"id": "c074_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) in a cosy modern kitchen easily opening a can with a blank label using a modern can opener, relaxed smile",
+"seg": 74,
+"ref": "byte1"
+},
+{
+"id": "c074_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 74,
+"from": "c074_0"
+},
+{
+"id": "c075_0",
+"prompt": "the stickman confectioner with dot eyes and a small mouth with a curly moustache and brown waistcoat smiling proudly beside a shelf of corked glass bottles, warm light",
+"seg": 75,
+"ref": "stick1"
+},
+{
+"id": "c075_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 75,
+"from": "c075_0"
+},
+{
+"id": "c076_0",
+"prompt": "exactly two old wooden sailing ships side by side, frozen in sea ice under green northern lights, no people",
+"seg": 76,
+"ref": "blank"
+},
+{
+"id": "c076_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 76,
+"from": "c076_0"
+},
+{
+"id": "c077_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding up an old-fashioned tin food can (short wide tin with a blank paper label, not a drink can) in one hand, the other hand empty, and looking at it with new respect, plain warm background",
+"seg": 77,
+"ref": "byte1"
+}
+]
