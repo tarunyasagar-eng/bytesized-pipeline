@@ -722,6 +722,42 @@
    "text": "BACK IN YOUR KITCHEN",
    "at": 349.295,
    "until": 352.69500000000005
+  },
+  {
+   "type": "caption_move",
+   "caption_y": 5000,
+   "at": 69.863,
+   "until": 73.158
+  },
+  {
+   "type": "caption_move",
+   "caption_y": 5000,
+   "at": 78.858,
+   "until": 81.474
+  },
+  {
+   "type": "caption_move",
+   "caption_y": 5000,
+   "at": 261.415,
+   "until": 266.125
+  },
+  {
+   "type": "caption_move",
+   "caption_y": 5000,
+   "at": 266.125,
+   "until": 270.424
+  },
+  {
+   "type": "caption_move",
+   "caption_y": 5000,
+   "at": 324.473,
+   "until": 331.267
+  },
+  {
+   "type": "caption_move",
+   "caption_y": 5000,
+   "at": 336.949,
+   "until": 343.986
   }
  ]
 }

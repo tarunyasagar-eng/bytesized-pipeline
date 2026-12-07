@@ -43,6 +43,18 @@ for i, seg in enumerate(S["segments"]):
         kicker, _, title = ch.partition(":")
         if not title: kicker, title = "CHAPTER", ch
         overlays.append({"type": "chapter", "kicker": kicker.strip().upper(), "text": title.strip().upper(), "at": t0 + 0.2, "until": t0 + 3.6})
+# diagram cards with labels/plaques along the bottom would collide with the captions: hide captions while they show
+def _busy_bottom(im):
+    try:
+        from PIL import Image; import numpy as np
+        g = np.asarray(Image.open(os.path.join(proj, a.scene_dir, im)).convert("L").resize((1920, 1080))).astype(float)
+        return g[930:1060].std() > 20
+    except Exception:
+        return False
+for k, sh in enumerate(out_shots):
+    if sh["img"].startswith("d_") and sh["img"].endswith(".png") and _busy_bottom(sh["img"]):
+        end = out_shots[k + 1]["at"] if k + 1 < len(out_shots) else seg_t[-1]
+        overlays.append({"type": "caption_move", "caption_y": 5000, "at": sh["at"], "until": end})
 # number callouts: big pop-in text for key figures (per project)
 CALL = json.load(open(P("callouts.json"))) if os.path.exists(P("callouts.json")) else []
 for i, seg in enumerate(S["segments"]):
