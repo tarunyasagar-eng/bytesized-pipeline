@@ -1,0 +1,74 @@
+[
+ {
+  "id": "x013_0",
+  "seg": 13,
+  "ref": "blank",
+  "prompt": "an old wooden storeroom with barrels of salted meat, hanging smoked hams and a plain brown sack of rock-hard biscuits with no writing on it, dusty light, no people, no text anywhere"
+ },
+ {
+  "id": "x016_0",
+  "seg": 16,
+  "ref": "stick1",
+  "prompt": "a stickman general with dot eyes and a small mouth in a dark blue uniform with gold epaulettes and no hat, holding up a plain brown leather purse tied with string (no symbols or letters on it), standing in front of an army tent, determined face, he is the only character"
+ },
+ {
+  "id": "x020_0",
+  "seg": 20,
+  "ref": "stick1",
+  "prompt": "the stickman confectioner with dot eyes and a small mouth with a black curly moustache, a brown waistcoat over a white shirt, sitting alone at a workbench covered in empty glass bottles, deep in thought with his chin on his hand, a sweet shop behind him, he is the only character"
+ },
+ {
+  "id": "x024_0",
+  "seg": 24,
+  "ref": "stick1",
+  "prompt": "the stickman confectioner with dot eyes and a small mouth with a black curly moustache, a brown waistcoat over a white shirt, alone in his workshop, opening a corked glass bottle of soup and smelling it with a delighted smile, small sparkles, he is the only character, no text"
+ },
+ {
+  "id": "x025_0",
+  "seg": 25,
+  "ref": "stick1",
+  "prompt": "the stickman confectioner with dot eyes and a small mouth with a black curly moustache, a brown waistcoat over a white shirt, receiving a plain brown leather purse tied with string (no symbols or letters on it) from a stickman general with dot eyes and a small mouth in a dark blue uniform with gold epaulettes, both smiling, exactly two characters"
+ },
+ {
+  "id": "x031_0",
+  "seg": 31,
+  "ref": "stick1",
+  "prompt": "a stickman merchant with dot eyes and a small mouth in a black top hat and dark green coat holding up an old-fashioned tin food can (short wide tin with a blank paper label and a flat lid, not a drink can), an 1810s London street with old brick shops behind him"
+ },
+ {
+  "id": "x033_0",
+  "seg": 33,
+  "ref": "stick1",
+  "prompt": "a stickman merchant with dot eyes and a small mouth in a black top hat and dark green coat shaking hands with two other stickmen with plain round white heads, dot eyes and a small mouth: one in a brown coat with a tool belt, one in a grey waistcoat with round spectacles; a plain brown leather purse on the table, exactly three characters, no beards"
+ },
+ {
+  "id": "x035_0",
+  "seg": 35,
+  "ref": "stick1",
+  "prompt": "a single sailor stickman with dot eyes and a small mouth in a striped shirt and blue sailor cap carrying a wooden crate of plain metal cans with blank labels and no writing up a gangplank onto an old sailing ship at a dock, he is the only character"
+ },
+ {
+  "id": "x043_0",
+  "seg": 43,
+  "ref": "blank",
+  "prompt": "two old wooden three-masted sailing ships at an 1840s London dock with old brick warehouses, being loaded with wooden crates, plain red flags, sunny day, no people, no modern buildings, no bridges"
+ },
+ {
+  "id": "x049_0",
+  "seg": 49,
+  "ref": "stick1",
+  "prompt": "an older stickman naval captain with dot eyes and a small mouth, a white beard, a dark blue coat with gold buttons and a black bicorne hat, standing beside tall stacks of wooden crates and plain metal cans with blank labels on a ship's deck, confident smile, he is the only character"
+ },
+ {
+  "id": "x067_0",
+  "seg": 67,
+  "ref": "blank",
+  "prompt": "close-up of two food cans side by side on a workbench: a thin light shiny steel food can and a thick heavy dark old iron food can with riveted seams, both short wide cans with flat lids, no handles, no pull tabs, not drink cans, no people"
+ },
+ {
+  "id": "x075_0",
+  "seg": 75,
+  "ref": "stick1",
+  "prompt": "the stickman confectioner with dot eyes and a small mouth with a black curly moustache, a brown waistcoat over a white shirt, standing alone and smiling proudly beside a shelf of corked glass bottles, warm light, he is the only character"
+ }
+]
