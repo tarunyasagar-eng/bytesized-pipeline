@@ -25,692 +25,692 @@
   },
   {
    "img": "c000_1_a.png",
-   "at": 2.029,
+   "at": 2.216,
    "move": "drift",
    "group": 0,
    "transition": "cut"
   },
   {
    "img": "c001_0_a.png",
-   "at": 4.008,
+   "at": 4.383,
    "move": "drift_r",
    "group": 1
   },
   {
    "img": "c001_1_a.png",
-   "at": 6.637,
+   "at": 6.974,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "c002_0_a.png",
-   "at": 9.267,
+   "at": 9.565,
    "move": "drift",
    "group": 2
   },
   {
    "img": "c003_0_a.png",
-   "at": 11.691,
+   "at": 12.109,
    "move": "drift_l",
    "group": 3
   },
   {
-   "img": "k_004_10.png",
-   "at": 16.556,
+   "img": "b_005.png",
+   "at": 16.697,
    "move": "drift",
    "group": 4
   },
   {
    "img": "c005_0_a.png",
-   "at": 19.563,
+   "at": 19.407,
    "move": "drift_r",
    "group": 5
   },
   {
    "img": "d_gap.png",
-   "at": 23.98,
+   "at": 25.024,
    "move": "drift",
    "group": 6
   },
   {
    "img": "c007_0_a.png",
-   "at": 28.811,
+   "at": 30.751,
    "move": "drift_l",
    "group": 7
   },
   {
    "img": "c007_1_a.png",
-   "at": 31.992,
+   "at": 34.403,
    "move": "drift_l",
    "group": 7,
    "transition": "cut"
   },
   {
    "img": "d_teaser.png",
-   "at": 35.173,
+   "at": 38.054,
    "move": "drift",
    "group": 8
   },
   {
-   "img": "k_009_31.png",
-   "at": 42.407,
+   "img": "b_010.png",
+   "at": 47.363,
    "move": "drift_r",
    "group": 9
   },
   {
    "img": "c010_0_a.png",
-   "at": 44.23,
+   "at": 49.109,
    "move": "drift",
    "group": 10
   },
   {
    "img": "c010_1_a.png",
-   "at": 46.757,
+   "at": 51.811,
    "move": "drift",
    "group": 10,
    "transition": "cut"
   },
   {
-   "img": "k_011_04.png",
-   "at": 49.285,
+   "img": "b_012.png",
+   "at": 54.513,
    "move": "drift_l",
    "group": 11
   },
   {
    "img": "c012_0_a.png",
-   "at": 56.116,
+   "at": 62.815,
    "move": "drift",
    "group": 12
   },
   {
    "img": "x013_0_b.png",
-   "at": 59.076,
+   "at": 65.621,
    "move": "drift_r",
    "group": 13
   },
   {
    "img": "c014_0_a.png",
-   "at": 63.864,
+   "at": 71.516,
    "move": "drift",
    "group": 14
   },
   {
    "img": "d_hunger.png",
-   "at": 69.863,
+   "at": 78.927,
    "move": "drift_l",
    "group": 15
   },
   {
    "img": "x016_0_a.png",
-   "at": 73.158,
+   "at": 82.778,
    "move": "drift",
    "group": 16
   },
   {
    "img": "d_prize.png",
-   "at": 78.858,
+   "at": 89.077,
    "move": "drift_r",
    "group": 17
   },
   {
    "img": "c018_0_a.png",
-   "at": 81.474,
+   "at": 92.71,
    "move": "drift",
    "group": 18
   },
   {
    "img": "c018_1_a.png",
-   "at": 83.302,
+   "at": 94.554,
    "move": "drift",
    "group": 18,
    "transition": "cut"
   },
   {
    "img": "c019_0_a.png",
-   "at": 85.13,
+   "at": 96.398,
    "move": "drift_l",
    "group": 19
   },
   {
    "img": "x020_0_a.png",
-   "at": 88.839,
+   "at": 100.719,
    "move": "drift",
    "group": 20
   },
   {
    "img": "c021_0_a.png",
-   "at": 92.889,
+   "at": 106.042,
    "move": "drift_r",
    "group": 21
   },
   {
    "img": "c022_0_a.png",
-   "at": 97.134,
+   "at": 111.944,
    "move": "drift",
    "group": 22
   },
   {
    "img": "c022_1_a.png",
-   "at": 99.045,
+   "at": 114.546,
    "move": "drift",
    "group": 22,
    "transition": "cut"
   },
   {
    "img": "c023_0_a.png",
-   "at": 100.956,
+   "at": 117.148,
    "move": "drift_l",
    "group": 23
   },
   {
    "img": "x024_0_a.png",
-   "at": 105.715,
+   "at": 121.345,
    "move": "drift",
    "group": 24
   },
   {
    "img": "x025_0_a.png",
-   "at": 109.449,
+   "at": 125.033,
    "move": "drift_r",
    "group": 25
   },
   {
    "img": "x025_0_b.png",
-   "at": 110.596,
+   "at": 126.26,
    "move": "drift_r",
    "group": 25,
    "transition": "cut"
   },
   {
    "img": "c026_0_a.png",
-   "at": 111.744,
+   "at": 127.486,
    "move": "drift",
    "group": 26
   },
   {
    "img": "c027_0_a.png",
-   "at": 116.547,
+   "at": 133.331,
    "move": "drift_l",
    "group": 27
   },
   {
    "img": "c027_1_a.png",
-   "at": 118.742,
+   "at": 135.656,
    "move": "drift_l",
    "group": 27,
    "transition": "cut"
   },
   {
-   "img": "k_028_14.png",
-   "at": 120.936,
+   "img": "b_029.png",
+   "at": 137.981,
    "move": "drift",
    "group": 28
   },
   {
    "img": "d_germs.png",
-   "at": 124.702,
+   "at": 141.689,
    "move": "drift_r",
    "group": 29
   },
   {
    "img": "m_channel.mp4",
-   "at": 131.295,
+   "at": 148.561,
    "move": "drift",
    "group": 30
   },
   {
    "img": "x031_0_a.png",
-   "at": 135.064,
+   "at": 152.512,
    "move": "drift_l",
    "group": 31
   },
   {
    "img": "c032_0_a.png",
-   "at": 140.752,
+   "at": 158.951,
    "move": "drift",
    "group": 32
   },
   {
    "img": "x033_0_a.png",
-   "at": 144.483,
+   "at": 162.785,
    "move": "drift_r",
    "group": 33
   },
   {
    "img": "x033_0_b.png",
-   "at": 147.936,
+   "at": 166.415,
    "move": "drift_r",
    "group": 33,
    "transition": "cut"
   },
   {
    "img": "c034_0_a.png",
-   "at": 151.389,
+   "at": 170.045,
    "move": "drift",
    "group": 34
   },
   {
    "img": "c034_1_a.png",
-   "at": 153.014,
+   "at": 172.116,
    "move": "drift",
    "group": 34,
    "transition": "cut"
   },
   {
    "img": "x035_0_a.png",
-   "at": 154.64,
+   "at": 174.188,
    "move": "drift_l",
    "group": 35
   },
   {
    "img": "x035_0_b.png",
-   "at": 157.094,
+   "at": 176.38,
    "move": "drift_l",
    "group": 35,
    "transition": "cut"
   },
   {
    "img": "c036_0_a.png",
-   "at": 159.547,
+   "at": 178.572,
    "move": "drift",
    "group": 36
   },
   {
    "img": "c036_1_a.png",
-   "at": 162.077,
+   "at": 181.396,
    "move": "drift",
    "group": 36,
    "transition": "cut"
   },
   {
-   "img": "k_037_19.png",
-   "at": 164.606,
+   "img": "b_038.png",
+   "at": 184.22,
    "move": "drift_r",
    "group": 37
   },
   {
    "img": "c038_0_a.png",
-   "at": 166.18,
+   "at": 186.345,
    "move": "drift",
    "group": 38
   },
   {
    "img": "c038_1_a.png",
-   "at": 168.608,
+   "at": 188.682,
    "move": "drift",
    "group": 38,
    "transition": "cut"
   },
   {
    "img": "c038_2_a.png",
-   "at": 171.037,
+   "at": 191.02,
    "move": "drift",
    "group": 38,
    "transition": "cut"
   },
   {
-   "img": "c039_0_a.png",
-   "at": 173.465,
+   "img": "b_040.png",
+   "at": 193.357,
    "move": "drift_l",
    "group": 39
   },
   {
    "img": "c040_0_a.png",
-   "at": 174.839,
+   "at": 194.842,
    "move": "drift",
    "group": 40
   },
   {
    "img": "c040_1_a.png",
-   "at": 177.705,
+   "at": 198.284,
    "move": "drift",
    "group": 40,
    "transition": "cut"
   },
   {
    "img": "c041_0_a.png",
-   "at": 180.571,
+   "at": 201.725,
    "move": "drift_r",
    "group": 41
   },
   {
    "img": "c042_0_a.png",
-   "at": 182.863,
+   "at": 204.535,
    "move": "drift",
    "group": 42
   },
   {
    "img": "c042_1_a.png",
-   "at": 184.49,
+   "at": 206.528,
    "move": "drift",
    "group": 42,
    "transition": "cut"
   },
   {
    "img": "x043_0_b.png",
-   "at": 186.118,
+   "at": 208.52,
    "move": "drift_l",
    "group": 43
   },
   {
    "img": "c044_0_a.png",
-   "at": 195.292,
+   "at": 217.665,
    "move": "drift",
    "group": 44
   },
   {
    "img": "m_franklin.mp4",
-   "at": 199.598,
+   "at": 221.997,
    "move": "drift_r",
    "group": 45
   },
   {
    "img": "c046_0_a.png",
-   "at": 204.325,
+   "at": 227.608,
    "move": "drift",
    "group": 46
   },
   {
    "img": "c046_1_a.png",
-   "at": 206.681,
+   "at": 230.261,
    "move": "drift",
    "group": 46,
    "transition": "cut"
   },
   {
    "img": "c047_0_a.png",
-   "at": 209.038,
+   "at": 232.914,
    "move": "drift_l",
    "group": 47
   },
   {
    "img": "c047_1_a.png",
-   "at": 211.95,
+   "at": 236.164,
    "move": "drift_l",
    "group": 47,
    "transition": "cut"
   },
   {
-   "img": "k_048_18.png",
-   "at": 214.861,
+   "img": "b_049.png",
+   "at": 239.415,
    "move": "drift",
    "group": 48
   },
   {
    "img": "x049_0_a.png",
-   "at": 218.072,
+   "at": 242.934,
    "move": "drift_r",
    "group": 49
   },
   {
    "img": "x049_0_b.png",
-   "at": 220.972,
+   "at": 246.06,
    "move": "drift_r",
    "group": 49,
    "transition": "cut"
   },
   {
    "img": "c050_0_a.png",
-   "at": 223.872,
+   "at": 249.187,
    "move": "drift",
    "group": 50
   },
   {
    "img": "c050_1_a.png",
-   "at": 226.346,
+   "at": 252.167,
    "move": "drift",
    "group": 50,
    "transition": "cut"
   },
   {
    "img": "c051_0_a.png",
-   "at": 228.82,
+   "at": 255.147,
    "move": "drift_l",
    "group": 51
   },
   {
    "img": "c052_0_a.png",
-   "at": 232.371,
+   "at": 259.024,
    "move": "drift",
    "group": 52
   },
   {
    "img": "c052_1_a.png",
-   "at": 234.879,
+   "at": 261.491,
    "move": "drift",
    "group": 52,
    "transition": "cut"
   },
   {
    "img": "c053_0_a.png",
-   "at": 237.387,
+   "at": 263.958,
    "move": "drift_r",
    "group": 53
   },
   {
    "img": "c053_1_a.png",
-   "at": 239.227,
+   "at": 266.058,
    "move": "drift_r",
    "group": 53,
    "transition": "cut"
   },
   {
    "img": "c053_2_a.png",
-   "at": 241.066,
+   "at": 268.158,
    "move": "drift_r",
    "group": 53,
    "transition": "cut"
   },
   {
    "img": "c054_0_a.png",
-   "at": 242.906,
+   "at": 270.258,
    "move": "drift",
    "group": 54
   },
   {
    "img": "c054_1_a.png",
-   "at": 246.01,
+   "at": 273.497,
    "move": "drift",
    "group": 54,
    "transition": "cut"
   },
   {
    "img": "c055_0_a.png",
-   "at": 249.114,
+   "at": 276.736,
    "move": "drift_l",
    "group": 55
   },
   {
    "img": "c056_0_a.png",
-   "at": 250.751,
+   "at": 278.663,
    "move": "drift",
    "group": 56
   },
   {
    "img": "c057_0_a.png",
-   "at": 257.002,
+   "at": 284.595,
    "move": "drift_r",
    "group": 57
   },
   {
    "img": "d_ice.png",
-   "at": 261.415,
+   "at": 290.328,
    "move": "drift",
    "group": 58
   },
   {
    "img": "d_lead.png",
-   "at": 266.125,
+   "at": 296.645,
    "move": "drift_l",
    "group": 59
   },
   {
-   "img": "k_060_11.png",
-   "at": 270.424,
+   "img": "b_061.png",
+   "at": 300.534,
    "move": "drift",
    "group": 60
   },
   {
    "img": "d_suspects.png",
-   "at": 272.926,
+   "at": 302.848,
    "move": "drift_r",
    "group": 61
   },
   {
    "img": "c062_0_a.png",
-   "at": 278.855,
+   "at": 309.256,
    "move": "drift",
    "group": 62
   },
   {
    "img": "c062_1_a.png",
-   "at": 281.764,
+   "at": 312.567,
    "move": "drift",
    "group": 62,
    "transition": "cut"
   },
   {
    "img": "c063_0_a.png",
-   "at": 284.673,
+   "at": 315.877,
    "move": "drift_l",
    "group": 63
   },
   {
    "img": "c064_0_a.png",
-   "at": 294.543,
+   "at": 325.181,
    "move": "drift",
    "group": 64
   },
   {
    "img": "c064_1_a.png",
-   "at": 296.864,
+   "at": 327.942,
    "move": "drift",
    "group": 64,
    "transition": "cut"
   },
   {
    "img": "c064_2_a.png",
-   "at": 299.185,
+   "at": 330.703,
    "move": "drift",
    "group": 64,
    "transition": "cut"
   },
   {
    "img": "c065_0_a.png",
-   "at": 301.506,
+   "at": 333.464,
    "move": "drift_r",
    "group": 65
   },
   {
-   "img": "k_066_06.png",
-   "at": 305.829,
+   "img": "b_067.png",
+   "at": 338.706,
    "move": "drift",
    "group": 66
   },
   {
    "img": "d_steel.png",
-   "at": 312.952,
+   "at": 345.163,
    "move": "drift_l",
    "group": 67
   },
   {
    "img": "c068_0_a.png",
-   "at": 319.472,
+   "at": 351.815,
    "move": "drift",
    "group": 68
   },
   {
    "img": "c068_1_a.png",
-   "at": 321.972,
+   "at": 354.663,
    "move": "drift",
    "group": 68,
    "transition": "cut"
   },
   {
    "img": "d_warner.png",
-   "at": 324.473,
+   "at": 357.512,
    "move": "drift_r",
    "group": 69
   },
   {
    "img": "c070_0_a.png",
-   "at": 331.267,
+   "at": 364.846,
    "move": "drift",
    "group": 70
   },
   {
    "img": "c071_0_a.png",
-   "at": 334.315,
+   "at": 368.316,
    "move": "drift_l",
    "group": 71
   },
   {
    "img": "d_wheel.png",
-   "at": 336.949,
+   "at": 371.239,
    "move": "drift",
    "group": 72
   },
   {
    "img": "d_openers.png",
-   "at": 343.986,
+   "at": 379.853,
    "move": "drift_r",
    "group": 73
   },
   {
    "img": "c074_0_a.png",
-   "at": 349.095,
+   "at": 384.705,
    "move": "drift",
    "group": 74
   },
   {
    "img": "c074_1_a.png",
-   "at": 350.856,
+   "at": 386.594,
    "move": "drift",
    "group": 74,
    "transition": "cut"
   },
   {
    "img": "x075_0_a.png",
-   "at": 352.617,
+   "at": 388.484,
    "move": "drift_l",
    "group": 75
   },
   {
    "img": "x075_0_b.png",
-   "at": 354.744,
+   "at": 390.999,
    "move": "drift_l",
    "group": 75,
    "transition": "cut"
   },
   {
    "img": "c076_0_a.png",
-   "at": 356.87,
+   "at": 393.514,
    "move": "drift",
    "group": 76
   },
   {
    "img": "c076_1_a.png",
-   "at": 359.252,
+   "at": 396.097,
    "move": "drift",
    "group": 76,
    "transition": "cut"
   },
   {
-   "img": "c077_0_a.png",
-   "at": 361.635,
+   "img": "b_078.png",
+   "at": 398.681,
    "move": "drift_r",
    "group": 77
   },
   {
-   "img": "k_078_08.png",
-   "at": 364.778,
+   "img": "b_079.png",
+   "at": 401.718,
    "move": "drift",
    "group": 78
   },
   {
-   "img": "k_079_32.png",
-   "at": 371.283,
+   "img": "b_080.png",
+   "at": 407.959,
    "move": "drift_l",
    "group": 79
   }
@@ -720,97 +720,97 @@
    "type": "chapter",
    "kicker": "CHAPTER 1",
    "text": "NAPOLEON'S PROBLEM",
-   "at": 44.43,
-   "until": 47.83
+   "at": 49.309000000000005,
+   "until": 52.709
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 2",
    "text": "THE CANDY MAKER",
-   "at": 89.039,
-   "until": 92.439
+   "at": 100.919,
+   "until": 104.31899999999999
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 3",
    "text": "BRITAIN GRABS THE IDEA",
-   "at": 135.26399999999998,
-   "until": 138.664
+   "at": 152.712,
+   "until": 156.112
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 4",
    "text": "THE FROZEN MYSTERY",
-   "at": 195.492,
-   "until": 198.892
+   "at": 217.86499999999998,
+   "until": 221.265
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER 5",
    "text": "FINALLY, AN OPENER",
-   "at": 301.70599999999996,
-   "until": 305.106
+   "at": 333.664,
+   "until": 337.064
   },
   {
    "type": "chapter",
    "kicker": "CHAPTER",
    "text": "BACK IN YOUR KITCHEN",
-   "at": 349.295,
-   "until": 352.69500000000005
+   "at": 384.905,
+   "until": 388.305
   },
   {
    "type": "caption_move",
    "caption_y": 5000,
-   "at": 23.98,
-   "until": 28.811
+   "at": 25.024,
+   "until": 30.751
   },
   {
    "type": "caption_move",
    "caption_y": 5000,
-   "at": 69.863,
-   "until": 73.158
+   "at": 78.927,
+   "until": 82.778
   },
   {
    "type": "caption_move",
    "caption_y": 5000,
-   "at": 78.858,
-   "until": 81.474
+   "at": 89.077,
+   "until": 92.71
   },
   {
    "type": "caption_move",
    "caption_y": 5000,
-   "at": 261.415,
-   "until": 266.125
+   "at": 290.328,
+   "until": 296.645
   },
   {
    "type": "caption_move",
    "caption_y": 5000,
-   "at": 266.125,
-   "until": 270.424
+   "at": 296.645,
+   "until": 300.534
   },
   {
    "type": "caption_move",
    "caption_y": 5000,
-   "at": 312.952,
-   "until": 319.472
+   "at": 345.163,
+   "until": 351.815
   },
   {
    "type": "caption_move",
    "caption_y": 5000,
-   "at": 324.473,
-   "until": 331.267
+   "at": 357.512,
+   "until": 364.846
   },
   {
    "type": "caption_move",
    "caption_y": 5000,
-   "at": 336.949,
-   "until": 343.986
+   "at": 371.239,
+   "until": 379.853
   },
   {
    "type": "caption_move",
    "caption_y": 5000,
-   "at": 343.986,
-   "until": 349.095
+   "at": 379.853,
+   "until": 384.705
   }
  ]
 }
