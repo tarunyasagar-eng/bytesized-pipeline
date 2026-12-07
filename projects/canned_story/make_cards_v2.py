@@ -250,3 +250,31 @@ for k, (ic, yr) in enumerate(items):
     if k: b += f'<path d="M{x - 250} 900 L{x - 110} 900" stroke="#fff" stroke-width="7" marker-end="url(#ah)" stroke-linecap="round" opacity="0.85"/>'
 for x, y, s in ((1560, 380, 1.0), (1720, 430, 0.7), (1640, 330, 0.6)): b += sparkle(x, y, s)
 page(out("d_openers"), "HOW WE OPENED CANS", "", b)
+
+# 68 "Then cans got thinner. Steel replaced heavy iron."
+def iron_can(cx, cy, s=1.0):
+    w, h = 230 * s, 250 * s; x, y = cx - w / 2, cy - h / 2; ry = 30 * s
+    g = (f'<defs><linearGradient id="iron" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1e2226"/><stop offset="0.25" stop-color="#5a6066"/>'
+         f'<stop offset="0.4" stop-color="#3c4146"/><stop offset="1" stop-color="#16191c"/></linearGradient></defs>')
+    g += f'<g filter="url(#sh)"><ellipse cx="{cx}" cy="{y + h:.0f}" rx="{w/2:.0f}" ry="{ry:.0f}" fill="#202428" stroke="{INK}" stroke-width="5"/>'
+    g += f'<rect x="{x:.0f}" y="{y:.0f}" width="{w:.0f}" height="{h:.0f}" fill="url(#iron)"/>'
+    r = random.Random(11)
+    for k in range(9):
+        g += f'<ellipse cx="{x + r.uniform(0.1, 0.9) * w:.0f}" cy="{y + r.uniform(0.15, 0.9) * h:.0f}" rx="{r.uniform(10, 26) * s:.0f}" ry="{r.uniform(6, 14) * s:.0f}" fill="#8a4a22" opacity="0.55"/>'
+    for f in (0.1, 0.9):
+        g += f'<path d="M{x:.0f} {y + h*f:.0f} Q{cx} {y + h*f + ry:.0f} {x + w:.0f} {y + h*f:.0f}" stroke="{INK}" stroke-width="6" fill="none"/>'
+        for k in range(1, 8):
+            t = k / 8; px = x + w * t; py = y + h * f + ry * 4 * t * (1 - t) * 0.95
+            g += f'<circle cx="{px:.0f}" cy="{py + 14*s:.0f}" r="{6*s:.0f}" fill="#6a7076" stroke="{INK}" stroke-width="2"/>'
+    g += f'<path d="M{x:.0f} {y:.0f} L{x:.0f} {y + h:.0f} M{x + w:.0f} {y:.0f} L{x + w:.0f} {y + h:.0f}" stroke="{INK}" stroke-width="6"/>'
+    g += f'<ellipse cx="{cx}" cy="{y:.0f}" rx="{w/2:.0f}" ry="{ry:.0f}" fill="#4a5056" stroke="{INK}" stroke-width="6"/>'
+    g += f'<ellipse cx="{cx}" cy="{y:.0f}" rx="{w*0.4:.0f}" ry="{ry*0.75:.0f}" fill="#33383d" stroke="#1a1d20" stroke-width="4"/>'
+    return g + '</g>'
+b = table(760, "#7a4a26")
+b += '<ellipse cx="520" cy="560" rx="320" ry="260" fill="#fff2c0" opacity="0.12" filter="url(#glow)"/><ellipse cx="1400" cy="560" rx="320" ry="260" fill="#fff2c0" opacity="0.22" filter="url(#glow)"/>'
+b += iron_can(520, 600, 1.3)
+b += can3d(1400, 620, 1.1)
+b += '<path d="M800 560 L1160 560" stroke="#fff" stroke-width="12" marker-end="url(#ah)" stroke-linecap="round" opacity="0.9"/>'
+for xx, yy, ss in ((1300, 400, 0.9), (1520, 450, 0.7)): b += sparkle(xx, yy, ss)
+b += plaque(520, 900, "HEAVY IRON", 54, "url(#blue3d)") + plaque(1400, 900, "THIN STEEL", 54)
+page(out("d_steel"), "CANS GET THINNER", bg_wood_wall(), b)
