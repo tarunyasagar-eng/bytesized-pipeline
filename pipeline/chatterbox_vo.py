@@ -96,10 +96,10 @@ if not a.attach:
               open(f"{work}/kernel-metadata.json", "w"), indent=1)
     out = kaggle("kernels", "push", "-p", work); print(out[-200:])
     if "error" in out.lower(): sys.exit("push rejected")
-for _ in range(1000):
+for _ in range(400):
     st = kaggle("kernels", "status", ref, check=False); print(st.strip().splitlines()[-1], flush=True)
     if any(k in st for k in ("COMPLETE", "ERROR", "CANCEL")): break
-    time.sleep(30)
+    time.sleep(180)   # 30 s polling hit Kaggle API 429s (2026-12-07)
 dl = MAIN + ("_redo" if a.redo else ""); shutil.rmtree(dl, ignore_errors=True); os.makedirs(dl)
 kaggle("kernels", "output", ref, "-p", dl, check=False)
 got = vo_dir(dl)
