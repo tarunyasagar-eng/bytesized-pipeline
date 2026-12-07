@@ -48,7 +48,7 @@ def _busy_bottom(im):
     try:
         from PIL import Image; import numpy as np
         g = np.asarray(Image.open(os.path.join(proj, a.scene_dir, im)).convert("L").resize((1920, 1080))).astype(float)
-        return g[930:1060].std() > 20
+        return g[860:1060].std() > 20
     except Exception:
         return False
 for k, sh in enumerate(out_shots):

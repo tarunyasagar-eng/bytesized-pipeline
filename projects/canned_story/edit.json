@@ -761,6 +761,12 @@
   {
    "type": "caption_move",
    "caption_y": 5000,
+   "at": 23.98,
+   "until": 28.811
+  },
+  {
+   "type": "caption_move",
+   "caption_y": 5000,
    "at": 69.863,
    "until": 73.158
   },
@@ -785,6 +791,12 @@
   {
    "type": "caption_move",
    "caption_y": 5000,
+   "at": 312.952,
+   "until": 319.472
+  },
+  {
+   "type": "caption_move",
+   "caption_y": 5000,
    "at": 324.473,
    "until": 331.267
   },
@@ -793,6 +805,12 @@
    "caption_y": 5000,
    "at": 336.949,
    "until": 343.986
+  },
+  {
+   "type": "caption_move",
+   "caption_y": 5000,
+   "at": 343.986,
+   "until": 349.095
   }
  ]
 }
