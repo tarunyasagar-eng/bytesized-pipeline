@@ -93,19 +93,23 @@
 },
 "24_looking_through_a_magnifying": {
 "w": 328,
-"h": 563
+"h": 563,
+"no_mouth": true
 },
 "25_walking_to_the_left": {
 "w": 245,
-"h": 529
+"h": 529,
+"no_mouth": true
 },
 "26_walking_to_the_right": {
 "w": 254,
-"h": 514
+"h": 514,
+"no_mouth": true
 },
 "27_running_fast_to_the": {
 "w": 454,
-"h": 471
+"h": 471,
+"no_mouth": true
 },
 "28_sitting_on_a_simple": {
 "w": 263,
@@ -153,7 +157,8 @@
 },
 "40_seen_from_behind": {
 "w": 267,
-"h": 602
+"h": 602,
+"no_face": true
 },
 "41_three_quarter_view_facing_left": {
 "w": 264,
