@@ -153,9 +153,9 @@ b = bg_dusk()
 for k in range(9):
     x = 140 + k * 115; b += soldier(x, 590 + (k % 2) * 14, 1.25)
 b += ('<g filter="url(#sh)"><path d="M150 360 Q560 300 1060 360 L1060 450 Q560 390 150 450 Z" fill="url(#red3d)" stroke="#24181c" stroke-width="6"/>'
-      '<text x="605" y="425" font-size="58" fill="#fff" text-anchor="middle" stroke="#24181c" stroke-width="5" paint-order="stroke">MARCHES ON ITS STOMACH</text></g>')
+      '<text x="605" y="425" font-size="50" fill="#fff" text-anchor="middle" stroke="#24181c" stroke-width="5" paint-order="stroke">AN ARMY MARCHES ON ITS STOMACH</text></g>')
 b += B("04_pointing_straight_up", 1460, 620)
-page(out("b_012"), "AN ARMY...", "", b)
+page(out("b_012"), "", "", b)
 
 # g029 "And here's the twist. Appert had no idea why it worked."
 b = bg_lab() + floor("#2a3a40")
@@ -185,7 +185,8 @@ page(out("b_040"), "", "", b)
 b = bg_wood_wall("#5a3a24", "#2a1608") + table(760, "#7a4a26")
 b += plate(700, 760, 300) + boot(690, 690, 1.15) + fork_knife(700, 760)
 b += B("18_facepalm_with_one_hand", 1480, 640)
-page(out("b_049"), "THE MAN WHO ATE HIS BOOTS", "", b)
+b += plaque(760, 330, "THE MAN WHO ATE HIS BOOTS", 52)
+page(out("b_049"), "", "", b)
 
 # g061 "So... did the cans kill them?"
 b = bg_ice() + ('<path d="M0 760 Q400 700 900 760 Q1400 820 1920 740 L1920 1080 L0 1080 Z" fill="#e8f4fa"/>'
