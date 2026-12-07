@@ -19,6 +19,9 @@ NEG = ("photorealistic, 3d render, text, watermark, extra limbs, deformed hands,
 STYLE_EMPTY = ("2D cartoon illustration, clean thin black outlines, soft cel shading, warm muted natural colors. "
                "A scene of objects and scenery only. No writing or letters anywhere")
 NEG_EMPTY = ", person, people, man, woman, child, stickman, character, figure, crowd, face, head, silhouette"
+DETAIL = ("richly detailed background with layered depth (foreground, middle ground and far background), many environment props "
+          "and small details, textured surfaces (wood grain, stone, fabric, metal), atmospheric lighting and soft shadows, "
+          "a full, lived-in setting; still clean 2D cel-shaded cartoon line art")
 POSE_STYLE = ("clean flat 2D cartoon character art, thin black outlines, flat colors, the whole body visible from head to feet, "
               "centered, plain pure white background, no scenery, no floor, no shadow, no text. Keep the character's design exactly as in "
               "the reference: plain round white head, dot eyes, same clothes and colors")
@@ -31,6 +34,7 @@ def main():
     ap.add_argument("--no-lightning", action="store_true")
     ap.add_argument("--debug-nan", action="store_true")
     ap.add_argument("--attach", action="store_true", help="don't push; just poll and download an existing run")
+    ap.add_argument("--detail", action="store_true", help="richly detailed backgrounds instead of simple scenery")
     ap.add_argument("--dry", action="store_true", help="print the final prompts and exit")
     ap.add_argument("--pose", action="store_true", help="pose-library mode: 768x768 cut-out character on plain white")
     a = ap.parse_args()
@@ -65,6 +69,10 @@ def main():
             sh["style"] = sh.get("style", STYLE) + ", coins and notes have plain simple designs with no symbols"
         else:
             sh["negative"] = sh.get("negative", NEG) + ", coins, money, banknotes, dollar sign, gold"
+    if a.detail:   # owner 2026-12-07: backgrounds must be richly detailed, not simple 2D drawings
+        for sh in shots:
+            sh["style"] = sh.get("style", STYLE).replace("simple clean background scenery, ", "") + ". " + DETAIL
+            sh["negative"] = sh.get("negative", NEG) + ", plain background, empty background, simple flat background, blank wall, minimal scenery"
     if a.dry:
         for sh in shots: print(sh["id"], "|", sh["prompt"], "| NEG+" if sh.get("negative") else "", "| EMPTY" if sh.get("style") else "")
         return
