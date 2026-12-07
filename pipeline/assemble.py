@@ -122,7 +122,7 @@ def camera_frame(s, gt):
     if s.get("move") == "punch":                             # fast punch-in then hold
         z = z0 + (z1 - z0) * ease((gt - s["t"]) / 0.35)
     base = min(im.width / OW, im.height / OH) / 1.14          # source px per output px at zoom 1 (leaves pan headroom)
-    if os.path.basename(s.get("img", "")).startswith("d"):  # diagram cards: keep titles/labels in frame, gentle push only
+    if os.path.basename(s.get("img", "")).startswith(("d", "b_")):  # diagram and Byte scene cards: keep titles/labels in frame, gentle push only
         base = min(im.width / OW, im.height / OH); z = 1 + (z - 1) * 0.5; px0 = px1 = py0 = py1 = 0
     cw, ch = OW * base / z, OH * base / z
     cw, ch = min(cw, im.width), min(ch, im.height)
