@@ -112,6 +112,10 @@ def main_kokoro(a, S, voice):
     from kokoro_onnx import Kokoro
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     k = Kokoro(os.path.join(root, "assets/tts/kokoro-v1.0.onnx"), os.path.join(root, "assets/tts/voices-v1.0.bin"))
+    vname = voice
+    if "+" in voice:   # blend, e.g. "am_michael:0.6+am_onyx:0.4" (the owner's deeper voice, 2026-12-07)
+        parts = [v.split(":") for v in voice.split("+")]
+        voice = sum(k.get_voice_style(n) * float(w) for n, w in parts)
     out = [np.zeros(int(SR * 0.05), np.float32)]; t = 0.05; allw = []; seg_t = []
     for i, seg in enumerate(S["segments"]):
         if seg.get("ch") and i > 0: out.append(np.zeros(int(SR * 0.45), np.float32)); t += 0.45
@@ -137,7 +141,7 @@ def main_kokoro(a, S, voice):
     with wave.open(os.path.join(a.project, "vo.wav"), "wb") as f:
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.concatenate(out).astype(np.int16).tobytes())
     json.dump({"seg_t": seg_t, "words": allw, "total": t}, open(os.path.join(a.project, "words.json"), "w"))
-    print(f"{len(S['segments'])} segments, {len(allw)} words, {t/60:.2f} min (kokoro {voice}); every line verified")
+    print(f"{len(S['segments'])} segments, {len(allw)} words, {t/60:.2f} min (kokoro {vname}); every line verified")
 async def main():
     ap = argparse.ArgumentParser(); ap.add_argument("project"); ap.add_argument("--voice")
     ap.add_argument("--rate", default="+9%"); ap.add_argument("--pitch", default="+2Hz")

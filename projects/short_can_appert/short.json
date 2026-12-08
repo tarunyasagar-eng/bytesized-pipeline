@@ -1,0 +1,89 @@
+{
+ "title": "A Candy Maker Invented Canned Food",
+ "src": "../canned_story/scenes_qwen",
+ "hook": [
+  "CANDY MAKER",
+  "SAVED ARMIES?"
+ ],
+ "top_title": "WHO INVENTED CANNED FOOD?",
+ "segments": [
+  {
+   "text": "A candy maker solved Napoleon's biggest problem.",
+   "imgs": [
+    "c019_0_a.png"
+   ]
+  },
+  {
+   "text": "France's armies were starving. Their food was rotting in the wagons.",
+   "imgs": [
+    "c010_0_a.png",
+    "c012_0_a.png"
+   ]
+  },
+  {
+   "text": "So France offered twelve thousand francs to anyone who could keep food fresh.",
+   "imgs": [
+    "x016_0_a.png",
+    "d_prize.png"
+   ]
+  },
+  {
+   "text": "Nicolas Appert spent fourteen years on one idea.",
+   "imgs": [
+    "x020_0_a.png"
+   ]
+  },
+  {
+   "text": "Seal food in a glass bottle with a cork, and boil the whole thing.",
+   "imgs": [
+    "c021_0_a.png"
+   ]
+  },
+  {
+   "text": "He tried soups, vegetables, milk... even a whole sheep.",
+   "imgs": [
+    "c023_0_a.png"
+   ]
+  },
+  {
+   "text": "Months later, the food was still good. In eighteen-ten, he won the prize.",
+   "imgs": [
+    "x024_0_a.png",
+    "x025_0_a.png"
+   ]
+  },
+  {
+   "text": "The twist? He had no idea why it worked. Nobody knew about germs yet.",
+   "imgs": [
+    "b_029.png",
+    "d_germs.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 5,
+   "sfx": "voice/wow_m",
+   "rot": 6,
+   "color": "#2a9d8f"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 7,
+   "sfx": "voice/omg_m",
+   "rot": -6,
+   "color": "#e63946"
+  }
+ ]
+}

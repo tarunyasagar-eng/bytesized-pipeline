@@ -1,0 +1,80 @@
+{
+ "title": "Why Are Cans Made of Metal?",
+ "src": "../canned_story/scenes_qwen",
+ "hook": [
+  "WHY CANS",
+  "ARE METAL?"
+ ],
+ "top_title": "THE FIRST TIN CAN",
+ "segments": [
+  {
+   "text": "Why are cans made of metal, not glass?",
+   "imgs": [
+    "x031_0_a.png"
+   ]
+  },
+  {
+   "text": "The first canned food came in glass bottles, sealed and boiled.",
+   "imgs": [
+    "c021_0_a.png"
+   ]
+  },
+  {
+   "text": "But in eighteen-ten, English merchant Peter Durand patented the same idea with a twist.",
+   "imgs": [
+    "x031_0_a.png"
+   ]
+  },
+  {
+   "text": "Iron, coated in tin.",
+   "imgs": [
+    "c032_0_a.png"
+   ]
+  },
+  {
+   "text": "Glass breaks. Metal doesn't. Perfect for ships and soldiers.",
+   "imgs": [
+    "x035_0_a.png",
+    "x035_0_b.png"
+   ]
+  },
+  {
+   "text": "Every single can was cut, bent and soldered by hand.",
+   "imgs": [
+    "c034_0_a.png",
+    "c034_1_a.png"
+   ]
+  },
+  {
+   "text": "Soon, London factories were sealing meat, carrots and soup into cans for the Royal Navy.",
+   "imgs": [
+    "c036_0_a.png",
+    "c036_1_a.png"
+   ]
+  },
+  {
+   "text": "Just one problem. Nobody had invented a can opener.",
+   "imgs": [
+    "b_038.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHOA!",
+   "after": 0,
+   "sfx": "voice/whoa_m",
+   "rot": -6,
+   "color": "#2a9d8f"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 7,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

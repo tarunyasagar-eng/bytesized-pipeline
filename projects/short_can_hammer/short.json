@@ -1,0 +1,82 @@
+{
+ "title": "There Was No Can Opener for 50 Years",
+ "src": "../canned_story/scenes_qwen",
+ "hook": [
+  "NO CAN",
+  "OPENER?!"
+ ],
+ "top_title": "50 YEARS, NO OPENER",
+ "segments": [
+  {
+   "text": "There was no can opener for fifty years.",
+   "imgs": [
+    "c005_0_a.png"
+   ]
+  },
+  {
+   "text": "The can was invented in eighteen-ten. The can opener? Not until eighteen fifty-five.",
+   "imgs": [
+    "d_gap.png"
+   ]
+  },
+  {
+   "text": "Early cans were thick, heavy iron.",
+   "imgs": [
+    "c040_0_a.png"
+   ]
+  },
+  {
+   "text": "The official advice? Cut round the top with a hammer and a chisel.",
+   "imgs": [
+    "c040_1_a.png",
+    "c038_0_a.png"
+   ]
+  },
+  {
+   "text": "Soldiers stabbed them open with bayonets.",
+   "imgs": [
+    "c041_0_a.png"
+   ]
+  },
+  {
+   "text": "Some people just smashed them with rocks.",
+   "imgs": [
+    "c042_0_a.png",
+    "c042_1_a.png"
+   ]
+  },
+  {
+   "text": "So next time you open a can in three seconds... remember the hammer.",
+   "imgs": [
+    "c074_0_a.png",
+    "b_067.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 4,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 5,
+   "sfx": "voice/wow_m",
+   "rot": -6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

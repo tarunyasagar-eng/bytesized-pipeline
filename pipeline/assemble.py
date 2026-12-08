@@ -86,7 +86,7 @@ def shot_image(s):
     key = s["img"]
     if key not in _IMG:
         im = Image.open(os.path.join(SCENE_DIR, key)).convert("RGB")
-        if os.path.basename(key).startswith("d") and im.width / im.height > OW / OH + 0.01:
+        if os.path.basename(key).startswith(("d", "b_")) and im.width / im.height > OW / OH + 0.01:
             # diagram card in a narrower frame (Shorts panel): letterbox on the card's paper colour so nothing is cropped
             ch = round(im.width * OH / OW); pad = Image.new("RGB", (im.width, ch), im.getpixel((im.width // 2, 4)))
             pad.paste(im, (0, (ch - im.height) // 2)); im = pad

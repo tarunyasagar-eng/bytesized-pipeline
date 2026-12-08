@@ -1,0 +1,76 @@
+{
+ "title": "Did Tin Cans Doom the Franklin Expedition?",
+ "src": "../canned_story/scenes_qwen",
+ "hook": [
+  "KILLED BY",
+  "TIN CANS?"
+ ],
+ "top_title": "THE FRANKLIN MYSTERY",
+ "segments": [
+  {
+   "text": "Could tin cans have killed a whole crew?",
+   "imgs": [
+    "c003_0_a.png"
+   ]
+  },
+  {
+   "text": "In eighteen forty-five, two British ships sailed into the Arctic with thousands of cans.",
+   "imgs": [
+    "c000_0_a.png",
+    "x043_0_b.png"
+   ]
+  },
+  {
+   "text": "The cans were made in a rush, and sealed with solder. Made with lead.",
+   "imgs": [
+    "c050_0_a.png",
+    "c051_0_a.png"
+   ]
+  },
+  {
+   "text": "The ships got stuck in the ice. None of the men made it home.",
+   "imgs": [
+    "c052_0_a.png",
+    "c055_0_a.png"
+   ]
+  },
+  {
+   "text": "In nineteen eighty-four, scientists studied three sailors buried in the permafrost.",
+   "imgs": [
+    "c057_0_a.png",
+    "d_ice.png"
+   ]
+  },
+  {
+   "text": "They had very high levels of lead.",
+   "imgs": [
+    "d_lead.png"
+   ]
+  },
+  {
+   "text": "But the lead may also have come from the ships' water system. Most experts think it was cold, hunger, scurvy and lead, all at once.",
+   "imgs": [
+    "d_suspects.png",
+    "c062_0_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 5,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

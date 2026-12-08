@@ -1,0 +1,75 @@
+{
+ "title": "The Explorer Who Ate His Boots",
+ "src": "../canned_story/scenes_qwen",
+ "hook": [
+  "HE ATE",
+  "HIS BOOTS?!"
+ ],
+ "top_title": "THE MAN WHO ATE HIS BOOTS",
+ "segments": [
+  {
+   "text": "This explorer was famous for eating his boots.",
+   "imgs": [
+    "c046_0_a.png"
+   ]
+  },
+  {
+   "text": "On an earlier Arctic journey, his team ran so low on food... they ate their own leather boots.",
+   "imgs": [
+    "c047_0_a.png",
+    "c047_1_a.png"
+   ]
+  },
+  {
+   "text": "Back home, people called him the man who ate his boots.",
+   "imgs": [
+    "b_049.png"
+   ]
+  },
+  {
+   "text": "So for his next expedition, in eighteen forty-five, he packed thousands of cans.",
+   "imgs": [
+    "x049_0_a.png",
+    "x043_0_b.png"
+   ]
+  },
+  {
+   "text": "Two ships. A hundred and twenty-nine men. Around eight thousand tins of food.",
+   "imgs": [
+    "c000_0_a.png",
+    "c001_0_a.png"
+   ]
+  },
+  {
+   "text": "The ships got stuck in the ice. Not one of those men ever came home.",
+   "imgs": [
+    "c052_0_a.png",
+    "c055_0_a.png"
+   ]
+  },
+  {
+   "text": "And some scientists think those cans may have helped kill them.",
+   "imgs": [
+    "c003_0_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 2,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

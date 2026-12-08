@@ -1,0 +1,74 @@
+{
+ "title": "The First Can Openers Looked Like Weapons",
+ "src": "../canned_story/scenes_qwen",
+ "hook": [
+  "A WEAPON",
+  "OPENER?!"
+ ],
+ "top_title": "THE FIRST CAN OPENERS",
+ "segments": [
+  {
+   "text": "The first can openers looked like weapons.",
+   "imgs": [
+    "d_warner.png"
+   ]
+  },
+  {
+   "text": "For decades, people opened cans with hammers, chisels and bayonets.",
+   "imgs": [
+    "c040_0_a.png",
+    "c041_0_a.png"
+   ]
+  },
+  {
+   "text": "Then cans got thinner. Steel replaced heavy iron.",
+   "imgs": [
+    "d_steel.png"
+   ]
+  },
+  {
+   "text": "In eighteen fifty-five, Robert Yeates made a claw-shaped opener.",
+   "imgs": [
+    "c068_0_a.png",
+    "c068_1_a.png"
+   ]
+  },
+  {
+   "text": "In eighteen fifty-eight, Ezra Warner's looked like a bayonet and a sickle glued together.",
+   "imgs": [
+    "d_warner.png"
+   ]
+  },
+  {
+   "text": "It was so dangerous, shops opened your cans for you.",
+   "imgs": [
+    "c070_0_a.png"
+   ]
+  },
+  {
+   "text": "Then in eighteen-seventy, William Lyman added the rolling wheel. The great-great-grandfather of the one in your drawer.",
+   "imgs": [
+    "d_wheel.png",
+    "d_openers.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 5,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}
