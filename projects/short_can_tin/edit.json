@@ -1,0 +1,125 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../canned_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "WHY CANS",
+   "ARE METAL?"
+  ],
+  "until": 2.23
+ },
+ "top_title": "THE FIRST TIN CAN",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "x031_0_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "c021_0_a.png",
+   "at": 3.736,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "x031_0_a.png",
+   "at": 7.1,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "c032_0_a.png",
+   "at": 12.276,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "x035_0_a.png",
+   "at": 14.127,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "x035_0_b.png",
+   "at": 16.565,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "c034_0_a.png",
+   "at": 19.003,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "c034_1_a.png",
+   "at": 20.538,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "c036_0_a.png",
+   "at": 22.072,
+   "move": "drift_r",
+   "group": 6,
+   "transition": "cut"
+  },
+  {
+   "img": "c036_1_a.png",
+   "at": 24.438,
+   "move": "drift_r",
+   "group": 6,
+   "transition": "cut"
+  },
+  {
+   "img": "b_038.png",
+   "at": 26.804,
+   "move": "drift",
+   "group": 7,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m",
+   "rot": -6,
+   "color": "#2a9d8f",
+   "at": 2.23,
+   "dur": 1.29
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946",
+   "at": 30.54,
+   "dur": 1.1
+  }
+ ]
+}

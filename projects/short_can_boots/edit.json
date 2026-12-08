@@ -1,0 +1,125 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../canned_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "HE ATE",
+   "HIS BOOTS?!"
+  ],
+  "until": 2.38
+ },
+ "top_title": "THE MAN WHO ATE HIS BOOTS",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "c046_0_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "c047_0_a.png",
+   "at": 3.375,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "c047_1_a.png",
+   "at": 6.505,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "b_049.png",
+   "at": 9.635,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "x049_0_a.png",
+   "at": 13.679,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "x043_0_b.png",
+   "at": 15.916,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "c000_0_a.png",
+   "at": 18.154,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "c001_0_a.png",
+   "at": 20.826,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "c052_0_a.png",
+   "at": 23.498,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "c055_0_a.png",
+   "at": 25.53,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "d_lead.png",
+   "at": 27.562,
+   "move": "drift_r",
+   "group": 6,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 2.38,
+   "dur": 1.0
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946",
+   "at": 12.37,
+   "dur": 1.1
+  }
+ ]
+}

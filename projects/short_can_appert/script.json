@@ -1,0 +1,33 @@
+{
+ "title": "A Candy Maker Invented Canned Food",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "A candy maker solved Napoleon's biggest problem.",
+   "pause": 1.03
+  },
+  {
+   "text": "France's armies were starving. Their food was rotting in the wagons."
+  },
+  {
+   "text": "So France offered twelve thousand francs to anyone who could keep food fresh."
+  },
+  {
+   "text": "Nicolas Appert spent fourteen years on one idea."
+  },
+  {
+   "text": "Seal food in a glass bottle with a cork, and boil the whole thing."
+  },
+  {
+   "text": "He tried soups, vegetables, milk... even a whole sheep.",
+   "pause": 1.54
+  },
+  {
+   "text": "Months later, the food was still good. In eighteen-ten, he won the prize."
+  },
+  {
+   "text": "The twist? He had no idea why it worked. Nobody knew about germs yet.",
+   "pause": 1.35
+  }
+ ]
+}

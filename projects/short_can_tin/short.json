@@ -62,9 +62,9 @@
  "overlays": [
   {
    "type": "react",
-   "text": "WHOA!",
+   "text": "WOWWW!",
    "after": 0,
-   "sfx": "voice/whoa_m",
+   "sfx": "voice/wow_m",
    "rot": -6,
    "color": "#2a9d8f"
   },
