@@ -10,6 +10,7 @@ Antigravity images can be added; Antigravity's quota resets on 6 Dec.
 | Owner's v3 set (`tarunyasagar/quill-daily-v3-training-dataset`) | 231 | 68 | 24 originals plus 44 square crops of them. See below. |
 | Antigravity batches (Byte) | 45 so far, ~90 expected | 5 reviewed so far | All 5 clean. 2 captions fixed to match the pose. |
 | Byte pose library (`cast/library/byte`) | 46 | 46 | Already reviewed. Composite them on varied backgrounds for training. |
+| Background-detail batch (`projects/train_bg`) | 40 | 35 | Reviewed 2026-12-10. 28 empty scenes + 12 one-stickman scenes; 5 rejected for text/scale. |
 | Money video, clean Qwen frames with Byte | about 15 | TBD | Only frames that passed review. |
 
 ## v3 review (2026-12-01)
@@ -55,5 +56,22 @@ Antigravity images can be added; Antigravity's quota resets on 6 Dec.
   - no text, letters, signs or watermarks;
   - stickman rule and the clean-frame rules apply.
   The review log goes below.
+- **Background batch review (2026-12-10): 35 of 40 kept.** Ran on Kaggle (`bytesized-train-bg` v2) after sitting in
+  the queue most of 8 Dec; it used the rest of the week's GPU (31.0 of 30 h; resets 12 Dec 00:00 UTC).
+  - qc_frames flagged 6 as NO_FACE (t002, t005, t028, t030, t031, t038). All were false positives: the empty scenes
+    have no faces, and the stickmen all have dot eyes and a mouth.
+  - Every image reviewed on 768 px sheets, with suspect areas (signs, clocks, papers) checked at 2x.
+  - **Rejected (5):** t001 (scale: foreground mugs as big as the barrels; mirrored twin forges), t007 (scribbled
+    pseudo-text on a wall plaque), t023 (garbled Roman numerals on the clock), t028 (garbled text on the bakery sign),
+    t034 (pseudo-text on the jar and tin labels). Text is still the main failure mode, even with "no text" in the prompt.
+  - **Kept (35):** t000, t002-t006, t008-t022, t024-t027, t029-t033, t035-t039. All have genuinely detailed,
+    layered backgrounds; the 10 kept stickmen (t029-t033, t035-t039) follow the stickman rule (plain white head, dot
+    eyes, small mouth, one character).
+  - **Captions:** start with "bytesized style", then the scene, then either "empty environment, no characters" or
+    "a single stickman with a plain round white head and dot eyes", then the background-detail phrase. 7 captions
+    were corrected where the image differs from the prompt (t006, t013, t021, t022, t025, t026, t033).
+  - **Files:** `projects/train_bg/review.json` (keep/reject list and captions), captions as `projects/train_bg/kept/*.txt`.
+    The PNGs are not in git (too large); the originals stay downloadable from the `bytesized-train-bg` kernel output
+    (`qwen_gen.py ... --attach`), then copy the kept ids into `kept/`.
 - **Gate:** the side-by-side gate adds a background-detail check: new-model backgrounds must be at least as detailed
   as the best Qwen frames.

@@ -16,3 +16,4 @@ cast/library/byte_card/
 projects/*/voice_test/*.wav
 projects/*/voice_test/*.log
 projects/*/chatterbox_vo*/
+projects/train_bg/kept/*.png
