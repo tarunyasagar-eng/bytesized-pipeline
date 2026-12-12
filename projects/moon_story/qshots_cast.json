@@ -1,0 +1,12 @@
+[
+ {
+  "id": "nova_ref",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of Nova, a stickman girl with dot eyes and a small mouth, a plain round white head, a purple ponytail, round glasses and a mint green jacket, standing facing the camera, arms relaxed, friendly smile, she is the only character"
+ },
+ {
+  "id": "gramps_ref",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of Gramps, an old stickman with dot eyes and a small mouth, a plain round white head, a grey beard, a brown cardigan and a flat cap, standing facing the camera, arms relaxed, kind smile, he is the only character"
+ }
+]

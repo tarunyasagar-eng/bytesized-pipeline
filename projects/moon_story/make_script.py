@@ -158,6 +158,9 @@ SEG = [
 (None, "What other what-if should we try next? Tell me in the comments. And subscribe for more ByteSized AI.", 0.6,
  [f"B: {BYTE} sitting on the grassy hilltop at night next to his telescope, waving at the viewer, a starry sky and the Moon above, a village with warm lights below"]),
 ]
+from shots_v2 import SHOTS   # movie-style shot plan with a recurring cast (owner 2026-12-12)
+assert len(SHOTS) == len(SEG), (len(SHOTS), len(SEG))
+SEG = [(c, t, p, SHOTS[i]) for i, (c, t, p, s) in enumerate(SEG)]
 script = {
     "title": "What If the Moon Disappeared Tonight?",
     "voice": "chatterbox:michael_onyx40", "notes": "What-if scenario format (owner request 2026-12-12). Same deeper voice as canned_story.",
@@ -189,7 +192,7 @@ json.dump(script, open(os.path.join(D, "script.json"), "w"), indent=1)
 words = sum(len(s["text"].split()) for s in script["segments"])
 codes = [c[0] for s in script["segments"] for c in s["shots"]]
 print(len(script["segments"]), "segments,", words, "words, ~", round(words / 165, 1), "min |",
-      {k: codes.count(k) for k in "BSED"}, "shots by type")
+      {k: codes.count(k) for k in "BSEDC"}, "shots by type")
 with open(os.path.join(D, "script_review.md"), "w") as f:
     f.write(f"# {script['title']}\n\n{words} words, about {round(words / 165, 1)} minutes\n\n")
     for s in script["segments"]:

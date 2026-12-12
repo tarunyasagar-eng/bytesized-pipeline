@@ -21,6 +21,10 @@
   - Byte is the on-screen "you", but the narration speaks to the viewer.
   - Long-form target is **about 10 minutes**: about 1,800 words with `tts.py --rate=+0%` (1,600 words came out at 8.9 min).
 - **Visuals match the narration exactly:** show what the line says. Add no extra characters unless the line mentions people.
+- **Movie-style continuity (owner, 2026-12-12):** plan each video like a movie. Characters who appear more than once are
+  the same characters throughout, and their look (clothes, colours, hair, props) does not change unless the scene demands it.
+  Give each recurring character a fixed descriptor and a reference sheet (`cast/<name>_ref.png`, shot code `C: name | ...`),
+  reuse recurring locations, and use more distinct scenes (not just zooms of one image).
 - Free services only (no paid APIs or tools) until the channel is monetised. Kaggle GPU budget is about 30 h/week; plan with `plan_qshots.py` (3.2 s holds).
 - Remove unclean images: garbled text, watermarks, duplicate Byte in one frame, blank faces, extra limbs.
 - **Clean-frame process (owner requirement: every frame clean, no mistakes):**

@@ -21,7 +21,7 @@ for i, seg in enumerate(S["segments"]):
     codes = list(seg["shots"])
     # D: diagram card (scenes_qwen/<name>.png), K: Byte pose composite (k_<seg>_<pose>.png), M: map clip (<name>.mp4).
     # These are made locally, not on Kaggle; extra pose/zoom swaps are only added to segments with a generated image.
-    has_gen = any(c.split(":", 1)[0] in ("B", "S") for c in codes)
+    has_gen = any(c.split(":", 1)[0] in ("B", "S", "C") for c in codes)
     while has_gen and dur / len(codes) > a.max_hold:
         codes.append("E: " + EXTRA[k % len(EXTRA)]); k += 1
     ids = []
@@ -33,7 +33,9 @@ for i, seg in enumerate(S["segments"]):
         if kind == "M": ids.append(f"{name}.mp4"); continue
         sid = f"{a.prefix}{i:03d}_{j}"
         sh = {"id": sid, "prompt": prompt.strip(), "seg": i}
-        if kind == "B": sh["ref"] = "byte1"   # single-Byte sheet (the 3-Byte sheet caused cloned Bytes)
+        if kind == "C":   # recurring character: "C: nova | prompt" uses cast/nova_ref.png (movie continuity, owner 2026-12-12)
+            sh["ref"], sh["prompt"] = name, prompt.split("|", 1)[1].strip()
+        elif kind == "B": sh["ref"] = "byte1"   # single-Byte sheet (the 3-Byte sheet caused cloned Bytes)
         elif kind == "S": sh["ref"] = "blank" if "no people" in prompt.lower() else "stick1"   # 1-stickman ref (the 3-stickman sheet caused trios)
         else: sh["from"] = shots[-1]["id"]
         shots.append(sh); ids.append(f"{sid}_a.png")
