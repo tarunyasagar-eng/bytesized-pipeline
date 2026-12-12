@@ -1,9 +1,9 @@
 """Movie-style shot plan for the Moon video (owner 2026-12-12: more scenes, continuity of characters and look).
-Recurring cast (fixed descriptors, never changed unless the scene demands it):
+Cast (owner 2026-12-12): only characters the script demands; anyone who recurs keeps one fixed look.
   Byte   - the viewer's "you"; cast/byte1_ref.png (code B)
-  Nova   - Byte's astronomer friend; cast/nova_ref.png (code C: nova)
-  Gramps - Byte's farmer neighbour; cast/gramps_ref.png (code C: gramps)
-  Two-character scenes use composite sheets cast/byte_nova_ref.png, cast/byte_gramps_ref.png, cast/trio_ref.png.
+  Nova   - the astronomer, the only other recurring person (lines 12, 14, 51); cast/nova_ref.png (code C: nova)
+  One-off people (surfer, professor, the family with the calendar) appear in a single shot only.
+  The first draft's Gramps and two/three-character scenes were removed at the owner's request (see OVERRIDES).
 Recurring places: the seaside town, the hilltop with the telescope, Byte's bedroom, Gramps's farm, Nova's observatory,
 the rocky beach, Byte's kitchen. Everything else is an empty scene ("no people") or a diagram card (D)."""
 F = "with dot eyes and a small mouth"
@@ -138,3 +138,35 @@ SHOTS = {
      f"C: nova | {NOVA} looking up from the doorway of the observatory at the bright full Moon, happy face"],
 67: [f"C: trio | {TRIO} sitting on the wooden bench on {HILL} at night next to the telescope, Byte waving at the viewer, the full Moon above, the town lights below"],
 }
+
+# owner 2026-12-12: no extra characters unless the script demands them
+OVERRIDES = {
+7: [f"B: {BYTE} on {HILL} at dusk next to the telescope, waving at the viewer, the town below"],
+8: [f"B: {BYTE} stepping out of the door of a little cottage beside {FARM} at night with no Moon, squinting into the dark, starlight only",
+    f"S: {FARM} at night with no Moon, the path almost invisible, one lit window, no people"],
+10: [f"B: {BYTE} walking down the dirt path of {FARM} on a bright moonlit night, easy to see, calm face",
+     f"B: {BYTE} on the same dirt path of {FARM} on a pitch-dark night with no Moon, holding up an old lantern, the lantern is the only light, worried face"],
+17: ["D: d_eclipse | the Sun, the Moon in the middle and the Earth in a line, a cone of shadow from the Moon onto the Earth, then the Moon crossed out",
+     f"B: {BYTE} on {HILL} in daylight looking up at a plain bright Sun through dark eclipse glasses, disappointed face"],
+19: ["D: d_bulge | the Earth with the oceans stretched into an oval bulge pointing at the Moon",
+     f"S: {BEACH} on a sunny morning with the tide coming in over the rocks, no people"],
+21: [f"S: {BEACH} at high tide on a normal day, waves reaching the rocks, no people",
+     f"S: {BEACH} on a day with a tiny tide, the waterline barely moved, tide pools half dry, no people",
+     f"B: {BYTE} standing on {BEACH} looking at a half-dry tide pool, scratching his head"],
+29: [f"B: {BYTE} sitting on the rocks of {BEACH} at sunset, looking out at the calm sea, thoughtful face",
+     "S: a coral reef under the sea at night, dark blue water, soft corals and sleeping fish, no people"],
+43: [f"S: three stickmen {F} at a kitchen table with a big blank calendar, one in a red jacket, one in a green wrap, one in a grey cardigan, all scratching their heads, a cosy kitchen with plants"],
+50: ["S: the red planet Mars from space with polar ice caps and two tiny lumpy moons far away, stars, no people",
+     "E: same scene, the camera a little closer to Mars"],
+53: [f"S: {FARM} in a scorching summer, cracked dry fields and a huge sun, no people",
+     f"S: {FARM} buried in deep snow in a long freezing winter blizzard, no people"],
+61: [f"S: {TOWN} on a moonless night, very dark blue, a few stars reflected in the harbour, no people",
+     f"B: {BYTE} standing alone on {HILL} on a dark moonless night, looking up at the empty sky, uneasy face"],
+63: [f"B: {BYTE} at the desk in {BED} holding a small ruler next to his fingernails, a curious smile",
+     "D: d_fingernail | a fingernail and a ruler: '3.8 cm a year'"],
+65: [f"B: {BYTE} stepping out of the back door of his house into a garden at night, looking up, a wooden fence, a tree and flowers, the bright full Moon above"],
+66: [f"S: a bright full Moon rising over {TOWN}, silver light on the sea and rooftops, no people",
+     "E: same scene and camera, the Moon a little higher, its light brighter on the sea"],
+67: [f"B: {BYTE} sitting on the wooden bench on {HILL} at night next to the telescope, waving at the viewer, the full Moon above, the town lights below"],
+}
+SHOTS.update(OVERRIDES)

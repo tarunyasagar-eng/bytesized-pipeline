@@ -63,14 +63,14 @@
    "text": "Let's find out what happens.",
    "pause": 0.5,
    "shots": [
-    "C: byte_nova | Byte, a stickman with dot eyes and a small mouth in an orange cap and teal hoodie, and Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at dusk, Nova adjusting the telescope and Byte waving at the viewer, the town below"
+    "B: Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at dusk next to the telescope, waving at the viewer, the town below"
    ]
   },
   {
    "text": "Let's start with the first thing you'd notice. The dark.",
    "pause": 0.4,
    "shots": [
-    "C: gramps | Gramps, an old stickman with dot eyes and a small mouth, a grey beard, a brown cardigan and a flat cap standing at the gate of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window at night with no Moon, squinting into the dark, starlight only",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) stepping out of the door of a little cottage beside a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window at night with no Moon, squinting into the dark, starlight only",
     "S: a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window at night with no Moon, the path almost invisible, one lit window, no people"
    ],
    "ch": "Chapter 1: The first dark night"
@@ -87,8 +87,8 @@
    "text": "But out in the countryside, that faint light is the difference between seeing the path... and seeing nothing.",
    "pause": 0.3,
    "shots": [
-    "C: gramps | Gramps, an old stickman with dot eyes and a small mouth, a grey beard, a brown cardigan and a flat cap walking down the dirt path of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a bright moonlit night, easy to see, calm face",
-    "C: gramps | Gramps, an old stickman with dot eyes and a small mouth, a grey beard, a brown cardigan and a flat cap on the same dirt path of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a pitch-dark night with no Moon, holding up an old lantern, the lantern is the only light, worried face"
+    "B: Byte (the only stickman in an orange cap and teal hoodie) walking down the dirt path of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a bright moonlit night, easy to see, calm face",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) on the same dirt path of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a pitch-dark night with no Moon, holding up an old lantern, the lantern is the only light, worried face"
    ]
   },
   {
@@ -142,7 +142,7 @@
    "pause": 0.35,
    "shots": [
     "D: d_eclipse | the Sun, the Moon in the middle and the Earth in a line, a cone of shadow from the Moon onto the Earth, then the Moon crossed out",
-    "C: byte_nova | Byte, a stickman with dot eyes and a small mouth in an orange cap and teal hoodie, and Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod in daylight, both looking up at a plain bright Sun through dark eclipse glasses, Nova shrugging, Byte disappointed"
+    "B: Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod in daylight looking up at a plain bright Sun through dark eclipse glasses, disappointed face"
    ]
   },
   {
@@ -157,7 +157,7 @@
    "pause": 0.3,
    "shots": [
     "D: d_bulge | the Earth with the oceans stretched into an oval bulge pointing at the Moon",
-    "C: nova | Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket standing on a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance pointing at the sea and explaining, a sunny morning"
+    "S: a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance on a sunny morning with the tide coming in over the rocks, no people"
    ],
    "ch": "Chapter 2: The tides shrink"
   },
@@ -174,7 +174,7 @@
    "shots": [
     "S: a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at high tide on a normal day, waves reaching the rocks, no people",
     "S: a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance on a day with a tiny tide, the waterline barely moved, tide pools half dry, no people",
-    "C: byte_nova | Byte, a stickman with dot eyes and a small mouth in an orange cap and teal hoodie, and Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket standing on a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance looking at a half-dry tide pool, Byte scratching his head, Nova with her hands on her hips"
+    "B: Byte (the only stickman in an orange cap and teal hoodie) standing on a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance looking at a half-dry tide pool, scratching his head"
    ]
   },
   {
@@ -235,7 +235,7 @@
    "text": "So without the Moon, the coast changes. But the animals that really feel it... live by the light.",
    "pause": 0.45,
    "shots": [
-    "C: byte_nova | Byte, a stickman with dot eyes and a small mouth in an orange cap and teal hoodie, and Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket sitting on the rocks of a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at sunset, looking out at the calm sea, thoughtful faces",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) sitting on the rocks of a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at sunset, looking out at the calm sea, thoughtful face",
     "S: a coral reef under the sea at night, dark blue water, soft corals and sleeping fish, no people"
    ]
   },
@@ -341,7 +341,7 @@
    "text": "Billions of people would have to rethink their holidays overnight.",
    "pause": 0.3,
    "shots": [
-    "C: trio | Byte, a stickman with dot eyes and a small mouth in an orange cap and teal hoodie, Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket, and Gramps, an old stickman with dot eyes and a small mouth, a grey beard, a brown cardigan and a flat cap sitting around the round table in a warm kitchen with wooden cabinets, a round wooden table, a window with plants and a big paper wall calendar with blank pages with the big blank calendar spread out, all three scratching their heads"
+    "S: three stickmen with dot eyes and a small mouth at a kitchen table with a big blank calendar, one in a red jacket, one in a green wrap, one in a grey cardigan, all scratching their heads, a cosy kitchen with plants"
    ]
   },
   {
@@ -393,7 +393,7 @@
    "pause": 0.3,
    "shots": [
     "S: the red planet Mars from space with polar ice caps and two tiny lumpy moons far away, stars, no people",
-    "C: nova | Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing looking at Mars through the giant telescope, serious face"
+    "E: same scene, the camera a little closer to Mars"
    ]
   },
   {
@@ -416,8 +416,7 @@
    "pause": 0.3,
    "shots": [
     "S: a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window in a scorching summer, cracked dry fields and a huge sun, no people",
-    "S: a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window buried in deep snow in a long freezing winter blizzard, no people",
-    "C: gramps | Gramps, an old stickman with dot eyes and a small mouth, a grey beard, a brown cardigan and a flat cap shovelling deep snow by the red barn of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window, wearing a thick scarf over his brown cardigan, tired face"
+    "S: a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window buried in deep snow in a long freezing winter blizzard, no people"
    ]
   },
   {
@@ -479,7 +478,7 @@
    "pause": 0.35,
    "shots": [
     "S: a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse on a moonless night, very dark blue, a few stars reflected in the harbour, no people",
-    "C: trio | Byte, a stickman with dot eyes and a small mouth in an orange cap and teal hoodie, Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket, and Gramps, an old stickman with dot eyes and a small mouth, a grey beard, a brown cardigan and a flat cap standing together on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod on a dark moonless night, looking up at the empty sky, uneasy faces"
+    "B: Byte (the only stickman in an orange cap and teal hoodie) standing alone on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod on a dark moonless night, looking up at the empty sky, uneasy face"
    ]
   },
   {
@@ -493,7 +492,7 @@
    "text": "It drifts about three point eight centimetres further away every year. Roughly as fast as your fingernails grow.",
    "pause": 0.3,
    "shots": [
-    "C: nova | Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket at her desk in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing holding a small ruler next to her fingernails, a curious smile",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) at the desk in a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town holding a small ruler next to his fingernails, a curious smile",
     "D: d_fingernail | a fingernail and a ruler: '3.8 cm a year'"
    ]
   },
@@ -508,8 +507,7 @@
    "text": "So tonight, if the sky's clear... go outside and look up.",
    "pause": 0.4,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) stepping out of the back door of his house into a garden at night, looking up, a wooden fence, a tree and flowers, the bright full Moon above",
-    "C: gramps | Gramps, an old stickman with dot eyes and a small mouth, a grey beard, a brown cardigan and a flat cap leaning on the gate of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window at night, looking up at a bright full Moon, a peaceful smile"
+    "B: Byte (the only stickman in an orange cap and teal hoodie) stepping out of the back door of his house into a garden at night, looking up, a wooden fence, a tree and flowers, the bright full Moon above"
    ],
    "ch": "Outro"
   },
@@ -518,14 +516,14 @@
    "pause": 0.4,
    "shots": [
     "S: a bright full Moon rising over a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse, silver light on the sea and rooftops, no people",
-    "C: nova | Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket looking up from the doorway of the observatory at the bright full Moon, happy face"
+    "E: same scene and camera, the Moon a little higher, its light brighter on the sea"
    ]
   },
   {
    "text": "What other what-if should we try next? Tell me in the comments. And subscribe for more ByteSized AI.",
    "pause": 0.6,
    "shots": [
-    "C: trio | Byte, a stickman with dot eyes and a small mouth in an orange cap and teal hoodie, Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket, and Gramps, an old stickman with dot eyes and a small mouth, a grey beard, a brown cardigan and a flat cap sitting on the wooden bench on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night next to the telescope, Byte waving at the viewer, the full Moon above, the town lights below"
+    "B: Byte (the only stickman in an orange cap and teal hoodie) sitting on the wooden bench on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night next to the telescope, waving at the viewer, the full Moon above, the town lights below"
    ]
   }
  ],
