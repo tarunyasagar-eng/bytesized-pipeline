@@ -20,6 +20,9 @@ def norm(text):
     """lowercase word tokens; hyphens split words ("forty-five" -> forty five); digits kept as one token"""
     text = text.replace("’", "'").replace("%", " percent")
     text = re.sub(r"(?<=\d),(?=\d{3})", "", text)
+    text = re.sub(r"(?<=\d)\.(?=\d)", " point ", text)                       # "23.5" -> "23 point 5"
+    text = re.sub(r"(?<=\d)\s?(cm|km|mm)\b", lambda m: " " + UNITS[m.group(1)], text)   # "3.8cm"
+    text = re.sub(r"(?i)\bbite[\s-]sized\b", "bytesized", text)                # the channel name, said aloud
     text = re.sub(r"£\s?(\d+)", r"\1 pounds", text); text = re.sub(r"\$\s?(\d+)", r"\1 dollars", text)
     # apostrophes are dropped: "ship's"/"ships'"/"ships" and "Cook's"/"Cooks" sound the same, and Whisper picks freely
     return [w for w in (re.sub(r"[^a-z0-9]", "", x.lower()) for x in re.split(r"[\s\-—–/]+", text)) if w]
@@ -37,6 +40,10 @@ def _expand(tokens):
             alts = {(t,)}
         outs = [o + list(a) for o in outs for a in alts][:64]
     return outs
+UNITS = {"cm": "centimetres", "km": "kilometres", "mm": "millimetres"}
+SPELLING = {"centimeters": "centimetres", "kilometers": "kilometres", "millimeters": "millimetres", "meters": "metres"}
+# True homophones (identical pronunciation) that speech-to-text picks between by guessing the meaning.
+HOMOPHONE = {"breaking": "braking", "break": "brake", "breaks": "brakes"}
 # Whisper spells uncommon names by sound; these are the same spoken word. Only names go here, never ordinary words.
 SOUNDALIKE = {"appert": {"apert", "upper", "apper"}, "bryan": {"brian"}, "beechey": {"beachy", "beechy", "beachey"},
               "yeates": {"yates", "yeats"}, "durand": {"durant", "duran"}, "donkin": {"dunkin", "donkey"}, "lyman": {"leiman", "lymon"}}
@@ -46,10 +53,13 @@ def _canon(ws):
     for i, w in enumerate(ws):
         if w == "and" and i and ws[i - 1] in ("hundred", "thousand", "million") and i + 1 < len(ws) and ws[i + 1] in ONES + TENS: continue
         if w == "a" and i + 1 < len(ws) and ws[i + 1] in ("hundred", "thousand", "million"): w = "one"
+        w = SPELLING.get(w, HOMOPHONE.get(w, w))
         for k, v in SOUNDALIKE.items():
             if w in v: w = k
         out.append(w)
-    return out
+    for i in range(len(out) - 2):   # "twenty three and a half" = "twenty three point five"
+        if out[i:i + 3] == ["and", "a", "half"] and i and out[i - 1] in ONES + TENS: out[i:i + 3] = ["point", "five", ""]
+    return [w for w in out if w]
 def _merged_s(tokens):
     """A plural "s" running into a word that starts with an s sound ("cans still", "ships sailed") is one sibilant in
     speech; speech-to-text can't hear the word boundary and writes the singular. Accept only that exact case."""

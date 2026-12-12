@@ -59,6 +59,11 @@ def main():
             if not re.search(r"\b(stickm[ae]n|seller|cook|chef|king|waiter|friend|someone)\b", sh["prompt"].split("hoodie,", 1)[-1], re.I):
                 sh["prompt"] += ". Byte is the only character in the whole picture, exactly one Byte"
                 sh["negative"] = NEG + ", second character, other people, background people, two Bytes, twin, duplicate character"
+        elif root.get("ref") not in (None, "byte1", "byte", "stick1", "stick") and "from" not in sh:
+            # a named recurring character (shot code "C: nova | ..."): alone and identical to the reference sheet
+            if not re.search(r"\b(stickm[ae]n|people|crowd|friend|someone|Byte)\b", re.sub(r"^[^,]+, a stickm[ae]n \w+", "", sh["prompt"]), re.I):
+                sh["prompt"] += ". This is the only character in the whole picture, exactly one of them, same outfit as the reference"
+                sh["negative"] = NEG + ", second character, other people, background people, twin, duplicate character, orange cap, teal hoodie"
         elif root.get("ref") in ("stick1", "stick") and "orange cap" not in sh["prompt"]:
             sh["negative"] = NEG + ", orange cap, orange baseball cap, teal hoodie, hoodie, beard, moustache, nose"
     # money only when the line asks for it: a "coins" phrase in the shared style put stray coins and dollar signs into

@@ -1,0 +1,386 @@
+[
+{
+"id": "c034_0",
+"prompt": "a dung beetle rolling its ball in a straight line across sandy ground at night under a bright moon, its track behind it, no people",
+"seg": 34,
+"ref": "blank"
+},
+{
+"id": "c034_1",
+"prompt": "a dung beetle standing on top of its ball and looking up at a bright moon, savanna night, no people",
+"seg": 34,
+"ref": "blank"
+},
+{
+"id": "c035_0",
+"prompt": "a dung beetle under a starry sky with the Milky Way glowing faintly, rolling its ball slowly, no moon, no people",
+"seg": 35,
+"ref": "blank"
+},
+{
+"id": "c035_1",
+"prompt": "a dung beetle on sandy ground at night with a messy looping circular track behind it, a cloudy dark sky with no moon, no people",
+"seg": 35,
+"ref": "blank"
+},
+{
+"id": "c035_2",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 35,
+"from": "c035_1"
+},
+{
+"id": "c036_0",
+"prompt": "an African savanna at dusk, a lion crouching in tall golden grass, acacia trees in the distance, no people",
+"seg": 36,
+"ref": "blank"
+},
+{
+"id": "c036_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 36,
+"from": "c036_0"
+},
+{
+"id": "c037_1",
+"prompt": "a small village of round huts on the savanna at night, warm firelight, tall grass all around, no people",
+"seg": 37,
+"ref": "blank"
+},
+{
+"id": "c037_2",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 37,
+"from": "c037_1"
+},
+{
+"id": "c038_0",
+"prompt": "a lion with glowing eyes in tall grass on a very dark starry night, the village of huts far away, no people",
+"seg": 38,
+"ref": "blank"
+},
+{
+"id": "c038_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 38,
+"from": "c038_0"
+},
+{
+"id": "c038_2",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 38,
+"from": "c038_1"
+},
+{
+"id": "c039_0",
+"prompt": "tiny baby sea turtles crawling down a sandy beach toward the sea at night, the water shimmering in moonlight, no people",
+"seg": 39,
+"ref": "blank"
+},
+{
+"id": "c039_1",
+"prompt": "same scene and camera, the first turtles reaching the waves",
+"seg": 39,
+"from": "c039_0"
+},
+{
+"id": "c039_2",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 39,
+"from": "c039_1"
+},
+{
+"id": "c040_0",
+"prompt": "tiny baby sea turtles on a dark beach crawling away from the sea toward the warm glow of a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse, no people",
+"seg": 40,
+"ref": "blank"
+},
+{
+"id": "c040_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 40,
+"from": "c040_0"
+},
+{
+"id": "c040_2",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 40,
+"from": "c040_1"
+},
+{
+"id": "c041_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) at the round table in a warm kitchen with wooden cabinets, a round wooden table, a window with plants and a big paper wall calendar with blank pages, flipping through the big paper wall calendar with blank pages, curious face",
+"seg": 41,
+"ref": "byte1"
+},
+{
+"id": "c043_0",
+"prompt": "three stickmen with dot eyes and a small mouth at a kitchen table with a big blank calendar, one in a red jacket, one in a green wrap, one in a grey cardigan, all scratching their heads, a cosy kitchen with plants",
+"seg": 43,
+"ref": "stick1"
+},
+{
+"id": "c043_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 43,
+"from": "c043_0"
+},
+{
+"id": "c044_0",
+"prompt": "a wide view of the Earth from space at night with city lights and no Moon anywhere, stars, no people",
+"seg": 44,
+"ref": "blank"
+},
+{
+"id": "c044_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 44,
+"from": "c044_0"
+},
+{
+"id": "c044_2",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 44,
+"from": "c044_1"
+},
+{
+"id": "c046_1",
+"prompt": "a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window in summer with golden fields and green trees, then the same farm in winter covered in snow, split down the middle, no people",
+"seg": 46,
+"ref": "blank"
+},
+{
+"id": "c046_2",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 46,
+"from": "c046_1"
+},
+{
+"id": "c047_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) kneeling on the floor of a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town, gently touching a spinning wooden top to keep it upright, focused face",
+"seg": 47,
+"ref": "byte1"
+},
+{
+"id": "c047_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 47,
+"from": "c047_0"
+},
+{
+"id": "c050_0",
+"prompt": "the red planet Mars from space with polar ice caps and two tiny lumpy moons far away, stars, no people",
+"seg": 50,
+"ref": "blank"
+},
+{
+"id": "c050_1",
+"prompt": "same scene, the camera a little closer to Mars",
+"seg": 50,
+"from": "c050_0"
+},
+{
+"id": "c051_0",
+"prompt": "Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket arguing with a stickman professor with dot eyes and a small mouth in a brown tweed jacket and a bow tie beside a big globe in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing",
+"seg": 51,
+"ref": "nova"
+},
+{
+"id": "c051_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 51,
+"from": "c051_0"
+},
+{
+"id": "c052_1",
+"prompt": "the Earth from space tilted far over on its side with sunlight on one pole, stars, no Moon, no people",
+"seg": 52,
+"ref": "blank"
+},
+{
+"id": "c052_2",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 52,
+"from": "c052_1"
+},
+{
+"id": "c052_3",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 52,
+"from": "c052_2"
+},
+{
+"id": "c053_0",
+"prompt": "a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window in a scorching summer, cracked dry fields and a huge sun, no people",
+"seg": 53,
+"ref": "blank"
+},
+{
+"id": "c053_1",
+"prompt": "a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window buried in deep snow in a long freezing winter blizzard, no people",
+"seg": 53,
+"ref": "blank"
+},
+{
+"id": "c053_2",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 53,
+"from": "c053_1"
+},
+{
+"id": "c054_0",
+"prompt": "a spinning Earth in space with faint blue tidal bulges in the oceans, stars behind, no Moon, no people",
+"seg": 54,
+"ref": "blank"
+},
+{
+"id": "c054_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 54,
+"from": "c054_0"
+},
+{
+"id": "c055_0",
+"prompt": "a prehistoric jungle with a long-necked dinosaur eating from tall trees at sunset, a volcano far away, giant ferns, no people",
+"seg": 55,
+"ref": "blank"
+},
+{
+"id": "c055_1",
+"prompt": "same scene and camera, the sun sinking fast below the horizon",
+"seg": 55,
+"from": "c055_0"
+},
+{
+"id": "c057_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) lying on the grass of a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night looking up at the starry sky, thoughtful face",
+"seg": 57,
+"ref": "byte1"
+},
+{
+"id": "c057_1",
+"prompt": "the early Earth from space, glowing hot with volcanoes and lava oceans, stars, no people",
+"seg": 57,
+"ref": "blank"
+},
+{
+"id": "c058_0",
+"prompt": "two planets colliding in space, a huge bright flash and a spray of glowing rock, stars, no people",
+"seg": 58,
+"ref": "blank"
+},
+{
+"id": "c058_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 58,
+"from": "c058_0"
+},
+{
+"id": "c059_0",
+"prompt": "a glowing ring of rocky debris circling the young hot Earth in space, stars, no people",
+"seg": 59,
+"ref": "blank"
+},
+{
+"id": "c059_1",
+"prompt": "same scene and camera, the debris slowly clumping into a small new moon",
+"seg": 59,
+"from": "c059_0"
+},
+{
+"id": "c059_2",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 59,
+"from": "c059_1"
+},
+{
+"id": "c060_0",
+"prompt": "a peaceful Earth from space with a crescent Moon beside it, oceans and clouds, stars, no people",
+"seg": 60,
+"ref": "blank"
+},
+{
+"id": "c060_1",
+"prompt": "a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at sunset under a rising full Moon, the tide coming in over the rocks, no people",
+"seg": 60,
+"ref": "blank"
+},
+{
+"id": "c061_0",
+"prompt": "a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse on a moonless night, very dark blue, a few stars reflected in the harbour, no people",
+"seg": 61,
+"ref": "blank"
+},
+{
+"id": "c061_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) standing alone on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod on a dark moonless night, looking up at the empty sky, uneasy face",
+"seg": 61,
+"ref": "byte1"
+},
+{
+"id": "c062_0",
+"prompt": "the Earth and the Moon in space with a dotted arrow showing the Moon drifting a little further out, stars, no people",
+"seg": 62,
+"ref": "blank"
+},
+{
+"id": "c062_1",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 62,
+"from": "c062_0"
+},
+{
+"id": "c063_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) at the desk in a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town holding a small ruler next to his fingernails, a curious smile",
+"seg": 63,
+"ref": "byte1"
+},
+{
+"id": "c063_2",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 63,
+"from": "c063_0"
+},
+{
+"id": "c065_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) stepping out of the back door of his house into a garden at night, looking up, a wooden fence, a tree and flowers, the bright full Moon above",
+"seg": 65,
+"ref": "byte1"
+},
+{
+"id": "c065_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 65,
+"from": "c065_0"
+},
+{
+"id": "c066_0",
+"prompt": "a bright full Moon rising over a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse, silver light on the sea and rooftops, no people",
+"seg": 66,
+"ref": "blank"
+},
+{
+"id": "c066_1",
+"prompt": "same scene and camera, the Moon a little higher, its light brighter on the sea",
+"seg": 66,
+"from": "c066_0"
+},
+{
+"id": "c067_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) sitting on the wooden bench on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night next to the telescope, waving at the viewer, the full Moon above, the town lights below",
+"seg": 67,
+"ref": "byte1"
+},
+{
+"id": "c067_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 67,
+"from": "c067_0"
+},
+{
+"id": "c067_2",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 67,
+"from": "c067_1"
+}
+]

@@ -1,0 +1,392 @@
+[
+{
+"id": "c000_0",
+"prompt": "a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse at night under a huge bright full Moon, silver light on the rooftops and the sea, no people",
+"seg": 0,
+"ref": "blank"
+},
+{
+"id": "c000_1",
+"prompt": "a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night under a bright full Moon, the town lights below, no people",
+"seg": 0,
+"ref": "blank"
+},
+{
+"id": "c000_2",
+"prompt": "same scene and camera, the Moon is gone, only stars, everything much darker",
+"seg": 0,
+"from": "c000_1"
+},
+{
+"id": "c001_0",
+"prompt": "a dark starry night sky over the seaside town with an empty round gap where the Moon used to be, no people",
+"seg": 1,
+"ref": "blank"
+},
+{
+"id": "c001_1",
+"prompt": "a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse at night with no Moon, only faint starlight, dark rooftops and a calm black sea, no people",
+"seg": 1,
+"ref": "blank"
+},
+{
+"id": "c002_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) waking up and stretching in a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town, morning sunlight through the window, happy face",
+"seg": 2,
+"ref": "byte1"
+},
+{
+"id": "c002_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) opening the curtains of the big window in a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town, a sunny morning over the seaside town, smiling",
+"seg": 2,
+"ref": "byte1"
+},
+{
+"id": "c003_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) frozen mid-yawn at the window of a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town, looking worried at the viewer, morning sunlight",
+"seg": 3,
+"ref": "byte1"
+},
+{
+"id": "c004_1",
+"prompt": "a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse in the evening under a big pale Moon, the tide out in the harbour, boats resting on the sand, no people",
+"seg": 4,
+"ref": "blank"
+},
+{
+"id": "c006_1",
+"prompt": "a lion resting in tall golden grass at dusk on the African savanna, acacia trees behind, no people",
+"seg": 6,
+"ref": "blank"
+},
+{
+"id": "c007_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at dusk next to the telescope, waving at the viewer, the town below",
+"seg": 7,
+"ref": "byte1"
+},
+{
+"id": "c008_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) stepping out of the door of a little cottage beside a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window at night with no Moon, squinting into the dark, starlight only",
+"seg": 8,
+"ref": "byte1"
+},
+{
+"id": "c008_1",
+"prompt": "a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window at night with no Moon, the path almost invisible, one lit window, no people",
+"seg": 8,
+"ref": "blank"
+},
+{
+"id": "c009_1",
+"prompt": "a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a full-moon night, the path and fences lit silver by moonlight, long soft shadows, no people",
+"seg": 9,
+"ref": "blank"
+},
+{
+"id": "c009_2",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 9,
+"from": "c009_1"
+},
+{
+"id": "c010_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) walking down the dirt path of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a bright moonlit night, easy to see, calm face",
+"seg": 10,
+"ref": "byte1"
+},
+{
+"id": "c010_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) on the same dirt path of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a pitch-dark night with no Moon, holding up an old lantern, the lantern is the only light, worried face",
+"seg": 10,
+"ref": "byte1"
+},
+{
+"id": "c011_0",
+"prompt": "the main street of a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse at night, glowing street lamps, lit shop windows with no writing, cafe tables, no people",
+"seg": 11,
+"ref": "blank"
+},
+{
+"id": "c011_1",
+"prompt": "same scene and camera, a little closer, the street lamps glowing brighter",
+"seg": 11,
+"from": "c011_0"
+},
+{
+"id": "c012_0",
+"prompt": "Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket at her desk in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing at night, jumping up with a shocked face",
+"seg": 12,
+"ref": "nova"
+},
+{
+"id": "c012_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 12,
+"from": "c012_0"
+},
+{
+"id": "c013_0",
+"prompt": "a big observatory dome on a mountain at night shooting a thin green laser beam straight up into the starry sky, no people",
+"seg": 13,
+"ref": "blank"
+},
+{
+"id": "c013_1",
+"prompt": "grey dusty lunar ground with a small flat metal mirror panel of little round reflectors sitting in the dust, black sky with the Earth, no people",
+"seg": 13,
+"ref": "blank"
+},
+{
+"id": "c013_2",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 13,
+"from": "c013_1"
+},
+{
+"id": "c014_0",
+"prompt": "Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses and a mint green jacket in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing staring at a computer screen showing a flat empty line, confused face",
+"seg": 14,
+"ref": "nova"
+},
+{
+"id": "c014_1",
+"prompt": "the green laser beam shooting from the observatory into a starry sky where the Moon should be, nothing there, no people",
+"seg": 14,
+"ref": "blank"
+},
+{
+"id": "c015_0",
+"prompt": "grey dusty lunar ground with a single boot footprint and a small flag pole with a blank white flag, black sky with the Earth in it, no people",
+"seg": 15,
+"ref": "blank"
+},
+{
+"id": "c015_1",
+"prompt": "same scene and camera, the ground fading away into empty black space",
+"seg": 15,
+"from": "c015_0"
+},
+{
+"id": "c016_0",
+"prompt": "a total solar eclipse over a wide green valley near a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse, the dark disk of the Moon covering the Sun with a glowing ring around it, no people",
+"seg": 16,
+"ref": "blank"
+},
+{
+"id": "c016_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 16,
+"from": "c016_0"
+},
+{
+"id": "c017_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod in daylight looking up at a plain bright Sun through dark eclipse glasses, disappointed face",
+"seg": 17,
+"ref": "byte1"
+},
+{
+"id": "c018_0",
+"prompt": "a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at night under stars, small gentle waves, no people",
+"seg": 18,
+"ref": "blank"
+},
+{
+"id": "c018_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 18,
+"from": "c018_0"
+},
+{
+"id": "c019_1",
+"prompt": "a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance on a sunny morning with the tide coming in over the rocks, no people",
+"seg": 19,
+"ref": "blank"
+},
+{
+"id": "c019_2",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 19,
+"from": "c019_1"
+},
+{
+"id": "c021_0",
+"prompt": "a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at high tide on a normal day, waves reaching the rocks, no people",
+"seg": 21,
+"ref": "blank"
+},
+{
+"id": "c021_1",
+"prompt": "a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance on a day with a tiny tide, the waterline barely moved, tide pools half dry, no people",
+"seg": 21,
+"ref": "blank"
+},
+{
+"id": "c021_2",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) standing on a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance looking at a half-dry tide pool, scratching his head",
+"seg": 21,
+"ref": "byte1"
+},
+{
+"id": "c022_0",
+"prompt": "a tide pool between rocks with a small red crab, starfish, snails and seaweed, sunlight on the water, no people",
+"seg": 22,
+"ref": "blank"
+},
+{
+"id": "c023_0",
+"prompt": "a wave washing into a rocky tide pool full of starfish, mussels and seaweed, splashing foam, no people",
+"seg": 23,
+"ref": "blank"
+},
+{
+"id": "c023_1",
+"prompt": "the same small red crab in its tide pool waiting in still, warm, half-empty water, no people",
+"seg": 23,
+"ref": "blank"
+},
+{
+"id": "c023_2",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 23,
+"from": "c023_1"
+},
+{
+"id": "c024_0",
+"prompt": "wide muddy flats at low tide with wading birds pecking for food, shallow channels, the seaside town far away, no people",
+"seg": 24,
+"ref": "blank"
+},
+{
+"id": "c024_1",
+"prompt": "same scene and camera, the mudflats mostly covered by water, the birds standing in the shallows",
+"seg": 24,
+"from": "c024_0"
+},
+{
+"id": "c025_0",
+"prompt": "a sandy beach at dusk with several horseshoe crabs crawling out of the shallow waves onto the sand, seaweed, no people",
+"seg": 25,
+"ref": "blank"
+},
+{
+"id": "c025_1",
+"prompt": "a close-up of horseshoe crabs digging in wet sand near the waterline at dusk, small waves behind, no people",
+"seg": 25,
+"ref": "blank"
+},
+{
+"id": "c025_2",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 25,
+"from": "c025_1"
+},
+{
+"id": "c026_0",
+"prompt": "a sandy beach with small shorebirds pecking at tiny green eggs in the sand near the waterline, calm sea, no people",
+"seg": 26,
+"ref": "blank"
+},
+{
+"id": "c026_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 26,
+"from": "c026_0"
+},
+{
+"id": "c027_0",
+"prompt": "a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse harbour with a big cargo ship waiting outside the harbour wall at low water, no people",
+"seg": 27,
+"ref": "blank"
+},
+{
+"id": "c027_1",
+"prompt": "a stickman surfer with dot eyes and a small mouth in a green wetsuit carrying a surfboard on a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance, looking at the small waves",
+"seg": 27,
+"ref": "stick1"
+},
+{
+"id": "c027_2",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 27,
+"from": "c027_1"
+},
+{
+"id": "c028_0",
+"prompt": "an ancient prehistoric shoreline with a strange old fish with stubby fins crawling from a tide pool onto mossy rocks, giant ferns behind, no people",
+"seg": 28,
+"ref": "blank"
+},
+{
+"id": "c028_1",
+"prompt": "same scene and camera, the fish a little further up the rocks, the tide pool behind it",
+"seg": 28,
+"from": "c028_0"
+},
+{
+"id": "c028_2",
+"prompt": "same scene and camera, the main character gestures with one open hand as if explaining",
+"seg": 28,
+"from": "c028_1"
+},
+{
+"id": "c029_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) sitting on the rocks of a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at sunset, looking out at the calm sea, thoughtful face",
+"seg": 29,
+"ref": "byte1"
+},
+{
+"id": "c029_1",
+"prompt": "a coral reef under the sea at night, dark blue water, soft corals and sleeping fish, no people",
+"seg": 29,
+"ref": "blank"
+},
+{
+"id": "c030_0",
+"prompt": "a colourful coral reef at night in dark blue water, many corals of different shapes, gentle moonlight from above, no people",
+"seg": 30,
+"ref": "blank"
+},
+{
+"id": "c030_1",
+"prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+"seg": 30,
+"from": "c030_0"
+},
+{
+"id": "c031_0",
+"prompt": "a coral reef at night releasing clouds of tiny pink and white eggs floating up through the water like snow, no people",
+"seg": 31,
+"ref": "blank"
+},
+{
+"id": "c031_1",
+"prompt": "same scene and camera, even more eggs filling the water like a snowstorm",
+"seg": 31,
+"from": "c031_0"
+},
+{
+"id": "c032_0",
+"prompt": "a coral reef at night with only a few scattered eggs drifting, dark water, no moonlight, no people",
+"seg": 32,
+"ref": "blank"
+},
+{
+"id": "c032_1",
+"prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+"seg": 32,
+"from": "c032_0"
+},
+{
+"id": "c033_0",
+"prompt": "a close-up of a shiny dung beetle on dry savanna ground rolling a big round ball, grass and pebbles around, night, no people",
+"seg": 33,
+"ref": "blank"
+},
+{
+"id": "c033_1",
+"prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+"seg": 33,
+"from": "c033_0"
+}
+]
