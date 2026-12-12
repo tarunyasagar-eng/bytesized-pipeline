@@ -8,7 +8,7 @@ Antigravity images can be added; Antigravity's quota resets on 6 Dec.
 | Source | Raw | Kept | Notes |
 |---|---|---|---|
 | Owner's v3 set (`tarunyasagar/quill-daily-v3-training-dataset`) | 231 | 68 | 24 originals plus 44 square crops of them. See below. |
-| Antigravity batches (Byte) | 45 so far, ~90 expected | 5 reviewed so far | All 5 clean. 2 captions fixed to match the pose. |
+| Antigravity v4 (`tarunyasagar/quill-daily-v4-training-dataset`, Byte) | 78 | 69 | Reviewed 2026-12-12. 8 plain backgrounds + 1 artifact rejected. |
 | Byte pose library (`cast/library/byte`) | 46 | 46 | Already reviewed. Composite them on varied backgrounds for training. |
 | Background-detail batch (`projects/train_bg`) | 40 | 35 | Reviewed 2026-12-10. 28 empty scenes + 12 one-stickman scenes; 5 rejected for text/scale. |
 | Money video, clean Qwen frames with Byte | about 15 | TBD | Only frames that passed review. |
@@ -75,3 +75,29 @@ Antigravity images can be added; Antigravity's quota resets on 6 Dec.
     (`qwen_gen.py ... --attach`), then copy the kept ids into `kept/`.
 - **Gate:** the side-by-side gate adds a background-detail check: new-model backgrounds must be at least as detailed
   as the best Qwen frames.
+
+## v4 Antigravity review (2026-12-12)
+- 78 images at 1376x768 with captions; the owner chose to train now rather than wait a week for 20-25 more.
+- Every image reviewed on 768 px sheets; the flagged frame checked at full size.
+- **Rejected (9):** 011, 031, 041, 050, 060, 073, 074, 075 (plain flat peach background; 031 also has a hand over the
+  eye that reads as a giant black eye), 058 (smeared grey floor tiles, legs passing through a booth).
+- **Kept (69).** Byte is on-model in all of them (orange cap, teal hoodie, white head, dot eyes, mouth), one Byte per
+  image, no text problems. qc_frames flagged 23 as NO_FACE; all were false positives (cap brim and close-ups).
+- **Backgrounds:** clean flat-cartoon settings (bedroom, diner, market, museum, snowy town, street, beach, classroom).
+  They are moderately detailed, not as rich as the train_bg batch. 11 sparser ones (026, 030, 033, 034, 036, 037, 045,
+  049, 054, 056, 063) get weight 1; the rest weight 2.
+- **Captions:** "quill_daily style" -> "bytesz, bytesized style" (trigger first); 004's pose fixed to "smiling with both
+  hands on his belly". The others match their images.
+
+## Combined training set: `tarunyasagar/bytesized-train-v2` (private, uploaded 2026-12-12)
+| Part | Images | Weight | Entries |
+|---|---|---|---|
+| v4 Byte (detailed / sparse) | 58 / 11 | 2 / 1 | 127 |
+| Background-detail batch (train_bg) | 35 | 2 | 70 |
+| v3 originals (square crops left out: training is 1024x576) | 24 | 1 | 24 |
+| **Total** | **128** | | **221** |
+- Built in `projects/fast_lora/train_v2` (not in git). Pose-library cut-outs were left out: pasted cut-outs would teach
+  a pasted look, and the v4 set already covers Byte's poses on real backgrounds.
+- Gate prompts: `docs/fast_model_gate/evalset_v2.json` (12 Byte scenes, 6 empty detailed scenes, 6 single stickmen,
+  all with the background-detail phrase). Run: `python pipeline/train_fast_lora.py docs/fast_model_gate/evalset_v2.json
+  --dataset tarunyasagar/bytesized-train-v2 --slug bytesized-fast-lora-v2`.

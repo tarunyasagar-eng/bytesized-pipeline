@@ -25,7 +25,7 @@ pr = "" if a.attach else kaggle("kernels", "push", "-p", work); print(pr[-600:])
 if "push error" in pr.lower(): raise SystemExit("push rejected: " + pr.strip().splitlines()[-1])
 ref = f"{OWNER}/{a.slug}"; t0 = time.time()
 while True:
-    time.sleep(60)
+    time.sleep(180)   # 30 s polling hit Kaggle 429 rate limits (2026-12)
     st = kaggle("kernels", "status", ref, check=False)
     print(f"[{(time.time()-t0)/60:.1f} min] {st.strip().splitlines()[-1] if st.strip() else ''}", flush=True)
     if any(s in st.lower() for s in ("complete", "error", "cancel")): break
