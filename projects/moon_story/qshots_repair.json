@@ -1,0 +1,251 @@
+[
+ {
+  "id": "c004_1",
+  "prompt": "a quiet seaside town with stone houses, a small harbour with fishing boats and exactly one plain white lighthouse in the evening under a big pale Moon, the tide out in the harbour, boats resting on the sand, no people",
+  "seg": 4,
+  "ref": "blank"
+ },
+ {
+  "id": "c013_2",
+  "ref": "blank",
+  "prompt": "a close-up of a small square mirror panel lying on the grey dusty surface of the Moon, the blue Earth hanging in the black sky above, no people"
+ },
+ {
+  "id": "c014_1",
+  "prompt": "a big observatory dome on a mountain at night firing a thin green laser beam up into a completely empty starry sky, there is no Moon anywhere in the sky, the beam fades away into the dark, no people",
+  "seg": 14,
+  "ref": "blank"
+ },
+ {
+  "id": "c025_0",
+  "prompt": "a sandy beach at dusk with several horseshoe crabs (each one a smooth brown helmet-shaped dome shell with a long thin spike tail, no claws) crawling out of the shallow waves onto the sand, seaweed, no people",
+  "seg": 25,
+  "ref": "blank"
+ },
+ {
+  "id": "c025_1",
+  "prompt": "a close-up of two horseshoe crabs (each one a smooth brown helmet-shaped dome shell with a long thin spike tail, no claws) half buried in wet sand near the waterline at dusk, small waves behind, no people",
+  "seg": 25,
+  "ref": "blank"
+ },
+ {
+  "id": "c025_2",
+  "prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+  "seg": 25,
+  "from": "c025_1"
+ },
+ {
+  "id": "c029_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) sitting on the rocks of a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance in warm golden afternoon light, turned three-quarters toward the camera, looking out at the calm sea, thoughtful face",
+  "seg": 29,
+  "ref": "byte1"
+ },
+ {
+  "id": "c031_0",
+  "prompt": "a coral reef at night with clouds of tiny pink and white coral eggs drifting upward from the corals toward the surface like snow falling upward, no clouds, no people",
+  "seg": 31,
+  "ref": "blank"
+ },
+ {
+  "id": "c031_1",
+  "prompt": "same scene and camera, even more tiny eggs rising upward from the corals, everything else identical",
+  "seg": 31,
+  "from": "c031_0"
+ },
+ {
+  "id": "c034_0",
+  "prompt": "a dung beetle pushing a big round brown dung ball with its back legs in a straight line across sandy ground at night under a bright full moon, a straight track behind it, no people",
+  "seg": 34,
+  "ref": "blank"
+ },
+ {
+  "id": "c035_0",
+  "prompt": "a dung beetle pushing its round dung ball under a dark starry sky with a faint glowing band of the Milky Way stretched across it, the sky has no moon at all, no people",
+  "seg": 35,
+  "ref": "blank"
+ },
+ {
+  "id": "c035_1",
+  "prompt": "a dung beetle pushing its round dung ball on sandy ground at night with a messy looping circular track behind it, thick dark clouds covering the whole sky, no moon at all, no people",
+  "seg": 35,
+  "ref": "blank"
+ },
+ {
+  "id": "c035_2",
+  "prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+  "seg": 35,
+  "from": "c035_1"
+ },
+ {
+  "id": "c038_2",
+  "ref": "blank",
+  "prompt": "a lion crouching low in tall dark grass at night, stalking toward a far-away village of huts with warm lit windows, a very dark starry sky with no moon, no people"
+ },
+ {
+  "id": "c041_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) at the round table in a warm kitchen with wooden cabinets, a round wooden table, a window with plants and a big paper wall calendar with blank pages, flipping through the big paper wall calendar with blank pages, curious face, the calendar has only empty boxes with no writing or numbers at all",
+  "seg": 41,
+  "ref": "byte1"
+ },
+ {
+  "id": "c044_0",
+  "prompt": "a wide view of the Earth from space at night with city lights and no Moon anywhere, stars, no people",
+  "seg": 44,
+  "ref": "blank"
+ },
+ {
+  "id": "c044_1",
+  "prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+  "seg": 44,
+  "from": "c044_0"
+ },
+ {
+  "id": "c044_2",
+  "prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+  "seg": 44,
+  "from": "c044_1"
+ },
+ {
+  "id": "c047_1",
+  "ref": "byte1",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) kneeling on the floor of a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town, watching a spinning wooden top on the floor in front of him wobble, surprised face"
+ },
+ {
+  "id": "c050_0",
+  "prompt": "the red planet Mars alone in space with white polar ice caps and two tiny lumpy grey moons far away, stars, no people",
+  "seg": 50,
+  "ref": "blank"
+ },
+ {
+  "id": "c050_1",
+  "prompt": "same scene, the camera a little closer to Mars",
+  "seg": 50,
+  "from": "c050_0"
+ },
+ {
+  "id": "c052_1",
+  "prompt": "the Earth from space tilted far over on its side with sunlight on one pole, stars, no Moon, no people",
+  "seg": 52,
+  "ref": "blank"
+ },
+ {
+  "id": "c052_2",
+  "prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+  "seg": 52,
+  "from": "c052_1"
+ },
+ {
+  "id": "c052_3",
+  "prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+  "seg": 52,
+  "from": "c052_2"
+ },
+ {
+  "id": "c054_0",
+  "prompt": "a spinning Earth in space with faint blue tidal bulges in the oceans, stars behind, no Moon, no people",
+  "seg": 54,
+  "ref": "blank"
+ },
+ {
+  "id": "c054_1",
+  "prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+  "seg": 54,
+  "from": "c054_0"
+ },
+ {
+  "id": "c057_1",
+  "prompt": "the early Earth from space, glowing hot with volcanoes and lava oceans, stars, no people",
+  "seg": 57,
+  "ref": "blank"
+ },
+ {
+  "id": "c058_0",
+  "prompt": "two planets colliding in space: the young blue-grey Earth and a smaller reddish planet the size of Mars, no rings, a huge bright flash and a spray of glowing rock, stars, no people",
+  "seg": 58,
+  "ref": "blank"
+ },
+ {
+  "id": "c058_1",
+  "prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+  "seg": 58,
+  "from": "c058_0"
+ },
+ {
+  "id": "c059_0",
+  "prompt": "a glowing ring of rocky debris circling the young hot Earth in space, stars, no people",
+  "seg": 59,
+  "ref": "blank"
+ },
+ {
+  "id": "c059_1",
+  "prompt": "same scene and camera, the debris slowly clumping into a small new moon",
+  "seg": 59,
+  "from": "c059_0"
+ },
+ {
+  "id": "c059_2",
+  "prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+  "seg": 59,
+  "from": "c059_1"
+ },
+ {
+  "id": "c060_0",
+  "prompt": "a peaceful Earth from space with a crescent Moon beside it, oceans and clouds, stars, no people",
+  "seg": 60,
+  "ref": "blank"
+ },
+ {
+  "id": "c062_0",
+  "prompt": "the Earth and the Moon in space with a dotted arrow starting at the Moon and pointing outward away from the Earth, showing the Moon drifting further out, stars, no people",
+  "seg": 62,
+  "ref": "blank"
+ },
+ {
+  "id": "c062_1",
+  "prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+  "seg": 62,
+  "from": "c062_0"
+ },
+ {
+  "id": "c065_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) stepping out of the back door of his house into a garden at night, looking up, a wooden fence, a tree and flowers, the bright full Moon above, his white head brightly lit by the moonlight with no shadow on his face",
+  "seg": 65,
+  "ref": "byte1"
+ },
+ {
+  "id": "c065_1",
+  "prompt": "same scene, the camera moves a little closer to the main subject, everything else identical",
+  "seg": 65,
+  "from": "c065_0"
+ },
+ {
+  "id": "c012_0",
+  "prompt": "Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses, a mint green zip-up hoodie over a short grey skirt, and white sneakers at her desk in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing at night, jumping up with a shocked face",
+  "seg": 12,
+  "ref": "nova"
+ },
+ {
+  "id": "c012_1",
+  "prompt": "same scene and camera, the main character now looks straight at the viewer with raised eyebrows",
+  "seg": 12,
+  "from": "c012_0"
+ },
+ {
+  "id": "c014_0",
+  "prompt": "Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses, a mint green zip-up hoodie over a short grey skirt, and white sneakers in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing staring at a computer screen showing a flat empty line, confused face",
+  "seg": 14,
+  "ref": "nova"
+ },
+ {
+  "id": "c051_0",
+  "prompt": "Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses, a mint green zip-up hoodie over a short grey skirt, and white sneakers arguing with a stickman professor with dot eyes and a small mouth in a brown tweed jacket and a bow tie beside a big globe in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing",
+  "seg": 51,
+  "ref": "nova"
+ },
+ {
+  "id": "c051_1",
+  "prompt": "same scene, slightly wider camera angle showing more of the background, everything else identical",
+  "seg": 51,
+  "from": "c051_0"
+ }
+]

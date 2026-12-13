@@ -74,8 +74,17 @@ def main():
             sh["style"] = sh.get("style", STYLE) + ", coins and notes have plain simple designs with no symbols"
         else:
             sh["negative"] = sh.get("negative", NEG) + ", coins, money, banknotes, dollar sign, gold"
+    SPACE = re.compile(r"\b(from space|in space|in outer space)\b", re.I)
+    def in_space(sh):
+        r = sh
+        while "from" in r and r["from"] in by_id: r = by_id[r["from"]]
+        return bool(SPACE.search(r["prompt"]))
+    for sh in shots:   # "detail" put a desert floor with crates under every planet (moon_story c044-c062)
+        if in_space(sh):
+            if "from" not in sh: sh["prompt"] += ", seen from deep space, only black space and stars all around, no ground, no landscape, no horizon"
+            sh["negative"] = sh.get("negative", NEG) + ", ground, desert, sand, rocks, crates, boxes, furniture, table, landscape, horizon, lake, planet surface, face on planet"
     if a.detail:   # owner 2026-12-07: backgrounds must be richly detailed, not simple 2D drawings
-        for sh in shots:
+        for sh in [s for s in shots if not in_space(s)]:
             sh["style"] = sh.get("style", STYLE).replace("simple clean background scenery, ", "") + ". " + DETAIL
             sh["negative"] = sh.get("negative", NEG) + ", plain background, empty background, simple flat background, blank wall, minimal scenery"
     if a.dry:

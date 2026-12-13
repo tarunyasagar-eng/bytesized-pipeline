@@ -22,8 +22,12 @@ for i, seg in enumerate(S["segments"]):
     # D: diagram card (scenes_qwen/<name>.png), K: Byte pose composite (k_<seg>_<pose>.png), M: map clip (<name>.mp4).
     # These are made locally, not on Kaggle; extra pose/zoom swaps are only added to segments with a generated image.
     has_gen = any(c.split(":", 1)[0] in ("B", "S", "C") for c in codes)
+    # character edits ("looks at the viewer", "gestures") on an empty scene invent a person (moon_story c013_2, c062_1)
+    # or give an animal a human hand (c038_2): scenes with nobody in them only get camera moves
+    has_char = any(c.split(":", 1)[0] in ("B", "C") or (c.startswith("S:") and "no people" not in c.lower()) for c in codes)
+    pool = EXTRA if has_char else [e for e in EXTRA if "main character" not in e]
     while has_gen and dur / len(codes) > a.max_hold:
-        codes.append("E: " + EXTRA[k % len(EXTRA)]); k += 1
+        codes.append("E: " + pool[k % len(pool)]); k += 1
     ids = []
     for j, c in enumerate(codes):
         kind, prompt = c.split(":", 1)
