@@ -32,6 +32,7 @@ def main():
     ap.add_argument("--slug", default="bytesized-qwen-edit"); ap.add_argument("--machine", default="NvidiaTeslaT4")
     ap.add_argument("--dtype", default="bf16"); ap.add_argument("--quant", default="Q4_K_M")
     ap.add_argument("--no-lightning", action="store_true")
+    ap.add_argument("--seed", type=int, default=1234, help="change for repair runs so failures get a fresh draw")
     ap.add_argument("--debug-nan", action="store_true")
     ap.add_argument("--attach", action="store_true", help="don't push; just poll and download an existing run")
     ap.add_argument("--detail", action="store_true", help="richly detailed backgrounds instead of simple scenery")
@@ -90,7 +91,7 @@ def main():
     if a.dry:
         for sh in shots: print(sh["id"], "|", sh["prompt"], "| NEG+" if sh.get("negative") else "", "| EMPTY" if sh.get("style") else "")
         return
-    cfg = dict(style=STYLE, negative=NEG, variants=a.variants, seed=1234, steps=28, true_cfg=4.0, dtype=a.dtype,
+    cfg = dict(style=STYLE, negative=NEG, variants=a.variants, seed=a.seed, steps=28, true_cfg=4.0, dtype=a.dtype,
                lightning=not a.no_lightning, gguf_repo="QuantStack/Qwen-Image-Edit-2509-GGUF", gguf_quant=a.quant, debug_nan=a.debug_nan)
     if a.pose:
         cfg.update(style=POSE_STYLE, negative=NEG + ", background, scenery, room, landscape, floor, cropped body", height=768, width=768)

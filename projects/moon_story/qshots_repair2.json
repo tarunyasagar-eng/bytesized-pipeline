@@ -1,0 +1,14 @@
+[
+ {
+  "id": "c051_0",
+  "prompt": "Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses, a mint green zip-up hoodie over a short grey skirt, and white sneakers standing alone and shrugging with both palms up, a puzzled face, beside a big globe in a domed observatory room with a giant white telescope, a chalkboard behind her split into two halves showing two different simple wobbly arrow diagrams with no writing, computer desks with screens showing only simple shapes",
+  "seg": 51,
+  "ref": "nova"
+ },
+ {
+  "id": "c051_1",
+  "prompt": "same scene, closer camera on the character and the chalkboard, everything else identical",
+  "seg": 51,
+  "from": "c051_0"
+ }
+]
