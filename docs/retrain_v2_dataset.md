@@ -101,3 +101,20 @@ Antigravity images can be added; Antigravity's quota resets on 6 Dec.
 - Gate prompts: `docs/fast_model_gate/evalset_v2.json` (12 Byte scenes, 6 empty detailed scenes, 6 single stickmen,
   all with the background-detail phrase). Run: `python pipeline/train_fast_lora.py docs/fast_model_gate/evalset_v2.json
   --dataset tarunyasagar/bytesized-train-v2 --slug bytesized-fast-lora-v2`.
+
+## Gate result: bytesized-fast-lora-v2 (2026-12-13) — FAIL, Qwen stays in production
+
+Trained on Kaggle (2x T4, 221 entries, 2000 steps, 55 min; checkpoints 800/1400/2000). Eval: the 24 prompts in
+`docs/fast_model_gate/evalset_v2.json`, fast mode (L8, 8 steps, 3.5 s/image) and full mode (F28, 28 steps, 15 s/image).
+
+| Group | Result |
+|---|---|
+| Byte (b00-b11) | **Fail.** Colours swap (orange hoodie, teal cap) in about half; Byte duplicated in b04, b08, b10; melted or missing faces. Full mode is worse: black heads in b00, b01, b03. |
+| Empty scenes (e00-e05) | Good detailed backgrounds, but objects drift (two lighthouses in e00, a nonsense observatory in e01). |
+| Stickmen (s00-s05) | Mostly fine (professor, farmer, chef); the astronaut has oversized eyes. |
+
+Sheets: `gate_v2_byte_fast.jpg`, `gate_v2_byte_full.jpg`, `gate_v2_empty.jpg`, `gate_v2_stick.jpg`.
+
+Conclusion: the extra Antigravity images taught richer backgrounds, but SDXL plus a LoRA still can't hold Byte's
+design (colours, one Byte per frame, face). Byte frames stay on Qwen with the reference sheet. Not worth more GPU
+hours on this route unless the character problem is solved another way (for example, inpainting Byte from the pose library onto fast backgrounds).
