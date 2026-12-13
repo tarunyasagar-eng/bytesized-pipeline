@@ -730,13 +730,13 @@
    "transition": "cut"
   },
   {
-   "img": "c051_0_a.png",
+   "img": "c051_0_b.png",
    "at": 282.862,
    "move": "drift_l",
    "group": 51
   },
   {
-   "img": "c051_1_a.png",
+   "img": "c051_0bz.png",
    "at": 285.127,
    "move": "drift_l",
    "group": 51,
