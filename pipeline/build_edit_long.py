@@ -11,6 +11,10 @@ ap.add_argument("--scene-dir", default="scenes_long"); a = ap.parse_args()
 proj = a.proj; P = lambda f: os.path.join(proj, f)
 S = json.load(open(P("script.json"))); Wd = json.load(open(P("words.json")))
 picks = json.load(open(P("picks.json")))
+from zoomcrop import make as _crop   # "<frame>~close.png" camera variants are cut from their frame here
+for _v in picks.values():
+    for _im in _v:
+        if "~" in _im: _crop(os.path.join(proj, a.scene_dir), _im.split("@", 1)[0])
 # safety: the voiceover must say every script line exactly once, in order (catches repeated/missing TTS clips)
 _n = lambda t: [w for w in (re.sub(r"[^a-z0-9']", "", x.lower().replace("\u2019", "'")).strip("'") for x in re.split(r"[\s\-\u2014]+", t)) if w]
 _bad = [i for i, seg in enumerate(S["segments"]) if _n(seg["text"]) != _n(" ".join(w["w"] for w in Wd["words"] if w.get("seg") == i))]
@@ -29,8 +33,25 @@ for i, seg in enumerate(S["segments"]):
     if not imgs:
         continue
     if a.sequence:
+        # sync (owner 2026-12-14): "img.png@word" starts that image on the first matching word of the line
+        # (from the previous anchor on), so the picture changes exactly when the narrator names its subject.
+        # Images without an anchor share the time between anchors evenly.
+        words = [w for w in Wd["words"] if w.get("seg") == i]
+        starts, last = [None] * len(imgs), t0
         for k, im in enumerate(imgs):
-            out_shots.append({"img": im, "at": round(t0 + k * (t1 - t0) / len(imgs), 3), "move": MOVES[m % len(MOVES)],
+            if "@" in im:
+                key = _n(im.split("@", 1)[1])[0]
+                hit = next((w for w in words if w["t"] >= last - 0.01 and _n(w["w"])[:1] == [key]), None)
+                if hit is None: sys.exit(f"segment {i}: anchor word '{key}' not found in: {seg['text']}")
+                starts[k] = last = max(t0, hit["t"] - 0.12)
+        starts[0] = t0 if starts[0] is None else starts[0]
+        bounds = [k for k, v in enumerate(starts) if v is not None] + [len(imgs)]
+        for b0, b1 in zip(bounds, bounds[1:]):
+            end = starts[b1] if b1 < len(imgs) else t1
+            for k in range(b0 + 1, b1):
+                starts[k] = starts[b0] + (k - b0) * (end - starts[b0]) / (b1 - b0)
+        for k, im in enumerate(imgs):
+            out_shots.append({"img": im.split("@", 1)[0], "at": round(starts[k], 3), "move": MOVES[m % len(MOVES)],
                               "group": i, **({"transition": "cut"} if k else {})})
         m += 1
     else:

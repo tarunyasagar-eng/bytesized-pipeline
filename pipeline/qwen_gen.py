@@ -26,6 +26,27 @@ POSE_STYLE = ("clean flat 2D cartoon character art, thin black outlines, flat co
               "centered, plain pure white background, no scenery, no floor, no shadow, no text. Keep the character's design exactly as in "
               "the reference: plain round white head, dot eyes, same clothes and colors")
 
+def match_to_root(out, shots):
+    """Qwen edits ("from") drift in colour and contrast (owner 2026-12-14: 'the contrast suddenly jumps in the
+    same scene'). Transfer each edit's LAB mean/std onto its root's so cuts within a scene keep one look."""
+    import cv2, numpy as np
+    by = {s["id"]: s for s in shots}
+    for s in shots:
+        if "from" not in s: continue
+        r = s
+        while "from" in r and r["from"] in by: r = by[r["from"]]
+        for f in sorted(os.listdir(out)):
+            if not (f.startswith(s["id"] + "_") and f.endswith(".png")): continue
+            v = f[len(s["id"]) + 1:]
+            ref = os.path.join(out, f"{r['id']}_{v}") if os.path.exists(os.path.join(out, f"{r['id']}_{v}")) else os.path.join(out, f"{r['id']}_a.png")
+            if not os.path.exists(ref): continue
+            e = cv2.cvtColor(cv2.imread(os.path.join(out, f)), cv2.COLOR_BGR2LAB).astype(np.float32)
+            g = cv2.cvtColor(cv2.imread(ref), cv2.COLOR_BGR2LAB).astype(np.float32)
+            for c in range(3):
+                e[..., c] = (e[..., c] - e[..., c].mean()) / (e[..., c].std() + 1e-6) * g[..., c].std() + g[..., c].mean()
+            cv2.imwrite(os.path.join(out, f), cv2.cvtColor(np.clip(e, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR))
+            print("colour-matched", f, "to", os.path.basename(ref))
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("shots"); ap.add_argument("--variants", type=int, default=1)
@@ -117,6 +138,7 @@ def main():
     out = os.path.join(os.path.dirname(os.path.abspath(a.shots)), "scenes_qwen")
     os.makedirs(out, exist_ok=True)
     print(kaggle("kernels", "output", ref, "-p", out, check=False)[-1500:])
+    match_to_root(out, shots)
     print("images:", len([f for f in os.listdir(out) if f.endswith(".png")]), "->", out)
 
 if __name__ == "__main__":
