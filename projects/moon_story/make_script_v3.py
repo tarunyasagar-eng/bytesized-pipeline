@@ -32,7 +32,7 @@ SEG = [
 (None, "And that's exactly what makes it so creepy.", 0.5, ["R: c003_0_a.png", "R: c003_0_a~close.png@@creepy"]),
 (None, "Because that pale light you barely notice is quietly holding a huge part of your world together.", 0.35,
  ["R: c004_1_a.png", "R: d_strings.png@@holding"]),
-(None, "So what actually changes? Tonight? Next week? In ten thousand years?", 0.35, ["R: d_timeline.png"]),
+(None, "So what actually changes? Tonight? Next week? In ten thousand years?", 0.35, ["R: d_timeline.png", "R: c044_0_a.png@@ten"]),
 (None, "You'll watch tides taller than a house shrink away, lions wait for the dark, and a whole planet start to wobble.", 0.35,
  [f"S: {FUNDY} at high tide, the sea surging high up the cliffs and around the rock pillars, dramatic evening light, no people@@tides",
   "R: c006_1_a.png@@lions", "S: the planet Earth in space tilted and wobbling like a spinning top, faint curved motion lines around its axis, black space and stars@@planet"]),
@@ -192,12 +192,14 @@ CAM = {"c009_2": "c009_1_a~close", "c011_1": "c011_0_a~close", "c016_1": "c016_0
        "c052_3": "c052_1_a~right", "c054_1": "c054_0_a~close", "c058_1": "c058_0_a~close", "c059_2": "c059_0_a~close",
        "c062_1": "c062_0_a~close", "c063_2": "c063_0_a~close", "c065_1": "c065_0_a~close"}
 P1 = json.load(open(os.path.join(D, "picks_v1.json")))
+MORE = {42: ["R: c041_0_a~right.png@@dates"], 48: ["R: c050_0_a.png@@planets"], 49: ["R: c052_1_a.png@@forty"],
+        56: ["R: c054_0_a.png@@twenty"], 64: ["R: c062_0_a.png@@hundreds"]}   # long diagram-only lines get a second picture
 def kept(i):
     out = []
     for f in P1[f"g{i+1:03d}"]:
         sid = f.rsplit("_", 1)[0]
         out.append("R: " + (CAM[sid] + ".png" if sid in CAM else f))
-    return out
+    return out + MORE.get(i, [])
 segs = []
 for x in SEG:
     if x[0] == "K":

@@ -50,7 +50,8 @@
    "text": "So what actually changes? Tonight? Next week? In ten thousand years?",
    "pause": 0.35,
    "shots": [
-    "R: d_timeline.png"
+    "R: d_timeline.png",
+    "R: c044_0_a.png@@ten"
    ]
   },
   {
@@ -411,7 +412,8 @@
    "text": "Ramadan, Chinese New Year, Easter, Diwali. Their dates are all set by the Moon.",
    "pause": 0.3,
    "shots": [
-    "R: d_calendar.png"
+    "R: d_calendar.png",
+    "R: c041_0_a~right.png@@dates"
    ]
   },
   {
@@ -460,14 +462,16 @@
    "text": "Its pull on the Earth's bulging middle makes our axis turn in a slow, steady circle, so the tugs from other planets can't easily knock it off balance.",
    "pause": 0.3,
    "shots": [
-    "R: d_precess.png"
+    "R: d_precess.png",
+    "R: c050_0_a.png@@planets"
    ]
   },
   {
    "text": "Today the tilt only rocks between about twenty-two and twenty-four and a half degrees, over forty thousand years.",
    "pause": 0.3,
    "shots": [
-    "R: d_rock.png"
+    "R: d_rock.png",
+    "R: c052_1_a.png@@forty"
    ]
   },
   {
@@ -533,7 +537,8 @@
    "text": "Without the Moon, the Earth's day would stop stretching. Twenty-four hours... forever.",
    "pause": 0.4,
    "shots": [
-    "R: d_clock.png"
+    "R: d_clock.png",
+    "R: c054_0_a.png@@twenty"
    ]
   },
   {
@@ -749,7 +754,8 @@
    "text": "Don't worry. You've got hundreds of millions of years before it makes any real difference.",
    "pause": 0.4,
    "shots": [
-    "R: d_drift.png"
+    "R: d_drift.png",
+    "R: c062_0_a.png@@hundreds"
    ]
   },
   {

@@ -23,7 +23,8 @@
 "c004_1_a~close.png"
 ],
 "g006": [
-"d_timeline.png"
+"d_timeline.png",
+"c044_0_a.png@ten"
 ],
 "g007": [
 "n006_0_a.png@tides",
@@ -221,7 +222,8 @@
 "d_month.png"
 ],
 "g049": [
-"d_calendar.png"
+"d_calendar.png",
+"c041_0_a~right.png@dates"
 ],
 "g050": [
 "c043_0_a.png",
@@ -245,10 +247,14 @@
 "c047_1_a.png"
 ],
 "g055": [
-"d_precess.png"
+"d_precess.png",
+"c050_0_a.png@planets",
+"c050_0_a~close.png"
 ],
 "g056": [
-"d_rock.png"
+"d_rock.png",
+"c052_1_a.png@forty",
+"c052_1_a~close.png"
 ],
 "g057": [
 "c050_0_a.png",
@@ -282,7 +288,8 @@
 "c055_1_a.png"
 ],
 "g064": [
-"d_clock.png"
+"d_clock.png",
+"c054_0_a.png@twenty"
 ],
 "g065": [
 "n064_0_a.png"
@@ -403,7 +410,8 @@
 "c063_0_a~close.png"
 ],
 "g091": [
-"d_drift.png"
+"d_drift.png",
+"c062_0_a.png@hundreds"
 ],
 "g092": [
 "c065_0_a.png",
