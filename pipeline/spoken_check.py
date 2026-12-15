@@ -41,7 +41,9 @@ def _expand(tokens):
         outs = [o + list(a) for o in outs for a in alts][:64]
     return outs
 UNITS = {"cm": "centimetres", "km": "kilometres", "mm": "millimetres"}
-SPELLING = {"centimeters": "centimetres", "kilometers": "kilometres", "millimeters": "millimetres", "meters": "metres"}
+SPELLING = {"centimeters": "centimetres", "kilometers": "kilometres", "millimeters": "millimetres", "meters": "metres",
+            # same sound, different spelling (UK/US) or a proper noun Whisper spells by ear
+            "story": "storey", "tons": "tonnes", "ton": "tonne", "siwa": "sihwa", "shiwa": "sihwa"}
 # True homophones (identical pronunciation) that speech-to-text picks between by guessing the meaning.
 HOMOPHONE = {"breaking": "braking", "break": "brake", "breaks": "brakes"}
 # Whisper spells uncommon names by sound; these are the same spoken word. Only names go here, never ordinary words.

@@ -1,77 +1,81 @@
 {
  "title": "What If the Moon Disappeared Tonight?",
  "voice": "chatterbox:michael_onyx40",
- "notes": "What-if scenario format (owner request 2026-12-12). Same deeper voice as canned_story.",
+ "notes": "Revision 3 (owner 2026-12-14/15): Imagine cold open, awe material, ~10 min.",
  "segments": [
   {
-   "text": "Tonight, at exactly midnight, the Moon disappears.",
-   "pause": 0.4,
+   "text": "Imagine you step outside tonight, look up... and the Moon is gone.",
+   "pause": 0.45,
    "shots": [
-    "S: a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse at night under a huge bright full Moon, silver light on the rooftops and the sea, no people",
-    "S: a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night under a bright full Moon, the town lights below, no people",
-    "E: same scene and camera, the Moon is gone, only stars, everything much darker"
+    "B: Byte (the only stickman in an orange cap and teal hoodie) stepping out of the back door into a back garden at night with a wooden fence, a big tree, flowers and a lit cosy house with an open back door, looking up at a huge bright full Moon, curious face",
+    "E: same scene and camera, the Moon is gone, only stars in a dark sky, the character looks up with a shocked open mouth@@gone"
    ],
    "ch": "Cold open"
   },
   {
-   "text": "No explosion. No crash. It's just... gone.",
-   "pause": 0.5,
-   "shots": [
-    "S: a dark starry night sky over the seaside town with an empty round gap where the Moon used to be, no people",
-    "S: a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse at night with no Moon, only faint starlight, dark rooftops and a calm black sea, no people"
-   ]
-  },
-  {
-   "text": "And tomorrow morning? You wake up, the sun rises, and everything seems totally fine.",
-   "pause": 0.35,
-   "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) waking up and stretching in a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town, morning sunlight through the window, happy face",
-    "B: Byte (the only stickman in an orange cap and teal hoodie) opening the curtains of the big window in a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town, a sunny morning over the seaside town, smiling"
-   ]
-  },
-  {
-   "text": "That's the scary part.",
-   "pause": 0.5,
-   "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) frozen mid-yawn at the window of a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town, looking worried at the viewer, morning sunlight"
-   ]
-  },
-  {
-   "text": "Because the Moon isn't just a pretty light in the sky. It's quietly holding a lot of your world together.",
-   "pause": 0.35,
-   "shots": [
-    "D: d_strings | the Earth with the Moon beside it, thin lines from the Moon to small icons: waves, a calendar, a beetle, a tilted axis",
-    "S: a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse in the evening under a big pale Moon, the tide out in the harbour, boats resting on the sand, no people"
-   ]
-  },
-  {
-   "text": "So what actually changes? Tonight, next week, and ten thousand years from now?",
-   "pause": 0.35,
-   "shots": [
-    "D: d_timeline | a long arrow timeline with four stops: tonight, next week, years, 10,000+ years"
-   ]
-  },
-  {
-   "text": "You'll meet lions that wait for dark nights, beetles that steer by moonlight, and a planet that could start to wobble.",
-   "pause": 0.35,
-   "shots": [
-    "D: d_teaser | three icons side by side: a lion silhouette at night, a dung beetle rolling a ball, a tilted wobbling Earth",
-    "S: a lion resting in tall golden grass at dusk on the African savanna, acacia trees behind, no people"
-   ]
-  },
-  {
-   "text": "Let's find out what happens.",
-   "pause": 0.5,
-   "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at dusk next to the telescope, waving at the viewer, the town below"
-   ]
-  },
-  {
-   "text": "Let's start with the first thing you'd notice. The dark.",
+   "text": "No explosion. No flash. Not a single crumb of rock. Just an empty patch of sky where it used to be.",
    "pause": 0.4,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) stepping out of the door of a little cottage beside a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window at night with no Moon, squinting into the dark, starlight only",
-    "S: a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window at night with no Moon, the path almost invisible, one lit window, no people"
+    "R: c000_0_a.png",
+    "R: c001_0_a.png@@crumb",
+    "R: c001_0_a~close.png@@empty"
+   ]
+  },
+  {
+   "text": "Tomorrow morning, the sun still rises. The birds still sing. Everything seems totally fine.",
+   "pause": 0.35,
+   "shots": [
+    "R: c002_1_a.png",
+    "S: two little songbirds singing on a blossoming branch outside a sunny window, the seaside town and sea behind in morning light, no people@@birds",
+    "R: c002_0_a.png@@everything"
+   ]
+  },
+  {
+   "text": "And that's exactly what makes it so creepy.",
+   "pause": 0.5,
+   "shots": [
+    "R: c003_0_a.png",
+    "R: c003_0_a~close.png@@creepy"
+   ]
+  },
+  {
+   "text": "Because that pale light you barely notice is quietly holding a huge part of your world together.",
+   "pause": 0.35,
+   "shots": [
+    "R: c004_1_a.png",
+    "R: d_strings.png@@holding"
+   ]
+  },
+  {
+   "text": "So what actually changes? Tonight? Next week? In ten thousand years?",
+   "pause": 0.35,
+   "shots": [
+    "R: d_timeline.png"
+   ]
+  },
+  {
+   "text": "You'll watch tides taller than a house shrink away, lions wait for the dark, and a whole planet start to wobble.",
+   "pause": 0.35,
+   "shots": [
+    "S: the Bay of Fundy in Canada with tall red sandstone cliffs and tree-topped flowerpot rock pillars standing in the sea at high tide, the sea surging high up the cliffs and around the rock pillars, dramatic evening light, no people@@tides",
+    "R: c006_1_a.png@@lions",
+    "S: the planet Earth in space tilted and wobbling like a spinning top, faint curved motion lines around its axis, black space and stars@@planet"
+   ]
+  },
+  {
+   "text": "So let's switch off the Moon... and find out.",
+   "pause": 0.5,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night with his hand on a big old-fashioned lever switch on a wooden post, a huge full Moon above, the town lights below, cheeky grin",
+    "E: same scene and camera, the lever is pulled down and the Moon is gone, only stars, the sky much darker@@find"
+   ]
+  },
+  {
+   "text": "The first thing you'd notice? The dark.",
+   "pause": 0.4,
+   "shots": [
+    "R: c008_0_a.png",
+    "R: c008_1_a.png@@dark"
    ],
    "ch": "Chapter 1: The first dark night"
   },
@@ -79,85 +83,132 @@
    "text": "Moonlight is just sunlight bouncing off the Moon. Even a full moon is around four hundred thousand times dimmer than the sun.",
    "pause": 0.3,
    "shots": [
-    "D: d_bounce | the Sun on the left, light rays hitting the Moon and bouncing down to a small Earth, label 'about 400,000x dimmer'",
-    "S: a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a full-moon night, the path and fences lit silver by moonlight, long soft shadows, no people"
+    "R: d_bounce.png",
+    "R: c009_1_a.png",
+    "R: c009_1_a~close.png"
    ]
   },
   {
    "text": "But out in the countryside, that faint light is the difference between seeing the path... and seeing nothing.",
    "pause": 0.3,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) walking down the dirt path of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a bright moonlit night, easy to see, calm face",
-    "B: Byte (the only stickman in an orange cap and teal hoodie) on the same dirt path of a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window on a pitch-dark night with no Moon, holding up an old lantern, the lantern is the only light, worried face"
+    "R: c010_0_a.png",
+    "R: c010_1_a.png"
    ]
   },
   {
    "text": "In big cities, you might not notice at all. Street lights already drown out the Moon.",
    "pause": 0.3,
    "shots": [
-    "S: the main street of a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse at night, glowing street lamps, lit shop windows with no writing, cafe tables, no people",
-    "E: same scene and camera, a little closer, the street lamps glowing brighter"
+    "R: c011_0_a.png",
+    "R: c011_0_a~close.png"
    ]
   },
   {
-   "text": "The first people to really panic? Astronomers.",
+   "text": "But here's a strange bonus. Every clear night becomes a perfect night for stars.",
    "pause": 0.35,
    "shots": [
-    "C: nova | Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses, a mint green zip-up hoodie over a short grey skirt, and white sneakers at her desk in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing at night, jumping up with a shocked face"
+    "S: a dark countryside hill with one lone tree at night under a sky packed with thousands of bright stars, no Moon, no people@@perfect"
+   ]
+  },
+  {
+   "text": "Far from the cities, with no moonlight washing out the sky, the Milky Way would blaze overhead. Thousands of stars, the glow of our own galaxy, and shooting stars streaking past.",
+   "pause": 0.35,
+   "shots": [
+    "S: a dark mountain valley at night with the faint orange glow of a distant city on the horizon, a calm lake and pine trees, starry sky, no people",
+    "S: the glowing Milky Way arching across the whole night sky over dark mountains and a still lake reflecting the stars, no people@@milky",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) lying on a picnic blanket on the grass at night, looking up in amazement at a sky full of stars and the Milky Way@@thousands",
+    "S: three bright shooting stars streaking across a starry night sky over a dark pine forest, no people@@shooting"
+   ]
+  },
+  {
+   "text": "And on the darkest nights, the planet Venus can shine so brightly it casts a faint shadow.",
+   "pause": 0.4,
+   "shots": [
+    "S: the planet Venus as a brilliant white point of light low in a dark starry sky over a quiet desert, no people",
+    "S: a faint soft shadow of a tall cactus on pale desert sand at night, lit only by one brilliant star-like point in the sky, no people@@shadow"
+   ]
+  },
+  {
+   "text": "But not everyone's happy. The first people to really panic? Astronomers.",
+   "pause": 0.35,
+   "shots": [
+    "R: c012_0z.png",
+    "R: c012_0_a.png@@panic"
    ]
   },
   {
    "text": "Because right now, scientists fire lasers at mirrors that astronauts left on the Moon, and time how long the light takes to bounce back.",
    "pause": 0.3,
    "shots": [
-    "S: a big observatory dome on a mountain at night shooting a thin green laser beam straight up into the starry sky, no people",
-    "S: grey dusty lunar ground with a small flat metal mirror panel of little round reflectors sitting in the dust, black sky with the Earth, no people"
+    "R: c013_0_a.png",
+    "R: c013_1_a.png",
+    "R: c013_2_a.png"
    ]
   },
   {
    "text": "Tonight, they fire... and nothing comes back.",
    "pause": 0.5,
    "shots": [
-    "C: nova | Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses, a mint green zip-up hoodie over a short grey skirt, and white sneakers in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing staring at a computer screen showing a flat empty line, confused face",
-    "S: the green laser beam shooting from the observatory into a starry sky where the Moon should be, nothing there, no people"
+    "R: c014_0_a.png",
+    "R: c014_1_a.png"
    ]
   },
   {
    "text": "And the twelve people who ever walked on the Moon? Every footprint they left is gone too.",
    "pause": 0.35,
    "shots": [
-    "S: grey dusty lunar ground with a single boot footprint and a small flag pole with a blank white flag, black sky with the Earth in it, no people",
-    "E: same scene and camera, the ground fading away into empty black space"
+    "R: c015_0_a.png",
+    "R: c015_0_a~close.png@@footprint"
    ]
   },
   {
    "text": "Oh, and you can say goodbye to solar eclipses. Forever.",
    "pause": 0.3,
    "shots": [
-    "S: a total solar eclipse over a wide green valley near a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse, the dark disk of the Moon covering the Sun with a glowing ring around it, no people"
+    "R: c016_0_a.png",
+    "R: c016_0_a~close.png@@goodbye"
    ]
   },
   {
    "text": "Because an eclipse is just the Moon getting in the Sun's way. No Moon... no shadow.",
    "pause": 0.35,
    "shots": [
-    "D: d_eclipse | the Sun, the Moon in the middle and the Earth in a line, a cone of shadow from the Moon onto the Earth, then the Moon crossed out",
-    "B: Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod in daylight looking up at a plain bright Sun through dark eclipse glasses, disappointed face"
+    "R: d_eclipse.png",
+    "R: c017_1_a.png"
+   ]
+  },
+  {
+   "text": "And total eclipses only happen because of a wild coincidence. The Sun is about four hundred times wider than the Moon... but also about four hundred times farther away.",
+   "pause": 0.35,
+   "shots": [
+    "S: a total solar eclipse high in a dark daytime sky, a black disc ringed by a glowing white corona, over quiet green hills, no people",
+    "R: d_400.png@@sun"
+   ]
+  },
+  {
+   "text": "So from here, they look exactly the same size. Lose the Moon, and you lose the most perfect show in the sky.",
+   "pause": 0.4,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) wearing dark eclipse glasses on a grassy hill in eerie twilight, looking up at a total solar eclipse in amazement",
+    "S: the same total solar eclipse close up, a perfect black disc and a shimmering white corona with pink flares, dark sky, no people@@lose"
    ]
   },
   {
    "text": "But the dark is just the start. Because the real change is happening in the ocean.",
    "pause": 0.45,
    "shots": [
-    "S: a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at night under stars, small gentle waves, no people"
+    "R: c018_0_a.png",
+    "R: c018_0_a~close.png@@ocean"
    ]
   },
   {
    "text": "Here's something most people get half right. The Moon pulls on the oceans. That's where tides come from.",
    "pause": 0.3,
    "shots": [
-    "D: d_bulge | the Earth with the oceans stretched into an oval bulge pointing at the Moon",
-    "S: a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance on a sunny morning with the tide coming in over the rocks, no people"
+    "R: d_bulge.png",
+    "R: c019_1_a.png@@pulls",
+    "R: c019_2_a.png@@tides"
    ],
    "ch": "Chapter 2: The tides shrink"
   },
@@ -165,197 +216,226 @@
    "text": "But the Sun pulls on them too. Just less than half as hard.",
    "pause": 0.3,
    "shots": [
-    "D: d_tide_bars | two bars: 'Moon' tall, 'Sun' less than half as tall"
+    "R: d_tide_bars.png"
    ]
   },
   {
    "text": "So the tides don't stop. They shrink. High tide gets lower, low tide gets higher, and the beach barely moves.",
    "pause": 0.3,
    "shots": [
-    "S: a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at high tide on a normal day, waves reaching the rocks, no people",
-    "S: a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance on a day with a tiny tide, the waterline barely moved, tide pools half dry, no people",
-    "B: Byte (the only stickman in an orange cap and teal hoodie) standing on a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance looking at a half-dry tide pool, scratching his head"
+    "R: c021_0_a.png",
+    "R: c021_1_a.png",
+    "R: c021_2_a.png"
    ]
   },
   {
-   "text": "Now imagine you're a crab living in a tide pool.",
-   "pause": 0.3,
+   "text": "Now picture the Bay of Fundy in Canada. It has the biggest tides on the planet.",
+   "pause": 0.35,
    "shots": [
-    "S: a tide pool between rocks with a small red crab, starfish, snails and seaweed, sunlight on the water, no people"
+    "S: the Bay of Fundy in Canada with tall red sandstone cliffs and tree-topped flowerpot rock pillars standing in the sea at high tide on a bright day, deep blue water, seabirds in the sky, no people",
+    "S: a wide view across an enormous bay between red cliffs and green forested hills at sunset, the tide flooding in, no people@@biggest"
    ]
   },
   {
-   "text": "Your whole life depends on the sea rushing in and out twice a day. Bringing food, washing away waste.",
-   "pause": 0.3,
+   "text": "Twice a day, about a hundred billion tonnes of seawater rush in and out. That's more than the flow of every river on Earth put together.",
+   "pause": 0.35,
    "shots": [
-    "S: a wave washing into a rocky tide pool full of starfish, mussels and seaweed, splashing foam, no people",
-    "S: the same small red crab in its tide pool waiting in still, warm, half-empty water, no people"
+    "S: a huge rush of tidal seawater pouring into a narrow red-cliffed bay, fast swirling currents and white foam, no people",
+    "R: d_rivers.png@@more"
    ]
   },
   {
-   "text": "And the birds that hunt on the mudflats at low tide? Their dinner table just got a lot smaller.",
-   "pause": 0.3,
+   "text": "The water climbs as high as a four-storey building. Boats that float at breakfast are sitting on the mud by lunch.",
+   "pause": 0.4,
    "shots": [
-    "S: wide muddy flats at low tide with wading birds pecking for food, shallow channels, the seaside town far away, no people",
-    "E: same scene and camera, the mudflats mostly covered by water, the birds standing in the shallows"
+    "R: d_storeys.png",
+    "S: a fishing wharf with very tall wooden pilings at high tide, the water almost at the top of the wharf, colourful fishing boats floating, morning light, no people@@boats",
+    "E: same scene and camera at low tide, the water gone, the same fishing boats now sitting on wet brown mud far below the top of the tall wooden pilings@@sitting"
    ]
   },
   {
-   "text": "Horseshoe crabs, which are older than the dinosaurs, crawl up the beaches to lay their eggs on the highest tides of the year. The ones near a new or full moon.",
-   "pause": 0.3,
+   "text": "In France, the sea races around the island abbey of Mont-Saint-Michel so fast that people say it comes in like a galloping horse.",
+   "pause": 0.35,
    "shots": [
-    "S: a sandy beach at dusk with several horseshoe crabs crawling out of the shallow waves onto the sand, seaweed, no people",
-    "S: a close-up of horseshoe crabs digging in wet sand near the waterline at dusk, small waves behind, no people"
+    "S: Mont-Saint-Michel, a small rocky island in the sea topped by a medieval stone abbey with one tall spire, surrounded by wide shining wet sand flats at sunrise, no people",
+    "S: the tide racing across wide sand flats toward Mont-Saint-Michel, a small rocky island in the sea topped by a medieval stone abbey with one tall spire, a long fast line of foaming water, no people@@races",
+    "S: a white horse galloping through shallow foaming sea water across wet sand flats, spray flying, Mont-Saint-Michel, a small rocky island in the sea topped by a medieval stone abbey with one tall spire in the distance, no people@@galloping"
    ]
   },
   {
-   "text": "Smaller tides make that harder, and the shorebirds that feast on those eggs feel it too.",
-   "pause": 0.3,
+   "text": "Without the Moon, those giant tides would shrink dramatically. The racing water, the boats on the mud... mostly a memory.",
+   "pause": 0.4,
    "shots": [
-    "S: a sandy beach with small shorebirds pecking at tiny green eggs in the sand near the waterline, calm sea, no people"
+    "S: the Bay of Fundy in Canada with tall red sandstone cliffs and tree-topped flowerpot rock pillars standing in the sea with a calm gentle sea and only small ripples around the rock pillars, grey quiet light, no people",
+    "R: d_tide_bars.png@@racing"
+   ]
+  },
+  {
+   "text": "People even turn those tides into electricity. In France, a dam across the River Rance has been making power from the tide since nineteen sixty-six.",
+   "pause": 0.35,
+   "shots": [
+    "S: a long low concrete tidal power dam across a wide river estuary in Brittany, seawater churning through its open gates, a road along the top, old stone town on the shore, no people",
+    "S: inside a tidal power dam, a huge underwater turbine spinning fast in rushing green seawater, bubbles and light beams, no people@@power"
+   ]
+  },
+  {
+   "text": "South Korea's Sihwa Lake plant is even bigger. But without the Moon, machines like these would barely turn.",
+   "pause": 0.4,
+   "shots": [
+    "S: a very long sea wall with a modern tidal power station between a wide calm lake and the open sea, tall city towers far away, sunny day, no people",
+    "S: a huge underwater turbine standing almost still in calm dim water, a few small fish swimming past, no people@@barely"
    ]
   },
   {
    "text": "Even people notice. Ports plan when big ships come in by the tide. Surfers check the tide before they paddle out.",
    "pause": 0.3,
    "shots": [
-    "S: a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse harbour with a big cargo ship waiting outside the harbour wall at low water, no people",
-    "S: a stickman surfer with dot eyes and a small mouth in a green wetsuit carrying a surfboard on a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance, looking at the small waves"
+    "R: c027_0_a.png",
+    "R: c027_1_a.png",
+    "R: c027_2_a.png"
    ]
   },
   {
    "text": "Some scientists even think strong tides helped life crawl out of the sea in the first place. Those huge, rhythmic pools at the edge of the ocean.",
    "pause": 0.3,
    "shots": [
-    "S: an ancient prehistoric shoreline with a strange old fish with stubby fins crawling from a tide pool onto mossy rocks, giant ferns behind, no people",
-    "E: same scene and camera, the fish a little further up the rocks, the tide pool behind it"
+    "R: c028_0_a.png",
+    "R: c028_1_a.png",
+    "R: c028_2_a.png"
    ]
   },
   {
-   "text": "So without the Moon, the coast changes. But the animals that really feel it... live by the light.",
-   "pause": 0.45,
+   "text": "So without the Moon, the coast changes. But some of the most amazing changes... happen in the dark.",
+   "pause": 0.5,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) sitting on the rocks of a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at sunset, looking out at the calm sea, thoughtful face",
-    "S: a coral reef under the sea at night, dark blue water, soft corals and sleeping fish, no people"
+    "S: a dark rocky coast at night under a starry sky with no Moon, gentle waves on the rocks, the lighthouse far away, no people",
+    "S: a dark calm ocean at night under the stars, a faint mysterious glow deep beneath the water, no people@@dark"
    ]
   },
   {
-   "text": "Every year, a few nights after a full moon, corals on the Great Barrier Reef do something incredible.",
-   "pause": 0.3,
+   "text": "Picture the Arctic in winter. The sun doesn't rise for months.",
+   "pause": 0.4,
    "shots": [
-    "S: a colourful coral reef at night in dark blue water, many corals of different shapes, gentle moonlight from above, no people"
+    "S: the frozen Arctic Ocean in the winter polar night, sea ice floes and a snowy coast under a starry sky with green northern lights, no people",
+    "S: the dark Arctic horizon at midday in winter, only a faint deep-blue glow, snow and sea ice, no sun, no people@@sun"
    ],
    "ch": "Chapter 3: Life on Moon time"
   },
   {
-   "text": "They release billions of tiny eggs at the same time. Like an underwater snowstorm.",
-   "pause": 0.3,
+   "text": "And in that endless night, billions of tiny sea creatures rise and sink through the ocean... following the Moon.",
+   "pause": 0.4,
    "shots": [
-    "S: a coral reef at night releasing clouds of tiny pink and white eggs floating up through the water like snow, no people",
-    "E: same scene and camera, even more eggs filling the water like a snowstorm"
+    "S: underwater in the dark Arctic Ocean, a vast cloud of billions of tiny glowing sea creatures like sparkling dust drifting in the deep blue, no people",
+    "S: underwater looking up at a bright full Moon shining down through a gap in the sea ice, its light beams reaching a sparkling cloud of tiny glowing creatures, no people@@following"
    ]
   },
   {
-   "text": "Scientists think moonlight helps them pick the night. Without it, their timing could fall apart.",
-   "pause": 0.35,
+   "text": "When the Moon is bright, they dive deep to hide from hungry fish. When it fades, they drift back up. A migration the size of an ocean.",
+   "pause": 0.4,
    "shots": [
-    "S: a coral reef at night with only a few scattered eggs drifting, dark water, no moonlight, no people"
+    "R: d_plankton.png",
+    "S: a school of silver Arctic cod hunting in dark water lit by moonbeams, a sparkling cloud of tiny glowing creatures sinking away below them, no people@@hungry",
+    "S: the dark Arctic Ocean seen from high above at night, stretching to the horizon between floating sea ice, faint glowing patches under the surface, no people@@migration"
    ]
   },
   {
-   "text": "Then there's the dung beetle. Yes, really.",
-   "pause": 0.3,
+   "text": "No Moon... and that giant underwater dance loses its beat.",
+   "pause": 0.5,
    "shots": [
-    "S: a close-up of a shiny dung beetle on dry savanna ground rolling a big round ball, grass and pebbles around, night, no people"
+    "S: underwater in the pitch-dark Arctic Ocean, the cloud of tiny glowing creatures scattered and drifting every which way, no light from above, no people"
    ]
   },
   {
-   "text": "Some dung beetles roll their ball in a perfectly straight line at night, and they steer by the moonlight.",
-   "pause": 0.3,
+   "text": "Those tiny creatures feed the fish. The fish feed the seals. And the seals feed the polar bears. Pull out the Moon... and the whole chain could feel it.",
+   "pause": 0.45,
    "shots": [
-    "S: a dung beetle rolling its ball in a straight line across sandy ground at night under a bright moon, its track behind it, no people",
-    "S: a dung beetle standing on top of its ball and looking up at a bright moon, savanna night, no people"
-   ]
-  },
-  {
-   "text": "Take the Moon away, and they're stuck with the much fainter glow of the Milky Way. And when clouds cover that, they wander in circles.",
-   "pause": 0.35,
-   "shots": [
-    "S: a dung beetle under a starry sky with the Milky Way glowing faintly, rolling its ball slowly, no moon, no people",
-    "S: a dung beetle on sandy ground at night with a messy looping circular track behind it, a cloudy dark sky with no moon, no people"
+    "S: a school of silver Arctic cod swimming under the sea ice in dark blue water, no people",
+    "S: a grey seal resting on a floating ice floe in the Arctic night under the stars, no people@@seals",
+    "S: a polar bear walking across the sea ice at night under a starry sky with green northern lights, no people@@polar",
+    "S: the same kind of wide Arctic sea ice at night with no Moon, dark and empty, no people@@pull"
    ]
   },
   {
    "text": "And lions? Lions actually hunt better when it's dark.",
    "pause": 0.3,
    "shots": [
-    "S: an African savanna at dusk, a lion crouching in tall golden grass, acacia trees in the distance, no people"
+    "R: c036_0_a.png",
+    "R: c036_0_a~close.png"
    ]
   },
   {
    "text": "One study in Tanzania found lion attacks on people were two to four times more common in the dark nights after a full moon.",
    "pause": 0.3,
    "shots": [
-    "D: d_lions | a moon-phase strip with a lion icon: few attacks before full moon, two to four times more after it",
-    "S: a small village of round huts on the savanna at night, warm firelight, tall grass all around, no people"
+    "R: d_lions.png",
+    "R: c037_1_a.png",
+    "R: c037_1_a~close.png"
    ]
   },
   {
    "text": "So no Moon means more dark nights. And more dark nights... could mean a very good time to be a lion.",
    "pause": 0.4,
    "shots": [
-    "S: a lion with glowing eyes in tall grass on a very dark starry night, the village of huts far away, no people"
+    "R: c038_0_a.png",
+    "R: c038_1_a.png",
+    "R: c038_2_a.png"
    ]
   },
   {
    "text": "Baby sea turtles hatch at night and crawl toward the brightest horizon. Usually, that's moonlight glittering on the sea.",
    "pause": 0.3,
    "shots": [
-    "S: tiny baby sea turtles crawling down a sandy beach toward the sea at night, the water shimmering in moonlight, no people",
-    "E: same scene and camera, the first turtles reaching the waves"
+    "R: c039_0_a.png",
+    "R: c039_1_a.png",
+    "R: c039_0_a~close.png"
    ]
   },
   {
    "text": "Without it, the glow of nearby towns could lead more of them the wrong way. That's already a real problem today.",
    "pause": 0.35,
    "shots": [
-    "S: tiny baby sea turtles on a dark beach crawling away from the sea toward the warm glow of a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse, no people"
+    "R: c040_0_a.png",
+    "R: c040_0_a~close.png",
+    "R: c040_2_a.png"
    ]
   },
   {
    "text": "Even your calendar runs on the Moon. The word month comes from moon.",
    "pause": 0.3,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) at the round table in a warm kitchen with wooden cabinets, a round wooden table, a window with plants and a big paper wall calendar with blank pages, flipping through the big paper wall calendar with blank pages, curious face",
-    "D: d_month | the word MOON turning into MONTH, with a crescent moon"
+    "R: c041_0_a.png",
+    "R: d_month.png"
    ]
   },
   {
    "text": "Ramadan, Chinese New Year, Easter, Diwali. Their dates are all set by the Moon.",
    "pause": 0.3,
    "shots": [
-    "D: d_calendar | four festival icons around a moon: a crescent with a lantern, a red lantern, a decorated egg, an oil lamp"
+    "R: d_calendar.png"
    ]
   },
   {
    "text": "Billions of people would have to rethink their holidays overnight.",
    "pause": 0.3,
    "shots": [
-    "S: three stickmen with dot eyes and a small mouth at a kitchen table with a big blank calendar, one in a red jacket, one in a green wrap, one in a grey cardigan, all scratching their heads, a cosy kitchen with plants"
+    "R: c043_0_a.png",
+    "R: c043_1_a.png"
    ]
   },
   {
    "text": "But all of that is just the first few years. Wait a few thousand... and things get really strange.",
    "pause": 0.45,
    "shots": [
-    "S: a wide view of the Earth from space at night with city lights and no Moon anywhere, stars, no people"
+    "R: c044_0_a.png",
+    "R: c044_0_a~close.png",
+    "R: c044_0_a~right.png"
    ]
   },
   {
    "text": "Right now, the Earth is tilted. About twenty-three and a half degrees.",
    "pause": 0.3,
    "shots": [
-    "D: d_tilt | the Earth on a tilted axis line, angle marked 23.4 degrees, a small Sun to the side"
+    "R: d_tilt.png"
    ],
    "ch": "Chapter 4: The big wobble"
   },
@@ -363,151 +443,321 @@
    "text": "That tilt is why you get seasons. Summer when your half leans toward the sun, winter when it leans away.",
    "pause": 0.3,
    "shots": [
-    "D: d_seasons | the Earth at two sides of the Sun: summer on one side with the north leaning in, winter on the other",
-    "S: a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window in summer with golden fields and green trees, then the same farm in winter covered in snow, split down the middle, no people"
+    "R: d_seasons.png",
+    "R: c046_1_a.png",
+    "R: c046_2_a.png"
    ]
   },
   {
    "text": "And here's the thing. The Moon helps hold that tilt steady. Like a hand on a spinning top.",
    "pause": 0.3,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) kneeling on the floor of a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town, gently touching a spinning wooden top to keep it upright, focused face"
+    "R: c047_0_a.png",
+    "R: c047_1_a.png"
    ]
   },
   {
    "text": "Its pull on the Earth's bulging middle makes our axis turn in a slow, steady circle, so the tugs from other planets can't easily knock it off balance.",
    "pause": 0.3,
    "shots": [
-    "D: d_precess | the Earth with a slightly fat middle, its axis tracing a slow circle like a spinning top, small arrows from Jupiter and Venus bouncing off"
+    "R: d_precess.png"
    ]
   },
   {
    "text": "Today the tilt only rocks between about twenty-two and twenty-four and a half degrees, over forty thousand years.",
    "pause": 0.3,
    "shots": [
-    "D: d_rock | a small arc showing the axis rocking gently between 22.1 and 24.5 degrees, '41,000 years'"
+    "R: d_rock.png"
    ]
   },
   {
    "text": "Now look at Mars. It has no big moon, and its tilt swings much more wildly.",
    "pause": 0.3,
    "shots": [
-    "S: the red planet Mars from space with polar ice caps and two tiny lumpy moons far away, stars, no people",
-    "E: same scene, the camera a little closer to Mars"
+    "R: c050_0_a.png",
+    "R: c050_0_a~close.png"
+   ]
+  },
+  {
+   "text": "Over the last few million years, its tilt has swung between about fifteen and forty-five degrees.",
+   "pause": 0.4,
+   "shots": [
+    "S: the planet Mars in space tilted steeply on its axis, its white polar cap leaning far to one side, black space and stars",
+    "R: c050_0_a~close.png@@forty"
    ]
   },
   {
    "text": "So what happens to a Moonless Earth? Scientists don't fully agree.",
    "pause": 0.3,
    "shots": [
-    "C: nova | Nova, a stickman girl with dot eyes and a small mouth, a purple ponytail, round glasses, a mint green zip-up hoodie over a short grey skirt, and white sneakers arguing with a stickman professor with dot eyes and a small mouth in a brown tweed jacket and a bow tie beside a big globe in a domed observatory room with a giant white telescope, computer desks with screens showing only simple shapes, star charts with no writing"
+    "R: c051_0_b.png",
+    "R: c051_0bz.png"
    ]
   },
   {
    "text": "One famous study said the tilt could swing almost anywhere, from flat to nearly on its side. Newer computer models say it would be slower and gentler. But still bigger than today.",
    "pause": 0.3,
    "shots": [
-    "D: d_models | two dials: an old model with a huge wide swing, a newer model with a smaller swing, both bigger than today",
-    "S: the Earth from space tilted far over on its side with sunlight on one pole, stars, no Moon, no people"
+    "R: d_models.png",
+    "R: c052_1_a.png",
+    "R: c052_1_a~close.png",
+    "R: c052_1_a~right.png"
    ]
   },
   {
    "text": "Either way, over thousands and millions of years, seasons could get much more extreme. Brutal summers. Long, freezing winters.",
    "pause": 0.3,
    "shots": [
-    "S: a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window in a scorching summer, cracked dry fields and a huge sun, no people",
-    "S: a farm with a dirt path between wooden fences, an old red barn and a farmhouse with one lit window buried in deep snow in a long freezing winter blizzard, no people"
+    "R: c053_0_a.png",
+    "R: c053_1_a.png",
+    "R: c053_2_a.png"
    ]
   },
   {
    "text": "And there's one more change you'd never feel. The Moon is slowly braking the Earth's spin.",
    "pause": 0.3,
    "shots": [
-    "S: a spinning Earth in space with faint blue tidal bulges in the oceans, stars behind, no Moon, no people"
+    "R: c054_0_a.png",
+    "R: c054_0_a~close.png"
    ]
   },
   {
    "text": "When the dinosaurs were alive, a day was only about twenty-three and a half hours.",
    "pause": 0.3,
    "shots": [
-    "S: a prehistoric jungle with a long-necked dinosaur eating from tall trees at sunset, a volcano far away, giant ferns, no people",
-    "E: same scene and camera, the sun sinking fast below the horizon"
+    "R: c055_0_a.png",
+    "R: c055_1_a.png"
    ]
   },
   {
    "text": "Without the Moon, the Earth's day would stop stretching. Twenty-four hours... forever.",
    "pause": 0.4,
    "shots": [
-    "D: d_clock | a 24-hour clock face with a padlock on it"
+    "R: d_clock.png"
    ]
   },
   {
-   "text": "Which leaves one last, really big question. Would you even be here?",
+   "text": "Now think about what the Moon has done for people.",
+   "pause": 0.4,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night looking through the big brass telescope at a bright full Moon, the town lights below"
+   ],
+   "ch": "Chapter 5: Our window to space"
+  },
+  {
+   "text": "For thousands of years, it was the only other world you could actually see. Mountains, plains and craters... right there, with your own eyes.",
+   "pause": 0.35,
+   "shots": [
+    "S: ancient standing stones on a grassy hilltop at night under a bright full Moon, no people",
+    "S: the full Moon's face filling the frame, dark grey plains and bright rayed craters in sharp detail, black sky@@mountains"
+   ]
+  },
+  {
+   "text": "In sixteen oh nine, Galileo pointed a telescope at the Moon and saw mountains and craters.",
+   "pause": 0.35,
+   "shots": [
+    "S: Galileo, a stickman astronomer with dot eyes and a small mouth with a grey beard, a dark red Renaissance robe and a black cap, looking through a long wooden telescope from a stone balcony in an old Italian town at night, a bright Moon above",
+    "E: same scene and camera, the character turns toward the viewer, amazed, pointing up at the Moon@@mountains"
+   ]
+  },
+  {
+   "text": "The sky wasn't smooth and perfect after all. It was full of other places. Real worlds, made of rock, like ours.",
+   "pause": 0.4,
+   "shots": [
+    "S: grey dusty cratered ground of the Moon under a black sky, tall jagged mountains and deep craters, the blue Earth rising over the horizon, no people",
+    "S: a red rocky alien planet landscape with towering mountains, sand dunes and a pale pink sky, no people@@real"
+   ]
+  },
+  {
+   "text": "In nineteen sixty-eight, astronauts circling the Moon photographed the Earth rising over its grey horizon. That one picture changed how people saw our fragile planet.",
+   "pause": 0.4,
+   "shots": [
+    "S: the blue and white Earth rising over the grey cratered horizon of the Moon, seen from lunar orbit, black space",
+    "S: an old printed photograph of the Earth rising over the Moon's horizon lying on a wooden table beside a mug of tea, warm lamp light, no people@@changed"
+   ]
+  },
+  {
+   "text": "Then, in nineteen sixty-nine, two people walked on it. Hundreds of millions of people watched it happen.",
+   "pause": 0.35,
+   "shots": [
+    "S: two different stickman astronauts with dot eyes and a small mouth on grey dusty cratered ground of the Moon under a black sky, one with a red stripe on his white spacesuit and one with a blue stripe, round clear helmets showing their white round heads, a lunar lander behind them, the Earth in the black sky",
+    "S: a cosy nineteen-sixties living room at night, an old wooden box television showing a grey picture of the Moon's surface, a sofa and a lamp, no people@@hundreds"
+   ]
+  },
+  {
+   "text": "The race to get there pushed rockets, computers and satellites forward at an incredible speed.",
+   "pause": 0.35,
+   "shots": [
+    "S: a giant white rocket lifting off from a launch tower with roaring fire and huge billowing clouds of smoke, blue sky, no people",
+    "S: a satellite with golden body and big blue solar panels orbiting high above the blue Earth, seen from space@@satellites"
+   ]
+  },
+  {
+   "text": "And now, people are getting ready to go back. This time, to stay.",
+   "pause": 0.4,
+   "shots": [
+    "S: a futuristic Moon base with white domes, solar panels and a small rover on grey dusty cratered ground of the Moon under a black sky, the Earth in the sky, no people"
+   ]
+  },
+  {
+   "text": "Without a Moon, there's no obvious first stop in space. No giant leap. Maybe no space race at all.",
    "pause": 0.45,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) lying on the grass of a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night looking up at the starry sky, thoughtful face",
-    "S: the early Earth from space, glowing hot with volcanoes and lava oceans, stars, no people"
+    "S: an empty rocket launch pad at night under a starry sky with no Moon, quiet and still, no people",
+    "R: c015_0_a.png@@giant"
    ]
+  },
+  {
+   "text": "And there's something else up there. A history book. With no wind, no rain and no oceans, the Moon never erases anything.",
+   "pause": 0.35,
+   "shots": [
+    "S: grey dusty cratered ground of the Moon under a black sky, perfectly still, sharp-edged craters of every size in harsh sunlight, long black shadows, no people",
+    "R: d_no_weather.png@@wind"
+   ]
+  },
+  {
+   "text": "Every crater on its face is a hit from space, kept almost perfectly for billions of years.",
+   "pause": 0.35,
+   "shots": [
+    "S: a fiery meteor streaking down toward the grey cratered surface of the Moon, a bright flash and dust flying where it hits, black sky, no people",
+    "S: a close view of overlapping craters of many sizes on the grey Moon's surface, crisp shadows, black sky, no people@@kept"
+   ]
+  },
+  {
+   "text": "Apollo astronauts brought back three hundred and eighty-two kilograms of Moon rock.",
+   "pause": 0.35,
+   "shots": [
+    "S: grey Moon rocks of many sizes laid out on white trays inside a clean science lab with glove boxes and steel cabinets, no people"
+   ]
+  },
+  {
+   "text": "One of those rocks, from Apollo fourteen, even holds a tiny piece that may have come from Earth itself.",
+   "pause": 0.35,
+   "shots": [
+    "S: a grey Moon rock on a white tray under a magnifying lamp in a clean science lab, microscopes and glass jars around, no people",
+    "S: an extreme close-up of a grey Moon rock with one small pale sparkling crystal chip embedded in it, glowing softly, dark background@@tiny"
+   ]
+  },
+  {
+   "text": "Blasted off our planet around four billion years ago, and kept safe on the Moon. Earth's oldest rocks have mostly been melted or washed away. The Moon kept a copy.",
+   "pause": 0.4,
+   "shots": [
+    "S: a huge asteroid smashing into the young Earth, blasting glowing rocks up into a dark sky, lava fields, no people",
+    "S: a small dark rock fragment tumbling through space toward the big grey Moon, the young Earth glowing behind, seen from space@@kept",
+    "R: c066_0_a.png@@moon"
+   ]
+  },
+  {
+   "text": "Next time you see a thin crescent Moon, look closely at the dark part. It's faintly glowing.",
+   "pause": 0.35,
+   "shots": [
+    "S: a thin bright crescent Moon low over a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse at dusk, the rest of the Moon's disc faintly visible as a soft grey glow, no people",
+    "S: a close view of a thin bright crescent Moon in a deep blue twilight sky, the dark part of the Moon softly glowing grey, no people@@glowing"
+   ]
+  },
+  {
+   "text": "That's sunlight bouncing off the Earth, hitting the Moon, and coming back to you. Leonardo da Vinci figured that out five hundred years ago.",
+   "pause": 0.35,
+   "shots": [
+    "R: d_earthshine.png",
+    "S: Leonardo da Vinci, a stickman artist with dot eyes and a small mouth with a long white beard and a dark red cap, sketching a crescent Moon by candlelight at a wooden desk covered in drawings of circles with no writing, an arched window showing the crescent Moon@@leonardo"
+   ]
+  },
+  {
+   "text": "You're literally seeing Earth's reflection. Lose the Moon, and you lose that mirror too.",
+   "pause": 0.45,
+   "shots": [
+    "S: the thin crescent Moon with its dark side glowing in earthshine, the bright blue Earth shining in the foreground, seen from space",
+    "R: c001_0_a.png@@lose"
+   ]
+  },
+  {
+   "text": "Which leaves the biggest question of all. Would you even be here?",
+   "pause": 0.5,
+   "shots": [
+    "R: c057_0_a.png",
+    "R: c057_0z.png@@would"
+   ],
+   "ch": "Chapter 6: Would we be here?"
   },
   {
    "text": "Most scientists think the Moon was born in a giant crash.",
    "pause": 0.3,
    "shots": [
-    "S: two planets colliding in space, a huge bright flash and a spray of glowing rock, stars, no people"
-   ],
-   "ch": "Chapter 5: Would we be here?"
+    "R: c058_0_a.png",
+    "R: c058_0_a~close.png"
+   ]
   },
   {
    "text": "About four and a half billion years ago, something the size of Mars smashed into the young Earth. The debris became the Moon.",
    "pause": 0.3,
    "shots": [
-    "S: a glowing ring of rocky debris circling the young hot Earth in space, stars, no people",
-    "E: same scene and camera, the debris slowly clumping into a small new moon"
+    "R: c059_0_a.png",
+    "R: c059_1_a.png",
+    "R: c059_0_a~close.png"
+   ]
+  },
+  {
+   "text": "And right after it formed, the Moon was so close it would have looked more than ten times wider in your sky. A whole day lasted just a few hours.",
+   "pause": 0.4,
+   "shots": [
+    "S: a gigantic Moon filling a big part of the sky above a young volcanic Earth landscape with glowing lava rivers and a dark steaming sea, no people",
+    "S: the young Earth spinning fast with swirling clouds and red-hot cracks, a huge nearby Moon beside it, seen from space@@whole"
+   ]
+  },
+  {
+   "text": "Its tides would have been enormous, sweeping far inland.",
+   "pause": 0.4,
+   "shots": [
+    "S: enormous tidal waves surging far over a barren young volcanic coastline under a gigantic Moon, steam rising, no people"
    ]
   },
   {
    "text": "Since then, the Moon has shaped our tides, steadied our seasons, and timed the lives of countless creatures.",
    "pause": 0.3,
    "shots": [
-    "S: a peaceful Earth from space with a crescent Moon beside it, oceans and clouds, stars, no people",
-    "S: a rocky beach below the seaside town with tide pools, seaweed, wet sand and the white lighthouse in the distance at sunset under a rising full Moon, the tide coming in over the rocks, no people"
+    "R: c060_0_a.png",
+    "R: c060_1_a.png"
    ]
   },
   {
    "text": "Take it away now, and life goes on. But it gets darker, stranger and a lot less predictable.",
    "pause": 0.35,
    "shots": [
-    "S: a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse on a moonless night, very dark blue, a few stars reflected in the harbour, no people",
-    "B: Byte (the only stickman in an orange cap and teal hoodie) standing alone on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod on a dark moonless night, looking up at the empty sky, uneasy face"
+    "R: c061_0_a.png",
+    "R: c061_1_a.png"
    ]
   },
   {
    "text": "And here's the twist. The Moon really is leaving. Very, very slowly.",
    "pause": 0.35,
    "shots": [
-    "S: the Earth and the Moon in space with a dotted arrow showing the Moon drifting a little further out, stars, no people"
+    "R: c062_0_a.png",
+    "R: c062_0_a~close.png"
    ]
   },
   {
    "text": "It drifts about three point eight centimetres further away every year. Roughly as fast as your fingernails grow.",
    "pause": 0.3,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) at the desk in a cosy bedroom with a bed with a blue quilt, a bookshelf, a desk with a lamp, plants and a big window over the seaside town holding a small ruler next to his fingernails, a curious smile",
-    "D: d_fingernail | a fingernail and a ruler: '3.8 cm a year'"
+    "R: c063_0_a.png",
+    "R: d_fingernail.png",
+    "R: c063_0_a~close.png"
    ]
   },
   {
    "text": "Don't worry. You've got hundreds of millions of years before it makes any real difference.",
    "pause": 0.4,
    "shots": [
-    "D: d_drift | the Moon on a long slow conveyor arrow, a snail beside it for scale"
+    "R: d_drift.png"
    ]
   },
   {
    "text": "So tonight, if the sky's clear... go outside and look up.",
    "pause": 0.4,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) stepping out of the back door of his house into a garden at night, looking up, a wooden fence, a tree and flowers, the bright full Moon above"
+    "R: c065_0_a.png",
+    "R: c065_0_a~close.png"
    ],
    "ch": "Outro"
   },
@@ -515,26 +765,37 @@
    "text": "That pale little light is doing a lot more for you than you think.",
    "pause": 0.4,
    "shots": [
-    "S: a bright full Moon rising over a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse, silver light on the sea and rooftops, no people",
-    "E: same scene and camera, the Moon a little higher, its light brighter on the sea"
+    "R: c066_0_a.png",
+    "R: c066_1_a.png"
+   ]
+  },
+  {
+   "text": "And part of it was probably once a piece of the Earth itself.",
+   "pause": 0.5,
+   "shots": [
+    "R: c059_0_a.png",
+    "R: c066_0_a.png@@earth"
    ]
   },
   {
    "text": "What other what-if should we try next? Tell me in the comments. And subscribe for more ByteSized AI.",
    "pause": 0.6,
    "shots": [
-    "B: Byte (the only stickman in an orange cap and teal hoodie) sitting on the wooden bench on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night next to the telescope, waving at the viewer, the full Moon above, the town lights below"
+    "R: c067_0_a.png",
+    "R: c067_1_a.png",
+    "R: c067_2_a.png"
    ]
   }
  ],
  "meta": {
-  "hook_line": "Tonight the Moon disappears. Tomorrow everything seems fine... and that's the scary part.",
-  "summary": "A what-if journey through a world with no Moon: darker nights, laser mirrors that stop answering, tides shrinking to less than half, corals and dung beetles losing their timing, lions loving the dark, calendars without months, a planet whose tilt and seasons could start to wobble, and the surprising fact that the Moon really is drifting away.",
+  "hook_line": "Imagine you step outside tonight, look up... and the Moon is gone.",
+  "summary": "A what-if journey through a world with no Moon: blazing starry nights, laser mirrors that stop answering, the end of eclipses, the giant tides of the Bay of Fundy and Mont-Saint-Michel shrinking away, an ocean-sized Arctic migration that loses its beat, lions loving the dark, a wobbling planet, the Moon's history book of craters and a chip of ancient Earth, and the question of whether we'd even be here.",
   "bullets": [
-   "The first dark night (and the lasers that get no echo)",
-   "Why the tides shrink but don't stop",
-   "Corals, dung beetles and lions that live on Moon time",
+   "The first dark night: blazing stars, silent lasers, no more eclipses",
+   "The biggest tides on Earth, and why they'd shrink",
+   "Life on Moon time: the Arctic's moonlight migration, lions and turtles",
    "The big wobble: Earth's tilt and seasons",
+   "Our window to space: Galileo, Apollo and the Moon's history book",
    "Where the Moon came from, and why it's slowly leaving"
   ],
   "sources": [
@@ -545,9 +806,16 @@
    "Laskar, Joutel & Robutel (1993), Nature: Stabilization of the Earth's obliquity by the Moon",
    "Lissauer, Barnes & Chambers (2012), Icarus: Obliquity variations of a moonless Earth",
    "Packer et al. (2011), PLoS ONE: Fear of darkness, the full moon and the nocturnal ecology of African lions",
-   "Dacke et al. (2003), Nature, and (2013), Current Biology: dung beetles orient by moonlight and the Milky Way",
-   "Great Barrier Reef Marine Park Authority: coral spawning",
-   "de Winter et al. (2020), Paleoceanography and Paleoclimatology: 23.5-hour days in the Late Cretaceous"
+   "de Winter et al. (2020), Paleoceanography and Paleoclimatology: 23.5-hour days in the Late Cretaceous",
+   "NOAA Ocean Service and Bay of Fundy Tourism: Bay of Fundy tides (about 100 billion tonnes per tide; range up to 16 m)",
+   "Mont-Saint-Michel tide information (Centre des monuments nationaux)",
+   "EDF: La Rance tidal power station (1966); K-water: Sihwa Lake tidal power station",
+   "Last et al. (2016), Current Biology: Moonlight drives ocean-scale mass vertical migration of zooplankton during the Arctic winter",
+   "NASA: Why total solar eclipses happen (the Sun is about 400 times wider and about 400 times farther away)",
+   "Galileo Galilei, Sidereus Nuncius (1610)",
+   "Bellucci et al. (2019), Earth and Planetary Science Letters: Terrestrial-like zircon in a clast from an Apollo 14 breccia",
+   "Leonardo da Vinci, Codex Leicester (c. 1510): earthshine",
+   "Canup (2004), Icarus: Simulations of a late lunar-forming impact"
   ],
   "cta": "Subscribe to ByteSized AI for more what-ifs and the stories behind everyday things. Which what-if should we try next?",
   "hashtags": [
@@ -566,8 +834,10 @@
    "space facts",
    "science explained",
    "no moon",
-   "dung beetle moonlight",
-   "lunar laser ranging"
+   "lunar laser ranging",
+   "bay of fundy",
+   "earthshine",
+   "apollo 14"
   ],
   "categoryId": 27
  }

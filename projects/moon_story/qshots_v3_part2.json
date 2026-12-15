@@ -1,0 +1,224 @@
+[
+{
+"id": "n039_2",
+"prompt": "the dark Arctic Ocean seen from high above at night, stretching to the horizon between floating sea ice, faint glowing patches under the surface, no people",
+"seg": 39,
+"ref": "blank"
+},
+{
+"id": "n040_0",
+"prompt": "underwater in the pitch-dark Arctic Ocean, the cloud of tiny glowing creatures scattered and drifting every which way, no light from above, no people",
+"seg": 40,
+"ref": "blank"
+},
+{
+"id": "n041_0",
+"prompt": "a school of silver Arctic cod swimming under the sea ice in dark blue water, no people",
+"seg": 41,
+"ref": "blank"
+},
+{
+"id": "n041_1",
+"prompt": "a grey seal resting on a floating ice floe in the Arctic night under the stars, no people",
+"seg": 41,
+"ref": "blank"
+},
+{
+"id": "n041_2",
+"prompt": "a polar bear walking across the sea ice at night under a starry sky with green northern lights, no people",
+"seg": 41,
+"ref": "blank"
+},
+{
+"id": "n041_3",
+"prompt": "the same kind of wide Arctic sea ice at night with no Moon, dark and empty, no people",
+"seg": 41,
+"ref": "blank"
+},
+{
+"id": "n057_0",
+"prompt": "the planet Mars in space tilted steeply on its axis, its white polar cap leaning far to one side, black space and stars",
+"seg": 57,
+"ref": "stick1"
+},
+{
+"id": "n064_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night looking through the big brass telescope at a bright full Moon, the town lights below",
+"seg": 64,
+"ref": "byte1"
+},
+{
+"id": "n065_0",
+"prompt": "ancient standing stones on a grassy hilltop at night under a bright full Moon, no people",
+"seg": 65,
+"ref": "blank"
+},
+{
+"id": "n065_1",
+"prompt": "the full Moon's face filling the frame, dark grey plains and bright rayed craters in sharp detail, black sky",
+"seg": 65,
+"ref": "stick1"
+},
+{
+"id": "n066_0",
+"prompt": "Galileo, a stickman astronomer with dot eyes and a small mouth with a grey beard, a dark red Renaissance robe and a black cap, looking through a long wooden telescope from a stone balcony in an old Italian town at night, a bright Moon above",
+"seg": 66,
+"ref": "stick1"
+},
+{
+"id": "n066_1",
+"prompt": "same scene and camera, the character turns toward the viewer, amazed, pointing up at the Moon",
+"seg": 66,
+"from": "n066_0"
+},
+{
+"id": "n067_0",
+"prompt": "grey dusty cratered ground of the Moon under a black sky, tall jagged mountains and deep craters, the blue Earth rising over the horizon, no people",
+"seg": 67,
+"ref": "blank"
+},
+{
+"id": "n067_1",
+"prompt": "a red rocky alien planet landscape with towering mountains, sand dunes and a pale pink sky, no people",
+"seg": 67,
+"ref": "blank"
+},
+{
+"id": "n068_0",
+"prompt": "the blue and white Earth rising over the grey cratered horizon of the Moon, seen from lunar orbit, black space",
+"seg": 68,
+"ref": "stick1"
+},
+{
+"id": "n068_1",
+"prompt": "an old printed photograph of the Earth rising over the Moon's horizon lying on a wooden table beside a mug of tea, warm lamp light, no people",
+"seg": 68,
+"ref": "blank"
+},
+{
+"id": "n069_0",
+"prompt": "two different stickman astronauts with dot eyes and a small mouth on grey dusty cratered ground of the Moon under a black sky, one with a red stripe on his white spacesuit and one with a blue stripe, round clear helmets showing their white round heads, a lunar lander behind them, the Earth in the black sky",
+"seg": 69,
+"ref": "stick1"
+},
+{
+"id": "n069_1",
+"prompt": "a cosy nineteen-sixties living room at night, an old wooden box television showing a grey picture of the Moon's surface, a sofa and a lamp, no people",
+"seg": 69,
+"ref": "blank"
+},
+{
+"id": "n070_0",
+"prompt": "a giant white rocket lifting off from a launch tower with roaring fire and huge billowing clouds of smoke, blue sky, no people",
+"seg": 70,
+"ref": "blank"
+},
+{
+"id": "n070_1",
+"prompt": "a satellite with golden body and big blue solar panels orbiting high above the blue Earth, seen from space",
+"seg": 70,
+"ref": "stick1"
+},
+{
+"id": "n071_0",
+"prompt": "a futuristic Moon base with white domes, solar panels and a small rover on grey dusty cratered ground of the Moon under a black sky, the Earth in the sky, no people",
+"seg": 71,
+"ref": "blank"
+},
+{
+"id": "n072_0",
+"prompt": "an empty rocket launch pad at night under a starry sky with no Moon, quiet and still, no people",
+"seg": 72,
+"ref": "blank"
+},
+{
+"id": "n073_0",
+"prompt": "grey dusty cratered ground of the Moon under a black sky, perfectly still, sharp-edged craters of every size in harsh sunlight, long black shadows, no people",
+"seg": 73,
+"ref": "blank"
+},
+{
+"id": "n074_0",
+"prompt": "a fiery meteor streaking down toward the grey cratered surface of the Moon, a bright flash and dust flying where it hits, black sky, no people",
+"seg": 74,
+"ref": "blank"
+},
+{
+"id": "n074_1",
+"prompt": "a close view of overlapping craters of many sizes on the grey Moon's surface, crisp shadows, black sky, no people",
+"seg": 74,
+"ref": "blank"
+},
+{
+"id": "n075_0",
+"prompt": "grey Moon rocks of many sizes laid out on white trays inside a clean science lab with glove boxes and steel cabinets, no people",
+"seg": 75,
+"ref": "blank"
+},
+{
+"id": "n076_0",
+"prompt": "a grey Moon rock on a white tray under a magnifying lamp in a clean science lab, microscopes and glass jars around, no people",
+"seg": 76,
+"ref": "blank"
+},
+{
+"id": "n076_1",
+"prompt": "an extreme close-up of a grey Moon rock with one small pale sparkling crystal chip embedded in it, glowing softly, dark background",
+"seg": 76,
+"ref": "stick1"
+},
+{
+"id": "n077_0",
+"prompt": "a huge asteroid smashing into the young Earth, blasting glowing rocks up into a dark sky, lava fields, no people",
+"seg": 77,
+"ref": "blank"
+},
+{
+"id": "n077_1",
+"prompt": "a small dark rock fragment tumbling through space toward the big grey Moon, the young Earth glowing behind, seen from space",
+"seg": 77,
+"ref": "stick1"
+},
+{
+"id": "n078_0",
+"prompt": "a thin bright crescent Moon low over a quiet seaside town with stone houses, a small harbour with fishing boats and a plain white lighthouse at dusk, the rest of the Moon's disc faintly visible as a soft grey glow, no people",
+"seg": 78,
+"ref": "blank"
+},
+{
+"id": "n078_1",
+"prompt": "a close view of a thin bright crescent Moon in a deep blue twilight sky, the dark part of the Moon softly glowing grey, no people",
+"seg": 78,
+"ref": "blank"
+},
+{
+"id": "n079_1",
+"prompt": "Leonardo da Vinci, a stickman artist with dot eyes and a small mouth with a long white beard and a dark red cap, sketching a crescent Moon by candlelight at a wooden desk covered in drawings of circles with no writing, an arched window showing the crescent Moon",
+"seg": 79,
+"ref": "stick1"
+},
+{
+"id": "n080_0",
+"prompt": "the thin crescent Moon with its dark side glowing in earthshine, the bright blue Earth shining in the foreground, seen from space",
+"seg": 80,
+"ref": "stick1"
+},
+{
+"id": "n084_0",
+"prompt": "a gigantic Moon filling a big part of the sky above a young volcanic Earth landscape with glowing lava rivers and a dark steaming sea, no people",
+"seg": 84,
+"ref": "blank"
+},
+{
+"id": "n084_1",
+"prompt": "the young Earth spinning fast with swirling clouds and red-hot cracks, a huge nearby Moon beside it, seen from space",
+"seg": 84,
+"ref": "stick1"
+},
+{
+"id": "n085_0",
+"prompt": "enormous tidal waves surging far over a barren young volcanic coastline under a gigantic Moon, steam rising, no people",
+"seg": 85,
+"ref": "blank"
+}
+]

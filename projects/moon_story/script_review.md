@@ -1,30 +1,30 @@
-# What If the Moon Disappeared Tonight?
+# What If the Moon Disappeared Tonight? (revision 3)
 
-1101 words, about 6.7 minutes
+1672 words, about 9.7 minutes
 
 
 ## Cold open
 
-Tonight, at exactly midnight, the Moon disappears.
+Imagine you step outside tonight, look up... and the Moon is gone.
 
-No explosion. No crash. It's just... gone.
+No explosion. No flash. Not a single crumb of rock. Just an empty patch of sky where it used to be.
 
-And tomorrow morning? You wake up, the sun rises, and everything seems totally fine.
+Tomorrow morning, the sun still rises. The birds still sing. Everything seems totally fine.
 
-That's the scary part.
+And that's exactly what makes it so creepy.
 
-Because the Moon isn't just a pretty light in the sky. It's quietly holding a lot of your world together.
+Because that pale light you barely notice is quietly holding a huge part of your world together.
 
-So what actually changes? Tonight, next week, and ten thousand years from now?
+So what actually changes? Tonight? Next week? In ten thousand years?
 
-You'll meet lions that wait for dark nights, beetles that steer by moonlight, and a planet that could start to wobble.
+You'll watch tides taller than a house shrink away, lions wait for the dark, and a whole planet start to wobble.
 
-Let's find out what happens.
+So let's switch off the Moon... and find out.
 
 
 ## Chapter 1: The first dark night
 
-Let's start with the first thing you'd notice. The dark.
+The first thing you'd notice? The dark.
 
 Moonlight is just sunlight bouncing off the Moon. Even a full moon is around four hundred thousand times dimmer than the sun.
 
@@ -32,7 +32,13 @@ But out in the countryside, that faint light is the difference between seeing th
 
 In big cities, you might not notice at all. Street lights already drown out the Moon.
 
-The first people to really panic? Astronomers.
+But here's a strange bonus. Every clear night becomes a perfect night for stars.
+
+Far from the cities, with no moonlight washing out the sky, the Milky Way would blaze overhead. Thousands of stars, the glow of our own galaxy, and shooting stars streaking past.
+
+And on the darkest nights, the planet Venus can shine so brightly it casts a faint shadow.
+
+But not everyone's happy. The first people to really panic? Astronomers.
 
 Because right now, scientists fire lasers at mirrors that astronauts left on the Moon, and time how long the light takes to bounce back.
 
@@ -43,6 +49,10 @@ And the twelve people who ever walked on the Moon? Every footprint they left is 
 Oh, and you can say goodbye to solar eclipses. Forever.
 
 Because an eclipse is just the Moon getting in the Sun's way. No Moon... no shadow.
+
+And total eclipses only happen because of a wild coincidence. The Sun is about four hundred times wider than the Moon... but also about four hundred times farther away.
+
+So from here, they look exactly the same size. Lose the Moon, and you lose the most perfect show in the sky.
 
 But the dark is just the start. Because the real change is happening in the ocean.
 
@@ -55,36 +65,38 @@ But the Sun pulls on them too. Just less than half as hard.
 
 So the tides don't stop. They shrink. High tide gets lower, low tide gets higher, and the beach barely moves.
 
-Now imagine you're a crab living in a tide pool.
+Now picture the Bay of Fundy in Canada. It has the biggest tides on the planet.
 
-Your whole life depends on the sea rushing in and out twice a day. Bringing food, washing away waste.
+Twice a day, about a hundred billion tonnes of seawater rush in and out. That's more than the flow of every river on Earth put together.
 
-And the birds that hunt on the mudflats at low tide? Their dinner table just got a lot smaller.
+The water climbs as high as a four-storey building. Boats that float at breakfast are sitting on the mud by lunch.
 
-Horseshoe crabs, which are older than the dinosaurs, crawl up the beaches to lay their eggs on the highest tides of the year. The ones near a new or full moon.
+In France, the sea races around the island abbey of Mont-Saint-Michel so fast that people say it comes in like a galloping horse.
 
-Smaller tides make that harder, and the shorebirds that feast on those eggs feel it too.
+Without the Moon, those giant tides would shrink dramatically. The racing water, the boats on the mud... mostly a memory.
+
+People even turn those tides into electricity. In France, a dam across the River Rance has been making power from the tide since nineteen sixty-six.
+
+South Korea's Sihwa Lake plant is even bigger. But without the Moon, machines like these would barely turn.
 
 Even people notice. Ports plan when big ships come in by the tide. Surfers check the tide before they paddle out.
 
 Some scientists even think strong tides helped life crawl out of the sea in the first place. Those huge, rhythmic pools at the edge of the ocean.
 
-So without the Moon, the coast changes. But the animals that really feel it... live by the light.
+So without the Moon, the coast changes. But some of the most amazing changes... happen in the dark.
 
 
 ## Chapter 3: Life on Moon time
 
-Every year, a few nights after a full moon, corals on the Great Barrier Reef do something incredible.
+Picture the Arctic in winter. The sun doesn't rise for months.
 
-They release billions of tiny eggs at the same time. Like an underwater snowstorm.
+And in that endless night, billions of tiny sea creatures rise and sink through the ocean... following the Moon.
 
-Scientists think moonlight helps them pick the night. Without it, their timing could fall apart.
+When the Moon is bright, they dive deep to hide from hungry fish. When it fades, they drift back up. A migration the size of an ocean.
 
-Then there's the dung beetle. Yes, really.
+No Moon... and that giant underwater dance loses its beat.
 
-Some dung beetles roll their ball in a perfectly straight line at night, and they steer by the moonlight.
-
-Take the Moon away, and they're stuck with the much fainter glow of the Milky Way. And when clouds cover that, they wander in circles.
+Those tiny creatures feed the fish. The fish feed the seals. And the seals feed the polar bears. Pull out the Moon... and the whole chain could feel it.
 
 And lions? Lions actually hunt better when it's dark.
 
@@ -119,6 +131,8 @@ Today the tilt only rocks between about twenty-two and twenty-four and a half de
 
 Now look at Mars. It has no big moon, and its tilt swings much more wildly.
 
+Over the last few million years, its tilt has swung between about fifteen and forty-five degrees.
+
 So what happens to a Moonless Earth? Scientists don't fully agree.
 
 One famous study said the tilt could swing almost anywhere, from flat to nearly on its side. Newer computer models say it would be slower and gentler. But still bigger than today.
@@ -131,14 +145,55 @@ When the dinosaurs were alive, a day was only about twenty-three and a half hour
 
 Without the Moon, the Earth's day would stop stretching. Twenty-four hours... forever.
 
-Which leaves one last, really big question. Would you even be here?
+
+## Chapter 5: Our window to space
+
+Now think about what the Moon has done for people.
+
+For thousands of years, it was the only other world you could actually see. Mountains, plains and craters... right there, with your own eyes.
+
+In sixteen oh nine, Galileo pointed a telescope at the Moon and saw mountains and craters.
+
+The sky wasn't smooth and perfect after all. It was full of other places. Real worlds, made of rock, like ours.
+
+In nineteen sixty-eight, astronauts circling the Moon photographed the Earth rising over its grey horizon. That one picture changed how people saw our fragile planet.
+
+Then, in nineteen sixty-nine, two people walked on it. Hundreds of millions of people watched it happen.
+
+The race to get there pushed rockets, computers and satellites forward at an incredible speed.
+
+And now, people are getting ready to go back. This time, to stay.
+
+Without a Moon, there's no obvious first stop in space. No giant leap. Maybe no space race at all.
+
+And there's something else up there. A history book. With no wind, no rain and no oceans, the Moon never erases anything.
+
+Every crater on its face is a hit from space, kept almost perfectly for billions of years.
+
+Apollo astronauts brought back three hundred and eighty-two kilograms of Moon rock.
+
+One of those rocks, from Apollo fourteen, even holds a tiny piece that may have come from Earth itself.
+
+Blasted off our planet around four billion years ago, and kept safe on the Moon. Earth's oldest rocks have mostly been melted or washed away. The Moon kept a copy.
+
+Next time you see a thin crescent Moon, look closely at the dark part. It's faintly glowing.
+
+That's sunlight bouncing off the Earth, hitting the Moon, and coming back to you. Leonardo da Vinci figured that out five hundred years ago.
+
+You're literally seeing Earth's reflection. Lose the Moon, and you lose that mirror too.
 
 
-## Chapter 5: Would we be here?
+## Chapter 6: Would we be here?
+
+Which leaves the biggest question of all. Would you even be here?
 
 Most scientists think the Moon was born in a giant crash.
 
 About four and a half billion years ago, something the size of Mars smashed into the young Earth. The debris became the Moon.
+
+And right after it formed, the Moon was so close it would have looked more than ten times wider in your sky. A whole day lasted just a few hours.
+
+Its tides would have been enormous, sweeping far inland.
 
 Since then, the Moon has shaped our tides, steadied our seasons, and timed the lives of countless creatures.
 
@@ -157,6 +212,8 @@ So tonight, if the sky's clear... go outside and look up.
 
 That pale little light is doing a lot more for you than you think.
 
+And part of it was probably once a piece of the Earth itself.
+
 What other what-if should we try next? Tell me in the comments. And subscribe for more ByteSized AI.
 
 
@@ -169,6 +226,13 @@ What other what-if should we try next? Tell me in the comments. And subscribe fo
 - Laskar, Joutel & Robutel (1993), Nature: Stabilization of the Earth's obliquity by the Moon
 - Lissauer, Barnes & Chambers (2012), Icarus: Obliquity variations of a moonless Earth
 - Packer et al. (2011), PLoS ONE: Fear of darkness, the full moon and the nocturnal ecology of African lions
-- Dacke et al. (2003), Nature, and (2013), Current Biology: dung beetles orient by moonlight and the Milky Way
-- Great Barrier Reef Marine Park Authority: coral spawning
 - de Winter et al. (2020), Paleoceanography and Paleoclimatology: 23.5-hour days in the Late Cretaceous
+- NOAA Ocean Service and Bay of Fundy Tourism: Bay of Fundy tides (about 100 billion tonnes per tide; range up to 16 m)
+- Mont-Saint-Michel tide information (Centre des monuments nationaux)
+- EDF: La Rance tidal power station (1966); K-water: Sihwa Lake tidal power station
+- Last et al. (2016), Current Biology: Moonlight drives ocean-scale mass vertical migration of zooplankton during the Arctic winter
+- NASA: Why total solar eclipses happen (the Sun is about 400 times wider and about 400 times farther away)
+- Galileo Galilei, Sidereus Nuncius (1610)
+- Bellucci et al. (2019), Earth and Planetary Science Letters: Terrestrial-like zircon in a clast from an Apollo 14 breccia
+- Leonardo da Vinci, Codex Leicester (c. 1510): earthshine
+- Canup (2004), Icarus: Simulations of a late lunar-forming impact

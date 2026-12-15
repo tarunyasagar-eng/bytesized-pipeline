@@ -94,14 +94,14 @@ LION = lambda cx, cy: ("".join(f'<path d="M{cx} {cy} L{cx + 70*math.cos(k*math.p
 
 # 4 d_strings: the Moon quietly holds your world together
 b = earth(480, 600, 250) + moon(1180, 560, 120)
-for (x, y, inner) in ((1500, 330, WAVE(1500, 310)), (1700, 600, CAL(1700, 600)), (1500, 860, BEETLE(1500, 850)), (1050, 900, TILT(1050, 900))):
+for (x, y, inner) in ((1500, 330, WAVE(1500, 310)), (1700, 600, CAL(1700, 600)), (1500, 860, f'<g transform="translate(1500 860) scale(1.1) translate(-1500 -860)">{LION(1500, 860)}</g>'), (1050, 900, TILT(1050, 900))):
     b += f'<line x1="1180" y1="560" x2="{x}" y2="{y}" stroke="#fff" stroke-width="3" stroke-dasharray="6 8" opacity="0.8"/>'
     b += icon_circle(x, y, 95, inner)
 page(out("d_strings"), "THE MOON'S QUIET JOBS", bg_space(4), b)
 
 # 5 d_timeline
 b = '<line x1="180" y1="560" x2="1760" y2="560" stroke="#fff" stroke-width="14" stroke-linecap="round" marker-end="url(#aw)"/>'
-for k, (x, t, inner) in enumerate(((300, "TONIGHT", moon(300, 430, 70)), (720, "NEXT WEEK", WAVE(720, 420)), (1140, "YEARS", BEETLE(1140, 420)), (1560, "10,000+ YEARS", TILT(1560, 420)))):
+for k, (x, t, inner) in enumerate(((300, "TONIGHT", moon(300, 430, 70)), (720, "NEXT WEEK", WAVE(720, 420)), (1140, "YEARS", LION(1140, 420)), (1560, "10,000+ YEARS", TILT(1560, 420)))):
     b += f'<circle cx="{x}" cy="560" r="26" fill="#ffd14a" stroke="{K}" stroke-width="6"/>' + inner + label(x, 680, t, 52)
 b += f'<line x1="232" y1="388" x2="368" y2="472" stroke="#d1495b" stroke-width="14" stroke-linecap="round"/>'
 page(out("d_timeline"), "WHAT CHANGES, AND WHEN?", bg_space(5), b)
@@ -255,4 +255,70 @@ b += ('<g filter="url(#sh)"><path d="M930 930 q-10 -50 40 -60 l230 0 q40 0 40 30
 b += label(1110, 1000, "SLOWER THAN A SNAIL", 46, "#ffe27a")
 b += label(960, 300, "HUNDREDS OF MILLIONS OF YEARS", 56)
 page(out("d_drift"), "NO NEED TO PANIC", bg_space(64), b)
+
+# ---------------- revision 2 (owner 2026-12-14): no beetles, awe material ----------------
+# d_400: the eclipse coincidence
+b = sun(1500, 520, 300) + moon(560, 520, 75)
+b += '<circle cx="150" cy="520" r="34" fill="#fff" stroke="#1b1420" stroke-width="6"/><circle cx="160" cy="520" r="14" fill="#1b1420"/>'
+for y in (445, 595):
+    b += f'<line x1="184" y1="520" x2="1500" y2="{520 + (y - 520) * 4:.0f}" stroke="#ffe27a" stroke-width="4" stroke-dasharray="14 10" opacity="0.8"/>'
+b += label(560, 690, "400x SMALLER", 48) + label(1500, 900, "400x FARTHER AWAY", 48, "#ffe27a")
+page(out("d_400"), "A PERFECT COINCIDENCE", bg_space(70), b)
+
+# d_rivers: one Fundy tide vs all the world's rivers
+b = ('<g filter="url(#sh)"><path d="M260 860 q120 -420 360 -470 q160 -30 240 90 q-140 -40 -200 60 q120 -40 160 40 l40 280 z" fill="#4fb3ff" stroke="#0d2f66" stroke-width="8"/></g>')
+b += label(560, 960, "ONE BAY OF FUNDY TIDE", 50, "#7fd0ff")
+for k in range(7):
+    b += f'<path d="M{1180 + k*60} 300 q-40 140 20 280 q50 120 -10 280" stroke="#7fd0ff" stroke-width="10" fill="none" opacity="0.85" stroke-linecap="round"/>'
+b += label(1360, 960, "EVERY RIVER ON EARTH", 50)
+b += '<path d="M900 480 L1040 600 L900 720" stroke="#1b1420" stroke-width="44" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M900 480 L1040 600 L900 720" stroke="#ffe27a" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+page(out("d_rivers"), "TWICE A DAY", bg_space(71), b)
+
+# d_storeys: tide range as tall as a four-storey building
+b = '<rect x="0" y="830" width="1920" height="250" fill="#6b4a2a"/>'
+b += '<g filter="url(#sh)"><rect x="760" y="330" width="400" height="500" fill="#e9d3a8" stroke="#1b1420" stroke-width="8"/>'
+for f in range(4):
+    for w in range(3):
+        b += f'<rect x="{800 + w*120}" y="{360 + f*120}" width="80" height="70" fill="#7fd0ff" stroke="#1b1420" stroke-width="5"/>'
+    b += f'<line x1="760" y1="{450 + f*120}" x2="1160" y2="{450 + f*120}" stroke="#1b1420" stroke-width="4"/>'
+b += '<path d="M730 330 L960 230 L1190 330 Z" fill="#c0503a" stroke="#1b1420" stroke-width="8"/></g>'
+b += '<rect x="200" y="330" width="420" height="500" fill="#4fb3ff" opacity="0.55"/><rect x="1300" y="790" width="420" height="40" fill="#4fb3ff" opacity="0.55"/>'
+b += label(410, 300, "HIGH TIDE", 54, "#7fd0ff") + label(1510, 760, "LOW TIDE", 54, "#7fd0ff")
+b += arrow(660, 820, 660, 345, "#ffe27a", 12) + arrow(660, 345, 660, 820, "#ffe27a", 12)
+b += gold_plaque(960, 960, "UP TO 16 METRES", 52)
+page(out("d_storeys"), "THE BIGGEST TIDES ON EARTH", bg_space(72), b)
+
+# d_plankton: moon up -> deep, moon down -> shallow
+b = '<rect x="0" y="380" width="1920" height="700" fill="#0d3a66" opacity="0.85"/><line x1="0" y1="380" x2="1920" y2="380" stroke="#7fd0ff" stroke-width="8"/>'
+b += '<line x1="960" y1="200" x2="960" y2="1000" stroke="#fff" stroke-width="4" stroke-dasharray="12 10" opacity="0.6"/>'
+b += moon(300, 250, 60) + label(480, 330, "MOON UP", 48)
+b += label(1440, 330, "MOON DOWN", 48, "#ffe27a")
+import random as _r
+rr = _r.Random(8)
+for _ in range(90):
+    b += f'<circle cx="{rr.gauss(480, 140):.0f}" cy="{rr.gauss(800, 50):.0f}" r="{rr.choice((5,7,9))}" fill="#9ff7d0" opacity="0.85"/>'
+    b += f'<circle cx="{rr.gauss(1440, 140):.0f}" cy="{rr.gauss(470, 40):.0f}" r="{rr.choice((5,7,9))}" fill="#9ff7d0" opacity="0.85"/>'
+b += arrow(260, 470, 260, 760, "#ffe27a", 12) + arrow(1660, 800, 1660, 500, "#ffe27a", 12)
+page(out("d_plankton"), "THE MOONLIGHT MIGRATION", bg_space(73), b)
+
+# d_no_weather: no wind, no rain, no oceans -> craters stay
+b = '<ellipse cx="960" cy="700" rx="620" ry="170" fill="#8a8f9c" stroke="#1b1420" stroke-width="8"/>'
+for cx, cy, r in ((760, 690, 90), (1110, 720, 60), (960, 640, 40), (1260, 660, 30)):
+    b += f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r*0.4:.0f}" fill="#6b707c" stroke="#1b1420" stroke-width="5"/>'
+icons = ((520, 330, '<path d="M470 320 h90 a25 25 0 1 0 -25 -25 M470 350 h120 a25 25 0 1 1 -25 25" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/>'),
+         (960, 330, '<path d="M910 330 a50 50 0 0 1 100 0 z" fill="#cfd6ff"/><path d="M930 360 l-10 30 M960 360 l-10 30 M990 360 l-10 30" stroke="#7fd0ff" stroke-width="8" stroke-linecap="round"/>'),
+         (1400, 330, WAVE(1400, 315)))
+for x, y, inner in icons:
+    b += icon_circle(x, y, 95, inner) + f'<line x1="{x-70}" y1="{y-70}" x2="{x+70}" y2="{y+70}" stroke="#d1495b" stroke-width="18" stroke-linecap="round"/>'
+b += label(960, 960, "NOTHING WEARS THE CRATERS AWAY", 52, "#ffe27a")
+page(out("d_no_weather"), "THE MOON NEVER FORGETS", bg_space(74), b)
+
+# d_earthshine: Sun -> Earth -> Moon -> you
+b = sun(220, 300, 130) + earth(1000, 300, 170) + moon(1640, 760, 110)
+b += '<path d="M1640 760 m0 -110 a110 110 0 0 1 0 220 a70 110 0 0 0 0 -220" fill="#fffbe0"/>'
+b += arrow(370, 300, 800, 300, "#ffe27a", 10) + arrow(1150, 400, 1520, 680, "#7fd0ff", 10, "18 12")
+b += arrow(1540, 820, 1040, 900, "#cfd6ff", 8, "14 10")
+b += '<circle cx="960" cy="905" r="34" fill="#fff" stroke="#1b1420" stroke-width="6"/><circle cx="950" cy="905" r="14" fill="#1b1420"/>'
+b += label(1330, 470, "EARTHSHINE", 54, "#7fd0ff")
+page(out("d_earthshine"), "EARTH'S REFLECTION", bg_space(75), b)
 print("cards written:", len(os.listdir(D)))

@@ -1,0 +1,224 @@
+[
+{
+"id": "n000_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) stepping out of the back door into a back garden at night with a wooden fence, a big tree, flowers and a lit cosy house with an open back door, looking up at a huge bright full Moon, curious face",
+"seg": 0,
+"ref": "byte1"
+},
+{
+"id": "n000_1",
+"prompt": "same scene and camera, the Moon is gone, only stars in a dark sky, the character looks up with a shocked open mouth",
+"seg": 0,
+"from": "n000_0"
+},
+{
+"id": "n002_1",
+"prompt": "two little songbirds singing on a blossoming branch outside a sunny window, the seaside town and sea behind in morning light, no people",
+"seg": 2,
+"ref": "blank"
+},
+{
+"id": "n006_0",
+"prompt": "the Bay of Fundy in Canada with tall red sandstone cliffs and tree-topped flowerpot rock pillars standing in the sea at high tide, the sea surging high up the cliffs and around the rock pillars, dramatic evening light, no people",
+"seg": 6,
+"ref": "blank"
+},
+{
+"id": "n006_2",
+"prompt": "the planet Earth in space tilted and wobbling like a spinning top, faint curved motion lines around its axis, black space and stars",
+"seg": 6,
+"ref": "stick1"
+},
+{
+"id": "n007_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night with his hand on a big old-fashioned lever switch on a wooden post, a huge full Moon above, the town lights below, cheeky grin",
+"seg": 7,
+"ref": "byte1"
+},
+{
+"id": "n007_1",
+"prompt": "same scene and camera, the lever is pulled down and the Moon is gone, only stars, the sky much darker",
+"seg": 7,
+"from": "n007_0"
+},
+{
+"id": "n012_0",
+"prompt": "a dark countryside hill with one lone tree at night under a sky packed with thousands of bright stars, no Moon, no people",
+"seg": 12,
+"ref": "blank"
+},
+{
+"id": "n013_0",
+"prompt": "a dark mountain valley at night with the faint orange glow of a distant city on the horizon, a calm lake and pine trees, starry sky, no people",
+"seg": 13,
+"ref": "blank"
+},
+{
+"id": "n013_1",
+"prompt": "the glowing Milky Way arching across the whole night sky over dark mountains and a still lake reflecting the stars, no people",
+"seg": 13,
+"ref": "blank"
+},
+{
+"id": "n013_2",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) lying on a picnic blanket on the grass at night, looking up in amazement at a sky full of stars and the Milky Way",
+"seg": 13,
+"ref": "byte1"
+},
+{
+"id": "n013_3",
+"prompt": "three bright shooting stars streaking across a starry night sky over a dark pine forest, no people",
+"seg": 13,
+"ref": "blank"
+},
+{
+"id": "n014_0",
+"prompt": "the planet Venus as a brilliant white point of light low in a dark starry sky over a quiet desert, no people",
+"seg": 14,
+"ref": "blank"
+},
+{
+"id": "n014_1",
+"prompt": "a faint soft shadow of a tall cactus on pale desert sand at night, lit only by one brilliant star-like point in the sky, no people",
+"seg": 14,
+"ref": "blank"
+},
+{
+"id": "n021_0",
+"prompt": "a total solar eclipse high in a dark daytime sky, a black disc ringed by a glowing white corona, over quiet green hills, no people",
+"seg": 21,
+"ref": "blank"
+},
+{
+"id": "n022_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) wearing dark eclipse glasses on a grassy hill in eerie twilight, looking up at a total solar eclipse in amazement",
+"seg": 22,
+"ref": "byte1"
+},
+{
+"id": "n022_1",
+"prompt": "the same total solar eclipse close up, a perfect black disc and a shimmering white corona with pink flares, dark sky, no people",
+"seg": 22,
+"ref": "blank"
+},
+{
+"id": "n027_0",
+"prompt": "the Bay of Fundy in Canada with tall red sandstone cliffs and tree-topped flowerpot rock pillars standing in the sea at high tide on a bright day, deep blue water, seabirds in the sky, no people",
+"seg": 27,
+"ref": "blank"
+},
+{
+"id": "n027_1",
+"prompt": "a wide view across an enormous bay between red cliffs and green forested hills at sunset, the tide flooding in, no people",
+"seg": 27,
+"ref": "blank"
+},
+{
+"id": "n028_0",
+"prompt": "a huge rush of tidal seawater pouring into a narrow red-cliffed bay, fast swirling currents and white foam, no people",
+"seg": 28,
+"ref": "blank"
+},
+{
+"id": "n029_1",
+"prompt": "a fishing wharf with very tall wooden pilings at high tide, the water almost at the top of the wharf, colourful fishing boats floating, morning light, no people",
+"seg": 29,
+"ref": "blank"
+},
+{
+"id": "n029_2",
+"prompt": "same scene and camera at low tide, the water gone, the same fishing boats now sitting on wet brown mud far below the top of the tall wooden pilings",
+"seg": 29,
+"from": "n029_1"
+},
+{
+"id": "n030_0",
+"prompt": "Mont-Saint-Michel, a small rocky island in the sea topped by a medieval stone abbey with one tall spire, surrounded by wide shining wet sand flats at sunrise, no people",
+"seg": 30,
+"ref": "blank"
+},
+{
+"id": "n030_1",
+"prompt": "the tide racing across wide sand flats toward Mont-Saint-Michel, a small rocky island in the sea topped by a medieval stone abbey with one tall spire, a long fast line of foaming water, no people",
+"seg": 30,
+"ref": "blank"
+},
+{
+"id": "n030_2",
+"prompt": "a white horse galloping through shallow foaming sea water across wet sand flats, spray flying, Mont-Saint-Michel, a small rocky island in the sea topped by a medieval stone abbey with one tall spire in the distance, no people",
+"seg": 30,
+"ref": "blank"
+},
+{
+"id": "n031_0",
+"prompt": "the Bay of Fundy in Canada with tall red sandstone cliffs and tree-topped flowerpot rock pillars standing in the sea with a calm gentle sea and only small ripples around the rock pillars, grey quiet light, no people",
+"seg": 31,
+"ref": "blank"
+},
+{
+"id": "n032_0",
+"prompt": "a long low concrete tidal power dam across a wide river estuary in Brittany, seawater churning through its open gates, a road along the top, old stone town on the shore, no people",
+"seg": 32,
+"ref": "blank"
+},
+{
+"id": "n032_1",
+"prompt": "inside a tidal power dam, a huge underwater turbine spinning fast in rushing green seawater, bubbles and light beams, no people",
+"seg": 32,
+"ref": "blank"
+},
+{
+"id": "n033_0",
+"prompt": "a very long sea wall with a modern tidal power station between a wide calm lake and the open sea, tall city towers far away, sunny day, no people",
+"seg": 33,
+"ref": "blank"
+},
+{
+"id": "n033_1",
+"prompt": "a huge underwater turbine standing almost still in calm dim water, a few small fish swimming past, no people",
+"seg": 33,
+"ref": "blank"
+},
+{
+"id": "n036_0",
+"prompt": "a dark rocky coast at night under a starry sky with no Moon, gentle waves on the rocks, the lighthouse far away, no people",
+"seg": 36,
+"ref": "blank"
+},
+{
+"id": "n036_1",
+"prompt": "a dark calm ocean at night under the stars, a faint mysterious glow deep beneath the water, no people",
+"seg": 36,
+"ref": "blank"
+},
+{
+"id": "n037_0",
+"prompt": "the frozen Arctic Ocean in the winter polar night, sea ice floes and a snowy coast under a starry sky with green northern lights, no people",
+"seg": 37,
+"ref": "blank"
+},
+{
+"id": "n037_1",
+"prompt": "the dark Arctic horizon at midday in winter, only a faint deep-blue glow, snow and sea ice, no sun, no people",
+"seg": 37,
+"ref": "blank"
+},
+{
+"id": "n038_0",
+"prompt": "underwater in the dark Arctic Ocean, a vast cloud of billions of tiny glowing sea creatures like sparkling dust drifting in the deep blue, no people",
+"seg": 38,
+"ref": "blank"
+},
+{
+"id": "n038_1",
+"prompt": "underwater looking up at a bright full Moon shining down through a gap in the sea ice, its light beams reaching a sparkling cloud of tiny glowing creatures, no people",
+"seg": 38,
+"ref": "blank"
+},
+{
+"id": "n039_1",
+"prompt": "a school of silver Arctic cod hunting in dark water lit by moonbeams, a sparkling cloud of tiny glowing creatures sinking away below them, no people",
+"seg": 39,
+"ref": "blank"
+}
+]
