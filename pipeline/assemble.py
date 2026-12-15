@@ -312,7 +312,7 @@ if __name__ == "__main__":
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-i", P("vo.wav"), "-i", P("music.wav"), "-i", P("sfx.wav"), "-filter_complex",
                            f"[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,volume={VO_VOL},apad=pad_dur=1[vo];[2:a]volume={MUSIC_VOL}[mu];[3:a]volume={SFX_VOL}[fx];"
-                           "[vo][mu][fx]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]",
+                           "[vo][mu][fx]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.84[a]",   # true peak stayed above 0 dBFS after AAC at 0.95 (moon v3)
                            "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     for k in range(n):
