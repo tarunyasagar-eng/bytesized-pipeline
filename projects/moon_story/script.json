@@ -84,9 +84,9 @@
    "text": "Moonlight is just sunlight bouncing off the Moon. Even a full moon is around four hundred thousand times dimmer than the sun.",
    "pause": 0.3,
    "shots": [
-    "R: d_bounce.png",
     "R: c009_1_a.png",
-    "R: c009_1_a~close.png"
+    "R: d_bounce.png@@bouncing",
+    "R: c009_1_a~close.png@@four"
    ]
   },
   {
@@ -207,9 +207,9 @@
    "text": "Here's something most people get half right. The Moon pulls on the oceans. That's where tides come from.",
    "pause": 0.3,
    "shots": [
-    "R: d_bulge.png",
-    "R: c019_1_a.png@@pulls",
-    "R: c019_2_a.png@@tides"
+    "R: c019_1_a.png",
+    "R: c019_2_a.png@@pulls",
+    "R: d_bulge.png@@tides"
    ],
    "ch": "Chapter 2: The tides shrink"
   },
@@ -437,7 +437,8 @@
    "text": "Right now, the Earth is tilted. About twenty-three and a half degrees.",
    "pause": 0.3,
    "shots": [
-    "R: d_tilt.png"
+    "R: c054_0_a.png",
+    "R: c054_0_a~close.png@@about"
    ],
    "ch": "Chapter 4: The big wobble"
   },
@@ -445,7 +446,8 @@
    "text": "That tilt is why you get seasons. Summer when your half leans toward the sun, winter when it leans away.",
    "pause": 0.3,
    "shots": [
-    "R: d_seasons.png",
+    "R: d_tilt.png",
+    "R: d_seasons.png@@seasons",
     "R: c046_1_a.png",
     "R: c046_2_a.png"
    ]

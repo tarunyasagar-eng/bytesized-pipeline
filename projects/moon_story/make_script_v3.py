@@ -65,7 +65,7 @@ K(17),
   "S: the same total solar eclipse close up, a perfect black disc and a shimmering white corona with pink flares, dark sky, no people@@lose"]),
 (None, V1[18]["text"], V1[18]["pause"], ["R: c018_0_a.png", "R: c018_0_a~close.png@@ocean"]),
 # ---------------- chapter 2 ----------------
-("Chapter 2: The tides shrink", V1[19]["text"], V1[19]["pause"], ["R: d_bulge.png", "R: c019_1_a.png@@pulls", "R: c019_2_a.png@@tides"]),
+("Chapter 2: The tides shrink", V1[19]["text"], V1[19]["pause"], ["R: c019_1_a.png", "R: c019_2_a.png@@pulls", "R: d_bulge.png@@tides"]),
 K(20), K(21),
 (None, "Now picture the Bay of Fundy in Canada. It has the biggest tides on the planet.", 0.35,
  [f"S: {FUNDY} at high tide on a bright day, deep blue water, seabirds in the sky, no people",
@@ -194,7 +194,10 @@ CAM = {"c009_2": "c009_1_a~close", "c011_1": "c011_0_a~close", "c016_1": "c016_0
 P1 = json.load(open(os.path.join(D, "picks_v1.json")))
 MORE = {42: ["R: c041_0_a~right.png@@dates"], 48: ["R: c050_0_a.png@@planets"], 49: ["R: c052_1_a.png@@forty"],
         56: ["R: c054_0_a.png@@twenty"], 64: ["R: c062_0_a.png@@hundreds"]}   # long diagram-only lines get a second picture
+# a chapter card over a diagram's own title collided (v3 render, 2:15); chapter 4 opens on a picture, the tilt diagram moves on a line
+OVERRIDE = {9: ["R: c009_1_a.png", "R: d_bounce.png@@bouncing", "R: c009_1_a~close.png@@four"], 45: ["R: c054_0_a.png", "R: c054_0_a~close.png@@about"], 46: ["R: d_tilt.png", "R: d_seasons.png@@seasons", "R: c046_1_a.png", "R: c046_2_a.png"]}
 def kept(i):
+    if i in OVERRIDE: return OVERRIDE[i]
     out = []
     for f in P1[f"g{i+1:03d}"]:
         sid = f.rsplit("_", 1)[0]

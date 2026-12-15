@@ -40,9 +40,9 @@
 "c008_1_a.png@dark"
 ],
 "g010": [
-"d_bounce.png",
 "c009_1_a.png",
-"c009_1_a~close.png"
+"d_bounce.png@bouncing",
+"c009_1_a~close.png@four"
 ],
 "g011": [
 "c010_0_a.png",
@@ -107,9 +107,9 @@
 "c018_0_a~close.png@ocean"
 ],
 "g025": [
-"d_bulge.png",
-"c019_1_a.png@pulls",
-"c019_2_a.png@tides"
+"c019_1_a.png",
+"c019_2_a.png@pulls",
+"d_bulge.png@tides"
 ],
 "g026": [
 "d_tide_bars.png"
@@ -235,10 +235,12 @@
 "c044_0_a~right.png"
 ],
 "g052": [
-"d_tilt.png"
+"c054_0_a.png",
+"c054_0_a~close.png@about"
 ],
 "g053": [
-"d_seasons.png",
+"d_tilt.png",
+"d_seasons.png@seasons",
 "c046_1_a.png",
 "c046_2_a.png"
 ],
