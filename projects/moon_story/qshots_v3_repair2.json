@@ -1,0 +1,56 @@
+[
+{
+"id": "n068_1",
+"prompt": "an old printed photograph of the Earth rising over the Moon's horizon lying on a wooden kitchen table in a cosy family kitchen with cupboards and a window, beside a mug of tea, warm lamp light, no people",
+"seg": 68,
+"ref": "blank"
+},
+{
+"id": "n070_1",
+"prompt": "a satellite with a golden body and big blue solar panels orbiting high above the blue Earth, seen from space, no people",
+"seg": 70,
+"ref": "blank"
+},
+{
+"id": "n076_1",
+"prompt": "an extreme close-up of a grey Moon rock with one small pale sparkling crystal chip embedded in it, glowing softly, resting on a white lab tray, no people",
+"seg": 76,
+"ref": "blank"
+},
+{
+"id": "n077_0",
+"prompt": "a huge asteroid smashing into the young Earth, seen from space, a giant glowing explosion throwing chunks of rock out into space, no people",
+"seg": 77,
+"ref": "blank"
+},
+{
+"id": "n077_1",
+"prompt": "a small dark rock fragment tumbling through space toward the big grey Moon, the young Earth glowing behind, seen from space, no people",
+"seg": 77,
+"ref": "blank"
+},
+{
+"id": "n079_1",
+"prompt": "Leonardo da Vinci, a stickman artist with a plain round white head, two black dot eyes and a small smile, no nose and no beard, wearing a dark red cap and a brown tunic, sketching a crescent Moon by candlelight at a wooden desk covered in drawings of circles with no writing, an arched window showing the crescent Moon",
+"seg": 79,
+"ref": "stick1"
+},
+{
+"id": "n080_0",
+"prompt": "the thin crescent Moon with its dark side glowing faintly in earthshine, the bright blue Earth shining in the foreground, seen from space, no people",
+"seg": 80,
+"ref": "blank"
+},
+{
+"id": "n084_1",
+"prompt": "the young Earth spinning fast with swirling clouds and red-hot cracks, a huge nearby Moon beside it, seen from space, no people",
+"seg": 84,
+"ref": "blank"
+},
+{
+"id": "n085_0",
+"prompt": "enormous tidal waves surging far over a barren young volcanic coastline of black rock under a gigantic Moon, steam rising, no people",
+"seg": 85,
+"ref": "blank"
+}
+]

@@ -2,7 +2,7 @@
 Reused images keep their file names; "@@word" anchors become "img.png@word" picks (build_edit_long.py syncs the cut to that word).
 Lines whose pictures would hold longer than --max-hold get local crops of their own frames (never Qwen camera edits).
 usage: python projects/moon_story/plan_v3.py [--max-hold 3.0] [--dry]"""
-import argparse, json, os
+import argparse, json, os, re
 D = os.path.dirname(os.path.abspath(__file__)); P = lambda f: os.path.join(D, f)
 ap = argparse.ArgumentParser(); ap.add_argument("--max-hold", type=float, default=3.0); ap.add_argument("--dry", action="store_true")
 ap.add_argument("--shots-only", action="store_true", help="write the Qwen batches before the voiceover exists")
@@ -30,7 +30,8 @@ for i, seg in enumerate(S):
             if kind == "E": sh["from"] = last_new
             elif kind == "B": sh["ref"] = "byte1"
             elif kind == "C": sh["ref"], sh["prompt"] = body.split("|", 1)[0].strip(), body.split("|", 1)[1].strip()
-            else: sh["ref"] = "blank" if "no people" in body.lower() else "stick1"
+            else:   # a scene prompt with no person in it gets no stickman reference (v3: crowds appeared in 9 space shots)
+                sh["ref"] = "stick1" if re.search(r"\b(stickm[ae]n|astronauts?|people walk|Galileo|Leonardo|someone)\b", body, re.I) and "no people" not in body.lower() else "blank"
             shots.append(sh); last_new = sid; name = f"{sid}_a.png"
         imgs.append(name + (f"@{anchor.strip()}" if anchor else ""))
     dur = seg_t[i + 1] - seg_t[i]

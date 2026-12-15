@@ -1,0 +1,56 @@
+[
+{
+"id": "n006_2",
+"prompt": "the planet Earth in space tilted on its axis and wobbling like a spinning top, faint curved motion lines around its axis, black space and stars, no people",
+"seg": 6,
+"ref": "blank"
+},
+{
+"id": "n014_0",
+"prompt": "a quiet desert with sand dunes at night under a dark starry sky, one star near the horizon much brighter than all the others, sparkling, no people",
+"seg": 14,
+"ref": "blank"
+},
+{
+"id": "n029_1",
+"prompt": "a fishing wharf with very tall wooden pilings at high tide, the water almost at the top of the wharf, colourful fishing boats floating, morning light, no people",
+"seg": 29,
+"ref": "blank"
+},
+{
+"id": "n029_2",
+"prompt": "same scene and camera at low tide: the sea has drained away completely, the same boats now rest tilted on flat wet brown mud far below the top of the wharf, the tall pilings exposed and dark with seaweed",
+"seg": 29,
+"from": "n029_1"
+},
+{
+"id": "n057_0",
+"prompt": "the planet Mars in space tilted steeply on its axis, its white polar cap leaning far to one side, black space and stars, no people",
+"seg": 57,
+"ref": "blank"
+},
+{
+"id": "n065_1",
+"prompt": "the full Moon seen from space filling the frame, dark grey plains and bright rayed craters in sharp detail, no people",
+"seg": 65,
+"ref": "blank"
+},
+{
+"id": "n066_0",
+"prompt": "Galileo, a stickman astronomer with a plain round white head, two black dot eyes and a small smile, no nose and no beard, wearing a dark red Renaissance robe and a black cap, looking through a long wooden telescope from a stone balcony in an old Italian town at night, a bright Moon above",
+"seg": 66,
+"ref": "stick1"
+},
+{
+"id": "n066_1",
+"prompt": "same scene and camera, the stickman turns his plain round white head toward the viewer, amazed, pointing up at the Moon",
+"seg": 66,
+"from": "n066_0"
+},
+{
+"id": "n068_0",
+"prompt": "the blue and white Earth rising over the grey cratered horizon of the Moon, seen from lunar orbit, black sky, no people",
+"seg": 68,
+"ref": "blank"
+}
+]
