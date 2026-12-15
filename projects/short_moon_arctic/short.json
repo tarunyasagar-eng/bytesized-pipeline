@@ -1,0 +1,69 @@
+{
+ "title": "Billions of Sea Creatures Follow the Moon",
+ "src": "../moon_story/scenes_qwen",
+ "hook": [
+  "THEY FOLLOW",
+  "THE MOON?!"
+ ],
+ "top_title": "THE ARCTIC'S MOONLIGHT MIGRATION",
+ "segments": [
+  {
+   "text": "Billions of sea creatures follow the Moon.",
+   "imgs": [
+    "n038_1_a.png"
+   ]
+  },
+  {
+   "text": "In the Arctic winter, the sun doesn't rise for months.",
+   "imgs": [
+    "n037_0_a.png",
+    "n037_1_a.png"
+   ]
+  },
+  {
+   "text": "So these tiny creatures take their cue from the Moon instead.",
+   "imgs": [
+    "n038_0_a.png"
+   ]
+  },
+  {
+   "text": "When the Moon is bright, they dive deep to hide from hungry fish.",
+   "imgs": [
+    "d_plankton.png",
+    "n039_1_a.png"
+   ]
+  },
+  {
+   "text": "When it fades, they drift back up. A migration the size of an ocean.",
+   "imgs": [
+    "n039_2_a.png",
+    "n038_0_a~close.png"
+   ]
+  },
+  {
+   "text": "No Moon... and that giant underwater dance loses its beat.",
+   "imgs": [
+    "n040_0_a.png",
+    "n041_3_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 0,
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 4,
+   "sfx": "voice/wow_m",
+   "rot": 6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

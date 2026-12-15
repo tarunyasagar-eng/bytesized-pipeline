@@ -1,0 +1,77 @@
+{
+ "title": "This Sea Climbs Four Storeys, Twice a Day",
+ "src": "../moon_story/scenes_qwen",
+ "hook": [
+  "FOUR STOREYS",
+  "OF SEA?!"
+ ],
+ "top_title": "THE BIGGEST TIDES ON EARTH",
+ "segments": [
+  {
+   "text": "This sea climbs four storeys, twice a day.",
+   "imgs": [
+    "n027_0_a.png"
+   ]
+  },
+  {
+   "text": "It's the Bay of Fundy in Canada, home of the biggest tides on the planet.",
+   "imgs": [
+    "n027_1_a.png",
+    "n028_0_a.png"
+   ]
+  },
+  {
+   "text": "About a hundred billion tonnes of seawater rush in and out. More than every river on Earth put together.",
+   "imgs": [
+    "d_rivers.png",
+    "n028_0_a~close.png"
+   ]
+  },
+  {
+   "text": "Boats that float at breakfast are sitting on the mud by lunch.",
+   "imgs": [
+    "n029_1_a.png",
+    "c024_0_a.png"
+   ]
+  },
+  {
+   "text": "And what's pulling all that water? The Moon.",
+   "imgs": [
+    "d_bulge.png"
+   ]
+  },
+  {
+   "text": "Without it, these giant tides would shrink dramatically. The racing water would be mostly a memory.",
+   "imgs": [
+    "n031_0_a.png",
+    "d_tide_bars.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 2,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 3,
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

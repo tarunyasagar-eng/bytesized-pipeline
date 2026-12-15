@@ -1,0 +1,66 @@
+{
+ "title": "The Moon Is Slowly Running Away From Us",
+ "src": "../moon_story/scenes_qwen",
+ "hook": [
+  "THE MOON",
+  "IS LEAVING?!"
+ ],
+ "top_title": "3.8 CM A YEAR",
+ "segments": [
+  {
+   "text": "The Moon is slowly running away from us.",
+   "imgs": [
+    "c062_0_a.png"
+   ]
+  },
+  {
+   "text": "It drifts about three point eight centimetres farther away every year.",
+   "imgs": [
+    "c063_0_a.png"
+   ]
+  },
+  {
+   "text": "Roughly as fast as your fingernails grow.",
+   "imgs": [
+    "d_fingernail.png"
+   ]
+  },
+  {
+   "text": "Long ago, it was so close it would have looked more than ten times wider in your sky.",
+   "imgs": [
+    "n084_0_a.png"
+   ]
+  },
+  {
+   "text": "And a whole day lasted just a few hours.",
+   "imgs": [
+    "n084_1_a.png"
+   ]
+  },
+  {
+   "text": "Don't worry. You've got hundreds of millions of years before it makes any real difference.",
+   "imgs": [
+    "d_drift.png",
+    "c063_0_a~close.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 3,
+   "sfx": "voice/wow_f",
+   "rot": 6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "title": "The Moon Fits the Sun Perfectly. By Accident.",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "The Moon fits the Sun perfectly. By accident.",
+   "pause": 1.54
+  },
+  {
+   "text": "The Sun is about four hundred times wider than the Moon."
+  },
+  {
+   "text": "But it's also about four hundred times farther away.",
+   "pause": 1.03
+  },
+  {
+   "text": "So from here, they look exactly the same size.",
+   "pause": 1.35
+  },
+  {
+   "text": "That's why the Moon can cover the Sun so perfectly in a total solar eclipse."
+  },
+  {
+   "text": "And it won't last forever. The Moon drifts a little farther away every year."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../moon_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "FOUR STOREYS",
+   "OF SEA?!"
+  ],
+  "until": 2.27
+ },
+ "top_title": "THE BIGGEST TIDES ON EARTH",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "n027_0_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "n027_1_a.png",
+   "at": 3.263,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "n028_0_a.png",
+   "at": 5.131,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "d_rivers.png",
+   "at": 7.0,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n028_0_a~close.png",
+   "at": 10.252,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n029_1_a.png",
+   "at": 13.503,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "c024_0_a.png",
+   "at": 15.934,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "d_bulge.png",
+   "at": 18.366,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "n031_0_a.png",
+   "at": 21.511,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "d_tide_bars.png",
+   "at": 24.475,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 2.27,
+   "dur": 1.0
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946",
+   "at": 12.17,
+   "dur": 1.1
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f",
+   "at": 16.71,
+   "dur": 1.44
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "title": "This Sea Climbs Four Storeys, Twice a Day",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "This sea climbs four storeys, twice a day.",
+   "pause": 1.03
+  },
+  {
+   "text": "It's the Bay of Fundy in Canada, home of the biggest tides on the planet."
+  },
+  {
+   "text": "About a hundred billion tonnes of seawater rush in and out. More than every river on Earth put together.",
+   "pause": 1.35
+  },
+  {
+   "text": "Boats that float at breakfast are sitting on the mud by lunch.",
+   "pause": 1.69
+  },
+  {
+   "text": "And what's pulling all that water? The Moon."
+  },
+  {
+   "text": "Without it, these giant tides would shrink dramatically. The racing water would be mostly a memory."
+  }
+ ]
+}

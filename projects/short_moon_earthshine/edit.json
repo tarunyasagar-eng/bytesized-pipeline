@@ -1,0 +1,97 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../moon_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "WHY IS IT",
+   "GLOWING?!"
+  ],
+  "until": 1.6
+ },
+ "top_title": "EARTHSHINE",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "n078_0_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "n078_1_a.png",
+   "at": 2.59,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "d_earthshine.png",
+   "at": 4.919,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n079_1_a.png",
+   "at": 8.708,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "n079_1_a~close.png",
+   "at": 10.552,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "n080_0_a.png",
+   "at": 12.395,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "n080_0_a~close.png",
+   "at": 15.911,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 1.6,
+   "dur": 1.0
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m",
+   "rot": 6,
+   "color": "#2a9d8f",
+   "at": 14.38,
+   "dur": 1.29
+  }
+ ]
+}

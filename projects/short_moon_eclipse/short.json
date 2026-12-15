@@ -1,0 +1,74 @@
+{
+ "title": "The Moon Fits the Sun Perfectly. By Accident.",
+ "src": "../moon_story/scenes_qwen",
+ "hook": [
+  "A PERFECT",
+  "ACCIDENT?!"
+ ],
+ "top_title": "THE ECLIPSE COINCIDENCE",
+ "segments": [
+  {
+   "text": "The Moon fits the Sun perfectly. By accident.",
+   "imgs": [
+    "n022_1_a.png"
+   ]
+  },
+  {
+   "text": "The Sun is about four hundred times wider than the Moon.",
+   "imgs": [
+    "d_400.png"
+   ]
+  },
+  {
+   "text": "But it's also about four hundred times farther away.",
+   "imgs": [
+    "n021_0_a.png"
+   ]
+  },
+  {
+   "text": "So from here, they look exactly the same size.",
+   "imgs": [
+    "d_eclipse.png"
+   ]
+  },
+  {
+   "text": "That's why the Moon can cover the Sun so perfectly in a total solar eclipse.",
+   "imgs": [
+    "n022_0_a.png",
+    "n021_0_a~right.png"
+   ]
+  },
+  {
+   "text": "And it won't last forever. The Moon drifts a little farther away every year.",
+   "imgs": [
+    "c062_0_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 0,
+   "sfx": "voice/wow_m",
+   "rot": -6,
+   "color": "#2a9d8f"
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 2,
+   "sfx": "voice/what_m",
+   "rot": 6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 3,
+   "sfx": "voice/omg_m",
+   "rot": -6,
+   "color": "#e63946"
+  }
+ ]
+}

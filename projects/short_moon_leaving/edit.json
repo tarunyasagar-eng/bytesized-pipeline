@@ -1,0 +1,97 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../moon_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "THE MOON",
+   "IS LEAVING?!"
+  ],
+  "until": 2.06
+ },
+ "top_title": "3.8 CM A YEAR",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "c062_0_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "c063_0_a.png",
+   "at": 3.045,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "d_fingernail.png",
+   "at": 6.571,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n084_0_a.png",
+   "at": 9.1,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "n084_1_a.png",
+   "at": 13.926,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "d_drift.png",
+   "at": 16.446,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "c063_0_a~close.png",
+   "at": 19.222,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 2.06,
+   "dur": 1.0
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_f",
+   "rot": 6,
+   "color": "#2a9d8f",
+   "at": 13.02,
+   "dur": 1.0
+  }
+ ]
+}

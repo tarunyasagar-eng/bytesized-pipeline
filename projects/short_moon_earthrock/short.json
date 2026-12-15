@@ -1,0 +1,76 @@
+{
+ "title": "A Piece of Earth Was Found on the Moon",
+ "src": "../moon_story/scenes_qwen",
+ "hook": [
+  "EARTH ROCK",
+  "ON THE MOON?!"
+ ],
+ "top_title": "APOLLO 14'S SECRET",
+ "segments": [
+  {
+   "text": "Earth rock may be hiding on the Moon.",
+   "imgs": [
+    "n076_1_a.png"
+   ]
+  },
+  {
+   "text": "Apollo astronauts brought back three hundred and eighty-two kilograms of Moon rock.",
+   "imgs": [
+    "n069_0_a.png",
+    "n075_0_a.png"
+   ]
+  },
+  {
+   "text": "One rock from Apollo fourteen holds a tiny piece that may have come from Earth itself.",
+   "imgs": [
+    "n076_0_a.png",
+    "n075_0_a~close.png"
+   ]
+  },
+  {
+   "text": "Blasted off our planet around four billion years ago...",
+   "imgs": [
+    "n077_0_a.png"
+   ]
+  },
+  {
+   "text": "...and kept safe on the Moon ever since.",
+   "imgs": [
+    "n077_1_a.png"
+   ]
+  },
+  {
+   "text": "Here on Earth, rocks that old have mostly been melted or washed away. The Moon kept a copy.",
+   "imgs": [
+    "n074_1_a.png",
+    "n073_0_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 2,
+   "sfx": "voice/wow_m2",
+   "rot": 6,
+   "color": "#2a9d8f"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 4,
+   "sfx": "voice/omg_m",
+   "rot": -6,
+   "color": "#e63946"
+  }
+ ]
+}

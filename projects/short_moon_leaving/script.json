@@ -1,0 +1,26 @@
+{
+ "title": "The Moon Is Slowly Running Away From Us",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "The Moon is slowly running away from us.",
+   "pause": 1.03
+  },
+  {
+   "text": "It drifts about three point eight centimetres farther away every year."
+  },
+  {
+   "text": "Roughly as fast as your fingernails grow."
+  },
+  {
+   "text": "Long ago, it was so close it would have looked more than ten times wider in your sky.",
+   "pause": 0.95
+  },
+  {
+   "text": "And a whole day lasted just a few hours."
+  },
+  {
+   "text": "Don't worry. You've got hundreds of millions of years before it makes any real difference."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "title": "Leonardo da Vinci Solved This Moon Mystery",
+ "src": "../moon_story/scenes_qwen",
+ "hook": [
+  "WHY IS IT",
+  "GLOWING?!"
+ ],
+ "top_title": "EARTHSHINE",
+ "segments": [
+  {
+   "text": "Look at the dark part of the Moon.",
+   "imgs": [
+    "n078_0_a.png"
+   ]
+  },
+  {
+   "text": "On a thin crescent, it's faintly glowing.",
+   "imgs": [
+    "n078_1_a.png"
+   ]
+  },
+  {
+   "text": "That's sunlight bouncing off the Earth, hitting the Moon, and coming back to you.",
+   "imgs": [
+    "d_earthshine.png"
+   ]
+  },
+  {
+   "text": "Leonardo da Vinci figured that out five hundred years ago.",
+   "imgs": [
+    "n079_1_a.png",
+    "n079_1_a~close.png"
+   ]
+  },
+  {
+   "text": "So you're literally seeing Earth's reflection.",
+   "imgs": [
+    "n080_0_a.png"
+   ]
+  },
+  {
+   "text": "It's called earthshine. Look for it at the next crescent Moon.",
+   "imgs": [
+    "n080_0_a~close.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 4,
+   "sfx": "voice/wow_m",
+   "rot": 6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

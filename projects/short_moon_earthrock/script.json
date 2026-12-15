@@ -1,0 +1,27 @@
+{
+ "title": "A Piece of Earth Was Found on the Moon",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "Earth rock may be hiding on the Moon.",
+   "pause": 1.03
+  },
+  {
+   "text": "Apollo astronauts brought back three hundred and eighty-two kilograms of Moon rock."
+  },
+  {
+   "text": "One rock from Apollo fourteen holds a tiny piece that may have come from Earth itself.",
+   "pause": 1.69
+  },
+  {
+   "text": "Blasted off our planet around four billion years ago..."
+  },
+  {
+   "text": "...and kept safe on the Moon ever since.",
+   "pause": 1.35
+  },
+  {
+   "text": "Here on Earth, rocks that old have mostly been melted or washed away. The Moon kept a copy."
+  }
+ ]
+}

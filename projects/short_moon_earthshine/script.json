@@ -1,0 +1,26 @@
+{
+ "title": "Leonardo da Vinci Solved This Moon Mystery",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "Look at the dark part of the Moon.",
+   "pause": 1.03
+  },
+  {
+   "text": "On a thin crescent, it's faintly glowing."
+  },
+  {
+   "text": "That's sunlight bouncing off the Earth, hitting the Moon, and coming back to you."
+  },
+  {
+   "text": "Leonardo da Vinci figured that out five hundred years ago."
+  },
+  {
+   "text": "So you're literally seeing Earth's reflection.",
+   "pause": 1.54
+  },
+  {
+   "text": "It's called earthshine. Look for it at the next crescent Moon."
+  }
+ ]
+}
