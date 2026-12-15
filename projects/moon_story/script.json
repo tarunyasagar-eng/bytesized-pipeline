@@ -60,7 +60,7 @@
    "shots": [
     "S: the Bay of Fundy in Canada with tall red sandstone cliffs and tree-topped flowerpot rock pillars standing in the sea at high tide, the sea surging high up the cliffs and around the rock pillars, dramatic evening light, no people@@tides",
     "R: c006_1_a.png@@lions",
-    "S: the planet Earth in space tilted and wobbling like a spinning top, faint curved motion lines around its axis, black space and stars@@planet"
+    "R: c052_1_a.png@@planet"
    ]
   },
   {
@@ -251,7 +251,7 @@
    "shots": [
     "R: d_storeys.png",
     "S: a fishing wharf with very tall wooden pilings at high tide, the water almost at the top of the wharf, colourful fishing boats floating, morning light, no people@@boats",
-    "E: same scene and camera at low tide, the water gone, the same fishing boats now sitting on wet brown mud far below the top of the tall wooden pilings@@sitting"
+    "R: c024_0_a.png@@sitting"
    ]
   },
   {

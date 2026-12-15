@@ -1,11 +1,5 @@
 [
 {
-"id": "n039_2",
-"prompt": "the dark Arctic Ocean seen from high above at night, stretching to the horizon between floating sea ice, faint glowing patches under the surface, no people",
-"seg": 39,
-"ref": "blank"
-},
-{
 "id": "n040_0",
 "prompt": "underwater in the pitch-dark Arctic Ocean, the cloud of tiny glowing creatures scattered and drifting every which way, no light from above, no people",
 "seg": 40,
@@ -39,7 +33,7 @@
 "id": "n057_0",
 "prompt": "the planet Mars in space tilted steeply on its axis, its white polar cap leaning far to one side, black space and stars",
 "seg": 57,
-"ref": "stick1"
+"ref": "blank"
 },
 {
 "id": "n064_0",
@@ -57,7 +51,7 @@
 "id": "n065_1",
 "prompt": "the full Moon's face filling the frame, dark grey plains and bright rayed craters in sharp detail, black sky",
 "seg": 65,
-"ref": "stick1"
+"ref": "blank"
 },
 {
 "id": "n066_0",
@@ -87,7 +81,7 @@
 "id": "n068_0",
 "prompt": "the blue and white Earth rising over the grey cratered horizon of the Moon, seen from lunar orbit, black space",
 "seg": 68,
-"ref": "stick1"
+"ref": "blank"
 },
 {
 "id": "n068_1",
@@ -117,7 +111,7 @@
 "id": "n070_1",
 "prompt": "a satellite with golden body and big blue solar panels orbiting high above the blue Earth, seen from space",
 "seg": 70,
-"ref": "stick1"
+"ref": "blank"
 },
 {
 "id": "n071_0",
@@ -165,7 +159,7 @@
 "id": "n076_1",
 "prompt": "an extreme close-up of a grey Moon rock with one small pale sparkling crystal chip embedded in it, glowing softly, dark background",
 "seg": 76,
-"ref": "stick1"
+"ref": "blank"
 },
 {
 "id": "n077_0",
@@ -177,7 +171,7 @@
 "id": "n077_1",
 "prompt": "a small dark rock fragment tumbling through space toward the big grey Moon, the young Earth glowing behind, seen from space",
 "seg": 77,
-"ref": "stick1"
+"ref": "blank"
 },
 {
 "id": "n078_0",
@@ -201,7 +195,7 @@
 "id": "n080_0",
 "prompt": "the thin crescent Moon with its dark side glowing in earthshine, the bright blue Earth shining in the foreground, seen from space",
 "seg": 80,
-"ref": "stick1"
+"ref": "blank"
 },
 {
 "id": "n084_0",
@@ -213,7 +207,7 @@
 "id": "n084_1",
 "prompt": "the young Earth spinning fast with swirling clouds and red-hot cracks, a huge nearby Moon beside it, seen from space",
 "seg": 84,
-"ref": "stick1"
+"ref": "blank"
 },
 {
 "id": "n085_0",

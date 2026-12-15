@@ -24,12 +24,6 @@
 "ref": "blank"
 },
 {
-"id": "n006_2",
-"prompt": "the planet Earth in space tilted and wobbling like a spinning top, faint curved motion lines around its axis, black space and stars",
-"seg": 6,
-"ref": "stick1"
-},
-{
 "id": "n007_0",
 "prompt": "Byte (the only stickman in an orange cap and teal hoodie) on a grassy hilltop above the seaside town with a wooden bench and a big brass telescope on a tripod at night with his hand on a big old-fashioned lever switch on a wooden post, a huge full Moon above, the town lights below, cheeky grin",
 "seg": 7,
@@ -126,12 +120,6 @@
 "ref": "blank"
 },
 {
-"id": "n029_2",
-"prompt": "same scene and camera at low tide, the water gone, the same fishing boats now sitting on wet brown mud far below the top of the tall wooden pilings",
-"seg": 29,
-"from": "n029_1"
-},
-{
 "id": "n030_0",
 "prompt": "Mont-Saint-Michel, a small rocky island in the sea topped by a medieval stone abbey with one tall spire, surrounded by wide shining wet sand flats at sunrise, no people",
 "seg": 30,
@@ -218,6 +206,12 @@
 {
 "id": "n039_1",
 "prompt": "a school of silver Arctic cod hunting in dark water lit by moonbeams, a sparkling cloud of tiny glowing creatures sinking away below them, no people",
+"seg": 39,
+"ref": "blank"
+},
+{
+"id": "n039_2",
+"prompt": "the dark Arctic Ocean seen from high above at night, stretching to the horizon between floating sea ice, faint glowing patches under the surface, no people",
 "seg": 39,
 "ref": "blank"
 }

@@ -130,7 +130,7 @@
    "transition": "cut"
   },
   {
-   "img": "n006_2_a.png",
+   "img": "c052_1_a.png",
    "at": 36.152,
    "move": "drift",
    "group": 6,
@@ -499,7 +499,7 @@
    "transition": "cut"
   },
   {
-   "img": "n029_2_a.png",
+   "img": "c024_0_a.png",
    "at": 170.281,
    "move": "drift_r",
    "group": 29,
