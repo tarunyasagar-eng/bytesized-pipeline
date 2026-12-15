@@ -1,285 +1,425 @@
 {
- "g001": [
-  "c000_0_a.png",
-  "c000_1_a.png",
-  "c000_2_a.png"
- ],
- "g002": [
-  "c001_0_a.png",
-  "c001_1_a.png"
- ],
- "g003": [
-  "c002_0_a.png",
-  "c002_1_a.png"
- ],
- "g004": [
-  "c003_0_a.png"
- ],
- "g005": [
-  "d_strings.png",
-  "c004_1_a.png"
- ],
- "g006": [
-  "d_timeline.png"
- ],
- "g007": [
-  "d_teaser.png",
-  "c006_1_a.png"
- ],
- "g008": [
-  "c007_0_a.png"
- ],
- "g009": [
-  "c008_0_a.png",
-  "c008_1_a.png"
- ],
- "g010": [
-  "d_bounce.png",
-  "c009_1_a.png",
-  "c009_2_a.png"
- ],
- "g011": [
-  "c010_0_a.png",
-  "c010_1_a.png"
- ],
- "g012": [
-  "c011_0_a.png",
-  "c011_1_a.png"
- ],
- "g013": [
-  "c012_0_a.png",
-  "c012_0z.png"
- ],
- "g014": [
-  "c013_0_a.png",
-  "c013_1_a.png",
-  "c013_2_a.png"
- ],
- "g015": [
-  "c014_0_a.png",
-  "c014_1_a.png"
- ],
- "g016": [
-  "c015_0_a.png",
-  "c015_1_a.png"
- ],
- "g017": [
-  "c016_0_a.png",
-  "c016_1_a.png"
- ],
- "g018": [
-  "d_eclipse.png",
-  "c017_1_a.png"
- ],
- "g019": [
-  "c018_0_a.png",
-  "c018_1_a.png"
- ],
- "g020": [
-  "d_bulge.png",
-  "c019_1_a.png",
-  "c019_2_a.png"
- ],
- "g021": [
-  "d_tide_bars.png"
- ],
- "g022": [
-  "c021_0_a.png",
-  "c021_1_a.png",
-  "c021_2_a.png"
- ],
- "g023": [
-  "c022_0_a.png"
- ],
- "g024": [
-  "c023_0_a.png",
-  "c023_1_a.png",
-  "c023_2_a.png"
- ],
- "g025": [
-  "c024_0_a.png",
-  "c024_1_a.png"
- ],
- "g026": [
-  "c025_0_a.png",
-  "c025_0z1.png",
-  "c025_0z2.png"
- ],
- "g027": [
-  "c026_0_a.png",
-  "c026_1_a.png"
- ],
- "g028": [
-  "c027_0_a.png",
-  "c027_1_a.png",
-  "c027_2_a.png"
- ],
- "g029": [
-  "c028_0_a.png",
-  "c028_1_a.png",
-  "c028_2_a.png"
- ],
- "g030": [
-  "c029_1_a.png",
-  "c029_1z.png"
- ],
- "g031": [
-  "c030_0_a.png",
-  "c030_1_a.png"
- ],
- "g032": [
-  "c031_0_a.png",
-  "c031_1_a.png"
- ],
- "g033": [
-  "c032_0_a.png",
-  "c032_1_a.png"
- ],
- "g034": [
-  "c033_0_a.png",
-  "c033_1_a.png"
- ],
- "g035": [
-  "c034_0_a.png",
-  "c034_1_a.png"
- ],
- "g036": [
-  "c035_0_a.png",
-  "c035_1_a.png",
-  "c035_2_a.png"
- ],
- "g037": [
-  "c036_0_a.png",
-  "c036_1_a.png"
- ],
- "g038": [
-  "d_lions.png",
-  "c037_1_a.png",
-  "c037_2_a.png"
- ],
- "g039": [
-  "c038_0_a.png",
-  "c038_1_a.png",
-  "c038_2_a.png"
- ],
- "g040": [
-  "c039_0_a.png",
-  "c039_1_a.png",
-  "c039_2_a.png"
- ],
- "g041": [
-  "c040_0_a.png",
-  "c040_1_a.png",
-  "c040_2_a.png"
- ],
- "g042": [
-  "c041_0_a.png",
-  "d_month.png"
- ],
- "g043": [
-  "d_calendar.png"
- ],
- "g044": [
-  "c043_0_a.png",
-  "c043_1_a.png"
- ],
- "g045": [
-  "c044_0_a.png",
-  "c044_1_a.png",
-  "c044_2_a.png"
- ],
- "g046": [
-  "d_tilt.png"
- ],
- "g047": [
-  "d_seasons.png",
-  "c046_1_a.png",
-  "c046_2_a.png"
- ],
- "g048": [
-  "c047_0_a.png",
-  "c047_1_a.png"
- ],
- "g049": [
-  "d_precess.png"
- ],
- "g050": [
-  "d_rock.png"
- ],
- "g051": [
-  "c050_0_a.png",
-  "c050_1_a.png"
- ],
- "g052": [
-  "c051_0_b.png",
-  "c051_0bz.png"
- ],
- "g053": [
-  "d_models.png",
-  "c052_1_a.png",
-  "c052_2_a.png",
-  "c052_3_a.png"
- ],
- "g054": [
-  "c053_0_a.png",
-  "c053_1_a.png",
-  "c053_2_a.png"
- ],
- "g055": [
-  "c054_0_a.png",
-  "c054_1_a.png"
- ],
- "g056": [
-  "c055_0_a.png",
-  "c055_1_a.png"
- ],
- "g057": [
-  "d_clock.png"
- ],
- "g058": [
-  "c057_0_a.png",
-  "c057_0z.png"
- ],
- "g059": [
-  "c058_0_a.png",
-  "c058_1_a.png"
- ],
- "g060": [
-  "c059_0_a.png",
-  "c059_1_a.png",
-  "c059_2_a.png"
- ],
- "g061": [
-  "c060_0_a.png",
-  "c060_1_a.png"
- ],
- "g062": [
-  "c061_0_a.png",
-  "c061_1_a.png"
- ],
- "g063": [
-  "c062_0_a.png",
-  "c062_1_a.png"
- ],
- "g064": [
-  "c063_0_a.png",
-  "d_fingernail.png",
-  "c063_2_a.png"
- ],
- "g065": [
-  "d_drift.png"
- ],
- "g066": [
-  "c065_0_a.png",
-  "c065_1_a.png"
- ],
- "g067": [
-  "c066_0_a.png",
-  "c066_1_a.png"
- ],
- "g068": [
-  "c067_0_a.png",
-  "c067_1_a.png",
-  "c067_2_a.png"
- ]
+"g001": [
+"n000_0_a.png",
+"n000_1_a.png@gone"
+],
+"g002": [
+"c000_0_a.png",
+"c001_0_a.png@crumb",
+"c001_0_a~close.png@empty"
+],
+"g003": [
+"c002_1_a.png",
+"n002_1_a.png@birds",
+"c002_0_a.png@everything"
+],
+"g004": [
+"c003_0_a.png",
+"c003_0_a~close.png@creepy"
+],
+"g005": [
+"c004_1_a.png",
+"d_strings.png@holding",
+"c004_1_a~close.png"
+],
+"g006": [
+"d_timeline.png"
+],
+"g007": [
+"n006_0_a.png@tides",
+"c006_1_a.png@lions",
+"n006_2_a.png@planet"
+],
+"g008": [
+"n007_0_a.png",
+"n007_1_a.png@find"
+],
+"g009": [
+"c008_0_a.png",
+"c008_1_a.png@dark"
+],
+"g010": [
+"d_bounce.png",
+"c009_1_a.png",
+"c009_1_a~close.png"
+],
+"g011": [
+"c010_0_a.png",
+"c010_1_a.png"
+],
+"g012": [
+"c011_0_a.png",
+"c011_0_a~close.png"
+],
+"g013": [
+"n012_0_a.png@perfect",
+"n012_0_a~close.png"
+],
+"g014": [
+"n013_0_a.png",
+"n013_1_a.png@milky",
+"n013_2_a.png@thousands",
+"n013_3_a.png@shooting"
+],
+"g015": [
+"n014_0_a.png",
+"n014_1_a.png@shadow"
+],
+"g016": [
+"c012_0z.png",
+"c012_0_a.png@panic"
+],
+"g017": [
+"c013_0_a.png",
+"c013_1_a.png",
+"c013_2_a.png"
+],
+"g018": [
+"c014_0_a.png",
+"c014_1_a.png"
+],
+"g019": [
+"c015_0_a.png",
+"c015_0_a~close.png@footprint"
+],
+"g020": [
+"c016_0_a.png",
+"c016_0_a~close.png@goodbye"
+],
+"g021": [
+"d_eclipse.png",
+"c017_1_a.png"
+],
+"g022": [
+"n021_0_a.png",
+"d_400.png@sun",
+"n021_0_a~close.png",
+"n021_0_a~right.png"
+],
+"g023": [
+"n022_0_a.png",
+"n022_1_a.png@lose",
+"n022_0_a~close.png"
+],
+"g024": [
+"c018_0_a.png",
+"c018_0_a~close.png@ocean"
+],
+"g025": [
+"d_bulge.png",
+"c019_1_a.png@pulls",
+"c019_2_a.png@tides"
+],
+"g026": [
+"d_tide_bars.png"
+],
+"g027": [
+"c021_0_a.png",
+"c021_1_a.png",
+"c021_2_a.png"
+],
+"g028": [
+"n027_0_a.png",
+"n027_1_a.png@biggest"
+],
+"g029": [
+"n028_0_a.png",
+"d_rivers.png@more",
+"n028_0_a~close.png"
+],
+"g030": [
+"d_storeys.png",
+"n029_1_a.png@boats",
+"n029_2_a.png@sitting"
+],
+"g031": [
+"n030_0_a.png",
+"n030_1_a.png@races",
+"n030_2_a.png@galloping"
+],
+"g032": [
+"n031_0_a.png",
+"d_tide_bars.png@racing",
+"n031_0_a~close.png"
+],
+"g033": [
+"n032_0_a.png",
+"n032_1_a.png@power",
+"n032_0_a~close.png",
+"n032_1_a~close.png"
+],
+"g034": [
+"n033_0_a.png",
+"n033_1_a.png@barely",
+"n033_0_a~close.png"
+],
+"g035": [
+"c027_0_a.png",
+"c027_1_a.png",
+"c027_2_a.png"
+],
+"g036": [
+"c028_0_a.png",
+"c028_1_a.png",
+"c028_2_a.png"
+],
+"g037": [
+"n036_0_a.png",
+"n036_1_a.png@dark",
+"n036_0_a~close.png"
+],
+"g038": [
+"n037_0_a.png",
+"n037_1_a.png@sun"
+],
+"g039": [
+"n038_0_a.png",
+"n038_1_a.png@following",
+"n038_0_a~close.png"
+],
+"g040": [
+"d_plankton.png",
+"n039_1_a.png@hungry",
+"n039_2_a.png@migration"
+],
+"g041": [
+"n040_0_a.png",
+"n040_0_a~close.png"
+],
+"g042": [
+"n041_0_a.png",
+"n041_1_a.png@seals",
+"n041_2_a.png@polar",
+"n041_3_a.png@pull"
+],
+"g043": [
+"c036_0_a.png",
+"c036_0_a~close.png"
+],
+"g044": [
+"d_lions.png",
+"c037_1_a.png",
+"c037_1_a~close.png"
+],
+"g045": [
+"c038_0_a.png",
+"c038_1_a.png",
+"c038_2_a.png"
+],
+"g046": [
+"c039_0_a.png",
+"c039_1_a.png",
+"c039_0_a~close.png"
+],
+"g047": [
+"c040_0_a.png",
+"c040_0_a~close.png",
+"c040_2_a.png"
+],
+"g048": [
+"c041_0_a.png",
+"d_month.png"
+],
+"g049": [
+"d_calendar.png"
+],
+"g050": [
+"c043_0_a.png",
+"c043_1_a.png"
+],
+"g051": [
+"c044_0_a.png",
+"c044_0_a~close.png",
+"c044_0_a~right.png"
+],
+"g052": [
+"d_tilt.png"
+],
+"g053": [
+"d_seasons.png",
+"c046_1_a.png",
+"c046_2_a.png"
+],
+"g054": [
+"c047_0_a.png",
+"c047_1_a.png"
+],
+"g055": [
+"d_precess.png"
+],
+"g056": [
+"d_rock.png"
+],
+"g057": [
+"c050_0_a.png",
+"c050_0_a~close.png"
+],
+"g058": [
+"n057_0_a.png",
+"c050_0_a~close.png@forty"
+],
+"g059": [
+"c051_0_b.png",
+"c051_0bz.png"
+],
+"g060": [
+"d_models.png",
+"c052_1_a.png",
+"c052_1_a~close.png",
+"c052_1_a~right.png"
+],
+"g061": [
+"c053_0_a.png",
+"c053_1_a.png",
+"c053_2_a.png"
+],
+"g062": [
+"c054_0_a.png",
+"c054_0_a~close.png"
+],
+"g063": [
+"c055_0_a.png",
+"c055_1_a.png"
+],
+"g064": [
+"d_clock.png"
+],
+"g065": [
+"n064_0_a.png"
+],
+"g066": [
+"n065_0_a.png",
+"n065_1_a.png@mountains",
+"n065_0_a~close.png"
+],
+"g067": [
+"n066_0_a.png",
+"n066_1_a.png@mountains"
+],
+"g068": [
+"n067_0_a.png",
+"n067_1_a.png@real",
+"n067_0_a~close.png"
+],
+"g069": [
+"n068_0_a.png",
+"n068_1_a.png@changed",
+"n068_0_a~close.png",
+"n068_1_a~close.png"
+],
+"g070": [
+"n069_0_a.png",
+"n069_1_a.png@hundreds",
+"n069_0_a~close.png"
+],
+"g071": [
+"n070_0_a.png",
+"n070_1_a.png@satellites"
+],
+"g072": [
+"n071_0_a.png",
+"n071_0_a~close.png"
+],
+"g073": [
+"n072_0_a.png",
+"c015_0_a.png@giant",
+"n072_0_a~close.png"
+],
+"g074": [
+"n073_0_a.png",
+"d_no_weather.png@wind",
+"n073_0_a~close.png"
+],
+"g075": [
+"n074_0_a.png",
+"n074_1_a.png@kept"
+],
+"g076": [
+"n075_0_a.png",
+"n075_0_a~close.png"
+],
+"g077": [
+"n076_0_a.png",
+"n076_1_a.png@tiny"
+],
+"g078": [
+"n077_0_a.png",
+"n077_1_a.png@kept",
+"c066_0_a.png@moon",
+"n077_0_a~close.png"
+],
+"g079": [
+"n078_0_a.png",
+"n078_1_a.png@glowing"
+],
+"g080": [
+"d_earthshine.png",
+"n079_1_a.png@leonardo",
+"n079_1_a~close.png"
+],
+"g081": [
+"n080_0_a.png",
+"c001_0_a.png@lose",
+"n080_0_a~close.png"
+],
+"g082": [
+"c057_0_a.png",
+"c057_0z.png@would"
+],
+"g083": [
+"c058_0_a.png",
+"c058_0_a~close.png"
+],
+"g084": [
+"c059_0_a.png",
+"c059_1_a.png",
+"c059_0_a~close.png"
+],
+"g085": [
+"n084_0_a.png",
+"n084_1_a.png@whole",
+"n084_0_a~close.png"
+],
+"g086": [
+"n085_0_a.png",
+"n085_0_a~close.png"
+],
+"g087": [
+"c060_0_a.png",
+"c060_1_a.png",
+"c060_0_a~close.png"
+],
+"g088": [
+"c061_0_a.png",
+"c061_1_a.png"
+],
+"g089": [
+"c062_0_a.png",
+"c062_0_a~close.png"
+],
+"g090": [
+"c063_0_a.png",
+"d_fingernail.png",
+"c063_0_a~close.png"
+],
+"g091": [
+"d_drift.png"
+],
+"g092": [
+"c065_0_a.png",
+"c065_0_a~close.png"
+],
+"g093": [
+"c066_0_a.png",
+"c066_1_a.png"
+],
+"g094": [
+"c059_0_a.png",
+"c066_0_a.png@earth"
+],
+"g095": [
+"c067_0_a.png",
+"c067_1_a.png",
+"c067_2_a.png"
+]
 }
