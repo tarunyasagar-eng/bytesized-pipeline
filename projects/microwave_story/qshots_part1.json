@@ -1,0 +1,368 @@
+[
+{
+"id": "n000_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) standing next to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, touching his hoodie pocket, surprised face",
+"seg": 0,
+"ref": "byte1"
+},
+{
+"id": "n000_1",
+"prompt": "close-up of a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing, glowing tubes humming, no people",
+"seg": 0,
+"ref": "blank"
+},
+{
+"id": "n001_0",
+"prompt": "a candy bar in a plain red wrapper with no writing melted into brown goo and dripping off the edge of a wooden workbench, no people",
+"seg": 1,
+"ref": "blank"
+},
+{
+"id": "n001_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding up a dripping melted candy bar between two fingers, grossed-out face, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 1,
+"ref": "byte1"
+},
+{
+"id": "n002_0",
+"prompt": "a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, calm and tidy, no fire and no stove anywhere, no people",
+"seg": 2,
+"ref": "blank"
+},
+{
+"id": "n002_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) looking around a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows with a confused face, palms up",
+"seg": 2,
+"ref": "byte1"
+},
+{
+"id": "n003_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) shrugging and wiping his hand with a white paper napkin in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, bored face",
+"seg": 3,
+"ref": "byte1"
+},
+{
+"id": "n004_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, looking down at his coat pocket with one finger raised, curious face",
+"seg": 4,
+"ref": "percy"
+},
+{
+"id": "n004_1",
+"prompt": "a cosy kitchen at night with a glowing microwave oven on the counter, no people",
+"seg": 4,
+"ref": "blank"
+},
+{
+"id": "n005_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window looking at the microwave oven with a puzzled face, finger on chin",
+"seg": 5,
+"ref": "byte1"
+},
+{
+"id": "n006_0",
+"prompt": "a raw egg bursting out of an old metal kettle in a splash of yellow yolk on a lab bench, no people",
+"seg": 6,
+"ref": "blank"
+},
+{
+"id": "n006_2",
+"prompt": "a flat bar of chocolate on a white plate with a neat row of evenly spaced melted spots, no people",
+"seg": 6,
+"ref": "blank"
+},
+{
+"id": "n007_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) pressing the start button of the white microwave oven in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, the oven light glowing, big grin",
+"seg": 7,
+"ref": "byte1"
+},
+{
+"id": "n008_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows with his arms crossed, smiling at the viewer",
+"seg": 8,
+"ref": "percy"
+},
+{
+"id": "n008_1",
+"prompt": "close-up portrait of Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, friendly smile",
+"seg": 8,
+"ref": "percy"
+},
+{
+"id": "n009_0",
+"prompt": "a small wooden farmhouse in snowy 1890s Maine with pine trees and a smoking chimney, no people",
+"seg": 9,
+"ref": "blank"
+},
+{
+"id": "n009_1",
+"prompt": "a stickman aunt with dot eyes and a small mouth with a hair bun, a long dark green dress and a white apron, and a stickman uncle with dot eyes and a small mouth in blue overalls and a straw hat, holding a tiny baby wrapped in a blanket on the porch of a small wooden farmhouse in snowy 1890s Maine with pine trees and a smoking chimney",
+"seg": 9,
+"ref": "stick1"
+},
+{
+"id": "n010_0",
+"prompt": "young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers sitting alone on the porch steps of a small wooden farmhouse with an empty rocking chair beside him, autumn leaves falling, sad face",
+"seg": 10,
+"ref": "kidpercy"
+},
+{
+"id": "n011_0",
+"prompt": "young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers carrying a tall stack of wooden spools in an old wooden spool mill with spinning leather belts, piles of wooden thread spools and dusty sunbeams, tired face",
+"seg": 11,
+"ref": "kidpercy"
+},
+{
+"id": "n011_1",
+"prompt": "an old wooden mill building beside a river at sunrise, smoke from its chimney, no people",
+"seg": 11,
+"ref": "blank"
+},
+{
+"id": "n012_0",
+"prompt": "an empty old schoolroom with wooden desks, an iron stove and a blank chalkboard, no people",
+"seg": 12,
+"ref": "blank"
+},
+{
+"id": "n012_1",
+"prompt": "young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers looking in through the window of a small schoolhouse from outside, wistful face",
+"seg": 12,
+"ref": "kidpercy"
+},
+{
+"id": "n013_0",
+"prompt": "young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers staring amazed at a glowing light bulb hanging from a wire in an old wooden spool mill with spinning leather belts, piles of wooden thread spools and dusty sunbeams, eyes wide",
+"seg": 13,
+"ref": "kidpercy"
+},
+{
+"id": "n014_0",
+"prompt": "a big old paper mill beside a river with brand-new wooden electric poles and wires, 1910, no people",
+"seg": 14,
+"ref": "blank"
+},
+{
+"id": "n014_1",
+"prompt": "young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers on a wooden ladder wiring a big electric switchboard covered in glowing bulbs and switches in a paper mill, determined face",
+"seg": 14,
+"ref": "kidpercy"
+},
+{
+"id": "n015_0",
+"prompt": "a huge ocean liner with four funnels sinking at night in an icy sea, icebergs and tiny lifeboats, no people",
+"seg": 15,
+"ref": "blank"
+},
+{
+"id": "n015_1",
+"prompt": "a ship's radio room at night with an old telegraph key, sparking radio equipment and headphones on the desk, no people",
+"seg": 15,
+"ref": "blank"
+},
+{
+"id": "n016_0",
+"prompt": "young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers wearing big old headphones next to a homemade crystal radio set on a wooden table, excited face",
+"seg": 16,
+"ref": "kidpercy"
+},
+{
+"id": "n017_0",
+"prompt": "Percy as a young sailor, a stickman with dot eyes and a small mouth, a plain round white head, a white sailor uniform with a navy blue collar and a white sailor cap tapping a telegraph key with headphones on in a navy ship's radio room",
+"seg": 17,
+"ref": "sailor"
+},
+{
+"id": "n017_1",
+"prompt": "Percy as a young sailor, a stickman with dot eyes and a small mouth, a plain round white head, a white sailor uniform with a navy blue collar and a white sailor cap reading a thick textbook by lantern light on a ship's deck at night under the stars",
+"seg": 17,
+"ref": "sailor"
+},
+{
+"id": "n018_0",
+"prompt": "a small 1920s brick workshop building near Boston with trees and a gravel path, no signs, no people",
+"seg": 18,
+"ref": "blank"
+},
+{
+"id": "n018_1",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes soldering wires at a workbench in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, focused",
+"seg": 18,
+"ref": "percy"
+},
+{
+"id": "n019_0",
+"prompt": "a mysterious copper device glowing on a dark velvet cloth in a dark room, dramatic light, no people",
+"seg": 19,
+"ref": "blank"
+},
+{
+"id": "n019_1",
+"prompt": "a squadron of old propeller planes with no markings flying above the clouds at sunset, no people",
+"seg": 19,
+"ref": "blank"
+},
+{
+"id": "n020_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes in a dim a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows leaning toward the viewer with a raised finger and a mysterious smile",
+"seg": 20,
+"ref": "percy"
+},
+{
+"id": "n021_0",
+"prompt": "an old city at night in 1940 with searchlight beams crossing the sky above dark rooftops and chimneys, no people",
+"seg": 21,
+"ref": "blank"
+},
+{
+"id": "n021_1",
+"prompt": "dark silhouettes of old propeller bombers with no markings flying through the night sky over clouds, no people",
+"seg": 21,
+"ref": "blank"
+},
+{
+"id": "n022_0",
+"prompt": "a 1940s radar station on a seaside cliff with a big lattice radar antenna and a small hut, at dusk, no people",
+"seg": 22,
+"ref": "blank"
+},
+{
+"id": "n023_1",
+"prompt": "a submarine periscope poking out of a dark calm sea at night, a small white wake, no people",
+"seg": 23,
+"ref": "blank"
+},
+{
+"id": "n024_0",
+"prompt": "a messy 1940 lab bench with broken glass tubes, tangled wires and a puff of smoke, no people",
+"seg": 24,
+"ref": "blank"
+},
+{
+"id": "n025_0",
+"prompt": "a red brick university building with tall arched windows in 1940, no people",
+"seg": 25,
+"ref": "blank"
+},
+{
+"id": "n025_1",
+"prompt": "two stickman scientists with dot eyes and a small mouth in a 1940 university lab, one in a brown tweed jacket with a green bow tie, the other in a navy sweater vest with rolled-up sleeves, proudly holding up a small copper block",
+"seg": 25,
+"ref": "stick1"
+},
+{
+"id": "n025_2",
+"prompt": "close-up of a small round copper block with eight holes drilled in a ring around a centre hole on a wooden bench, no people",
+"seg": 25,
+"ref": "blank"
+},
+{
+"id": "n026_0",
+"prompt": "the round copper block glowing hot orange with beams of energy shooting out of it in a dark lab, no people",
+"seg": 26,
+"ref": "blank"
+},
+{
+"id": "n027_0",
+"prompt": "an old brick factory with a broken roof and smoke rising at dawn, rubble in the yard, no people",
+"seg": 27,
+"ref": "blank"
+},
+{
+"id": "n028_0",
+"prompt": "an old grey steamship crossing the stormy Atlantic Ocean at night, big waves, no people",
+"seg": 28,
+"ref": "blank"
+},
+{
+"id": "n028_1",
+"prompt": "a small black metal box with brass corners locked on a table in a ship's cabin, a porthole showing the stormy sea, no people",
+"seg": 28,
+"ref": "blank"
+},
+{
+"id": "n029_0",
+"prompt": "a stickman historian with dot eyes and a small mouth with white hair, round spectacles and a tweed jacket writing in a big book at a desk piled with old books, lamp light, the pages show only wavy lines",
+"seg": 29,
+"ref": "stick1"
+},
+{
+"id": "n029_1",
+"prompt": "the small black metal box open on a table with the glowing copper block inside, golden light, no people",
+"seg": 29,
+"ref": "blank"
+},
+{
+"id": "n030_0",
+"prompt": "a 1941 factory floor where three stickman workers with dot eyes and a small mouth, one in a flat cap, one with a red headscarf and one in grey overalls, carefully carve copper blocks by hand at lathes",
+"seg": 30,
+"ref": "stick1"
+},
+{
+"id": "n031_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing with his arms crossed on a 1941 factory floor, unimpressed face, shaking his head",
+"seg": 31,
+"ref": "percy"
+},
+{
+"id": "n032_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes holding up a metal sheet with neat shapes punched out of it like a cookie cutter sheet, excited face",
+"seg": 32,
+"ref": "percy"
+},
+{
+"id": "n032_1",
+"prompt": "a big 1940s punch press stamping copper shapes out of a metal sheet, sparks, no people",
+"seg": 32,
+"ref": "blank"
+},
+{
+"id": "n033_1",
+"prompt": "a long conveyor belt carrying hundreds of shiny copper blocks in neat rows through a big factory, no people",
+"seg": 33,
+"ref": "blank"
+},
+{
+"id": "n034_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing proudly with his hands on his hips in front of rows of big radar machines, confident smile",
+"seg": 34,
+"ref": "percy"
+},
+{
+"id": "n035_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing right next to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 35,
+"ref": "percy"
+},
+{
+"id": "n035_1",
+"prompt": "close-up of a candy bar in a plain red wrapper with no writing peeking out of the pocket of a white lab coat",
+"seg": 35,
+"ref": "blank"
+},
+{
+"id": "n036_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes turning a dial on a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, focused face, the tubes glowing",
+"seg": 36,
+"ref": "percy"
+},
+{
+"id": "n037_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes frozen next to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing, looking down at his coat pocket, surprised face",
+"seg": 37,
+"ref": "percy"
+},
+{
+"id": "n038_0",
+"prompt": "a candy bar in a plain red wrapper with no writing melted and oozing brown goo on a lab bench, no people",
+"seg": 38,
+"ref": "blank"
+},
+{
+"id": "n038_1",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes holding up a dripping melted candy bar in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, amazed face",
+"seg": 38,
+"ref": "percy"
+}
+]

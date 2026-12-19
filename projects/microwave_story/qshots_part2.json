@@ -1,0 +1,374 @@
+[
+{
+"id": "n039_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes rolling up his sleeves next to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing, eager grin",
+"seg": 39,
+"ref": "percy"
+},
+{
+"id": "n040_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes holding a small paper bag of popcorn kernels up to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 40,
+"ref": "percy"
+},
+{
+"id": "n041_0",
+"prompt": "popcorn kernels bursting into fluffy white popcorn in mid-air next to glowing vacuum tubes, no people",
+"seg": 41,
+"ref": "blank"
+},
+{
+"id": "n042_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes laughing as fluffy popcorn flies all around him in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 42,
+"ref": "percy"
+},
+{
+"id": "n042_1",
+"prompt": "popcorn scattered all over the workbenches and the floor of a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, no people",
+"seg": 42,
+"ref": "blank"
+},
+{
+"id": "n043_0",
+"prompt": "a raw egg sitting inside an old metal kettle on a lab bench with a metal horn aimed at it, no people",
+"seg": 43,
+"ref": "blank"
+},
+{
+"id": "n043_1",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes aiming a metal horn connected to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing at an old kettle on the bench",
+"seg": 43,
+"ref": "percy"
+},
+{
+"id": "n044_0",
+"prompt": "the colleague, a stickman man with dot eyes and a small mouth, a plain round white head, thick black glasses, a yellow bow tie and a brown vest over a light blue shirt leaning in close and peering into an old metal kettle on a lab bench, doubtful face, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 44,
+"ref": "colleague"
+},
+{
+"id": "n045_0",
+"prompt": "a raw egg exploding out of an old metal kettle in a big splash of yellow yolk, no people",
+"seg": 45,
+"ref": "blank"
+},
+{
+"id": "n045_1",
+"prompt": "the colleague, a stickman man with dot eyes and a small mouth, a plain round white head, thick black glasses, a yellow bow tie and a brown vest over a light blue shirt with his face and glasses splattered with yellow egg yolk, shocked face, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 45,
+"ref": "colleague"
+},
+{
+"id": "n047_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes jumping with joy with both fists in the air in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 47,
+"ref": "percy"
+},
+{
+"id": "n048_1",
+"prompt": "a fountain pen and a red wax seal on a wooden office desk, warm lamp light, no people",
+"seg": 48,
+"ref": "blank"
+},
+{
+"id": "n049_1",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes holding two small silver coins in his open palm, awkward smile, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 49,
+"ref": "percy"
+},
+{
+"id": "n050_0",
+"prompt": "close-up of Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes with a flat, unimpressed face, holding two small silver coins",
+"seg": 50,
+"ref": "percy"
+},
+{
+"id": "n051_0",
+"prompt": "a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it standing in an empty warehouse, much taller than the door beside it, no people",
+"seg": 51,
+"ref": "blank"
+},
+{
+"id": "n052_0",
+"prompt": "a wooden box overflowing with folded blank paper slips on an office desk, no people",
+"seg": 52,
+"ref": "blank"
+},
+{
+"id": "n053_0",
+"prompt": "a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it in a 1940s restaurant kitchen with steel counters, pots and pans hanging, and checkered floor tiles, no people",
+"seg": 53,
+"ref": "blank"
+},
+{
+"id": "n054_1",
+"prompt": "a stickman chef with dot eyes and a small mouth in a tall white chef hat and apron standing next to a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it in a 1940s restaurant kitchen with steel counters, pots and pans hanging, and checkered floor tiles, the oven much taller than him",
+"seg": 54,
+"ref": "stick1"
+},
+{
+"id": "n055_0",
+"prompt": "the back of a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it with copper water pipes, a tap and a rubber hose connected, a puff of steam, no people",
+"seg": 55,
+"ref": "blank"
+},
+{
+"id": "n056_1",
+"prompt": "a shiny 1940s car parked on a quiet street, no people",
+"seg": 56,
+"ref": "blank"
+},
+{
+"id": "n057_0",
+"prompt": "a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it in a busy a 1940s restaurant kitchen with steel counters, pots and pans hanging, and checkered floor tiles, plates of hot food on the counter, no people",
+"seg": 57,
+"ref": "blank"
+},
+{
+"id": "n057_1",
+"prompt": "the steel kitchen of an old train dining car with a big steel oven, the countryside outside the window, no people",
+"seg": 57,
+"ref": "blank"
+},
+{
+"id": "n057_2",
+"prompt": "a huge ocean liner sailing on a sunny sea, no people",
+"seg": 57,
+"ref": "blank"
+},
+{
+"id": "n057_3",
+"prompt": "a sleek white cargo ship with a rounded bow sailing on a calm sea, no people",
+"seg": 57,
+"ref": "blank"
+},
+{
+"id": "n058_0",
+"prompt": "a 1955 kitchen with pastel mint cabinets and a big built-in wall microwave oven with chrome trim, no people",
+"seg": 58,
+"ref": "blank"
+},
+{
+"id": "n058_1",
+"prompt": "a dusty 1955 appliance shop with a big microwave oven on display under cobwebs, no signs, no people",
+"seg": 58,
+"ref": "blank"
+},
+{
+"id": "n059_0",
+"prompt": "a stickman woman with dot eyes and a small mouth with curly red hair and a polka-dot dress peeking nervously at a big microwave oven from behind a kitchen door in 1955",
+"seg": 59,
+"ref": "stick1"
+},
+{
+"id": "n059_1",
+"prompt": "a stickman man with dot eyes and a small mouth with a black moustache and a brown cardigan holding his dinner plate away from a big microwave oven, worried face, 1955 kitchen",
+"seg": 59,
+"ref": "stick1"
+},
+{
+"id": "n060_0",
+"prompt": "a small 1967 countertop microwave oven with wood-grain sides and a big round dial on the counter of an orange and brown 1960s kitchen, no people",
+"seg": 60,
+"ref": "blank"
+},
+{
+"id": "n061_0",
+"prompt": "a cosy 1960s family kitchen with the small wood-grain countertop microwave and a set dinner table, no people",
+"seg": 61,
+"ref": "blank"
+},
+{
+"id": "n062_1",
+"prompt": "a 1990s suburban street of houses at dusk with warm lit windows, no people",
+"seg": 62,
+"ref": "blank"
+},
+{
+"id": "n063_1",
+"prompt": "a small modern white microwave oven on a kitchen counter, no people",
+"seg": 63,
+"ref": "blank"
+},
+{
+"id": "n064_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) peering curiously into the glowing window of the microwave oven in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+"seg": 64,
+"ref": "byte1"
+},
+{
+"id": "n065_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) pressing the start button of the microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, listening with a hand at his ear",
+"seg": 65,
+"ref": "byte1"
+},
+{
+"id": "n065_1",
+"prompt": "cutaway view inside a modern microwave oven showing a small glowing magnetron box behind the side wall, no people",
+"seg": 65,
+"ref": "blank"
+},
+{
+"id": "n067_0",
+"prompt": "a bowl of steaming tomato soup on the glass turntable inside a microwave oven, close-up, no people",
+"seg": 67,
+"ref": "blank"
+},
+{
+"id": "n067_1",
+"prompt": "extreme close-up of the surface of the soup with tiny glowing droplets, like a microscope view, no people",
+"seg": 67,
+"ref": "blank"
+},
+{
+"id": "n072_0",
+"prompt": "a cold empty dinner plate beside a bowl of steaming food inside a microwave oven, no people",
+"seg": 72,
+"ref": "blank"
+},
+{
+"id": "n072_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding a steaming bowl of soup in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, happy face",
+"seg": 72,
+"ref": "byte1"
+},
+{
+"id": "n073_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) touching the cool rim of a plate with one finger while the soup on it steams, surprised face, in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+"seg": 73,
+"ref": "byte1"
+},
+{
+"id": "n074_0",
+"prompt": "close-up of a microwave oven door with a metal mesh of tiny holes and a glowing plate of food behind it, no people",
+"seg": 74,
+"ref": "blank"
+},
+{
+"id": "n075_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) watching a plate of food spin through the window of the microwave door in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, happy face",
+"seg": 75,
+"ref": "byte1"
+},
+{
+"id": "n076_1",
+"prompt": "a glass turntable spinning a plate of food inside a microwave oven, no people",
+"seg": 76,
+"ref": "blank"
+},
+{
+"id": "n077_0",
+"prompt": "a frozen block of frosty food on a plate inside a microwave oven, ice crystals, no people",
+"seg": 77,
+"ref": "blank"
+},
+{
+"id": "n078_0",
+"prompt": "a metal fork on a plate inside a microwave oven with bright blue sparks at its tips, no people",
+"seg": 78,
+"ref": "blank"
+},
+{
+"id": "n079_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) wearing safety goggles over his cap, standing proudly next to the microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+"seg": 79,
+"ref": "byte1"
+},
+{
+"id": "n080_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding up a big flat chocolate bar with a grin in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+"seg": 80,
+"ref": "byte1"
+},
+{
+"id": "n081_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) lifting the round glass turntable out of the open microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+"seg": 81,
+"ref": "byte1"
+},
+{
+"id": "n081_1",
+"prompt": "a flat chocolate bar on a white plate inside a microwave oven with no turntable, no people",
+"seg": 81,
+"ref": "blank"
+},
+{
+"id": "n082_0",
+"prompt": "a flat chocolate bar with a neat row of evenly spaced melted spots and a plain wooden ruler with only tick marks beside it, no people",
+"seg": 82,
+"ref": "blank"
+},
+{
+"id": "n084_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) with his jaw dropped and eyes wide in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, amazed",
+"seg": 84,
+"ref": "byte1"
+},
+{
+"id": "n085_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) happily biting a chocolate bar in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+"seg": 85,
+"ref": "byte1"
+},
+{
+"id": "n085_1",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes smiling and giving a thumbs-up in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 85,
+"ref": "percy"
+},
+{
+"id": "n086_0",
+"prompt": "two halves of a green grape side by side on a small plate inside a microwave oven, no people",
+"seg": 86,
+"ref": "blank"
+},
+{
+"id": "n087_0",
+"prompt": "a glowing purple-white plasma fireball crackling between two grape halves inside a dark microwave oven, no people",
+"seg": 87,
+"ref": "blank"
+},
+{
+"id": "n089_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) shaking his head and wagging one finger next to the microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, serious face",
+"seg": 89,
+"ref": "byte1"
+},
+{
+"id": "n090_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) frowning at a laptop on the kitchen table while the microwave runs behind him in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+"seg": 90,
+"ref": "byte1"
+},
+{
+"id": "n091_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) with one finger on the start button of the microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, looking at the viewer",
+"seg": 91,
+"ref": "byte1"
+},
+{
+"id": "n093_0",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing proudly beside a long shelf full of small brass inventions and gadgets in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 93,
+"ref": "percy"
+},
+{
+"id": "n094_1",
+"prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes with a finger on his chin looking thoughtfully at the viewer in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+"seg": 94,
+"ref": "percy"
+},
+{
+"id": "n095_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) looking curiously around a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window at a toaster and a kettle, finger on chin",
+"seg": 95,
+"ref": "byte1"
+},
+{
+"id": "n096_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) waving goodbye at the viewer in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, big smile",
+"seg": 96,
+"ref": "byte1"
+}
+]
