@@ -20,7 +20,8 @@ if not a.short and W.get("seg_t"):
 if m.get("sources"):
     lines += ["", "Sources:"] + [f"• {s}" for s in m["sources"]]
 lines += ["", m.get("cta", "Subscribe to ByteSized AI for more strange-but-true stories, explained in minutes."),
-          "", "Illustrations are original stickman art made with our own AI art model. Facts checked at time of upload.",
+          # the art comes from the open Qwen-Image-Edit model since the own-LoRA era ended (microwave, 2026-12-19): say "AI tools", not "our own model"
+          "", "Illustrations are original stickman art, made with AI tools and checked frame by frame. Facts checked at time of upload.",
           "", " ".join(m.get("hashtags", ["#history", "#facts"]))]
 desc = "\n".join(l for l in lines).strip()
 up = {"title": S["title"] + (" #Shorts" if a.short and "#Shorts" not in S["title"] else ""), "description": desc[:4900],

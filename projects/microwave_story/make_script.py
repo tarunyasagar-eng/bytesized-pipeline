@@ -221,7 +221,7 @@ assert len(segs) == len(SHOTS), (len(segs), len(SHOTS))
 meta = dict(
     hook_line="Imagine you're standing next to a humming machine... and you feel something warm and sticky in your pocket.",
     summary=("How a self-taught orphan, a top-secret wartime radar part and one melted candy bar gave the world the microwave oven: "
-             "the popcorn test, the exploding egg, the $2 patent bonus, the 750-pound first oven, what really happens to the "
+             "the popcorn test, the exploding egg, the reported $2 patent bonus, the 750-pound first oven, what really happens to the "
              "water in your food, and how to measure the speed of light with a chocolate bar."),
     bullets=["Percy Spencer: the orphan who taught himself electricity", "The cavity magnetron: the most valuable cargo of the war",
              "The melted candy bar, the popcorn and the exploding egg", "The Radarange: an oven as tall as a man",
