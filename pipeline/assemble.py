@@ -206,7 +206,7 @@ def overlay(o, gt):
         k_in, k_out = ease(lt / 0.35), 1 - ease((lt - dur + 0.4) / 0.4)
         x = -700 + 760 * k_in - 760 * (1 - k_out)
         f = font(96); w = max(f.getlength(o["text"]) + 80, 420)
-        return (f'<g transform="translate({x:.0f},90)"><rect x="0" y="0" width="{w:.0f}" height="190" rx="22" fill="#e63946" stroke="{INK}" stroke-width="8"/>'
+        return (f'<g transform="translate({x:.0f},{o.get("y", 90)})"><rect x="0" y="0" width="{w:.0f}" height="190" rx="22" fill="#e63946" stroke="{INK}" stroke-width="8"/>'
                 f'<rect x="0" y="-52" width="{font(52).getlength(o["kicker"])+50:.0f}" height="70" rx="16" fill="#ffd166" stroke="{INK}" stroke-width="7"/>'
                 f'<text x="25" y="0" font-family="Lilita One" font-size="52" fill="{INK}">{esc(o["kicker"])}</text>'
                 + label(40, 130, o["text"], 96, "#ffffff", INK, 16, anchor="start") + '</g>')

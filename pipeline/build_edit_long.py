@@ -85,6 +85,17 @@ for i, seg in enumerate(S["segments"]):
         if re.search(pat, seg["text"], re.I):
             overlays.append({"type": "tag", "text": txt, "at": seg_t[i] + 0.3, "until": seg_t[i + 1] - 0.1, "x": 960, "y": 760, "size": 120})
             break
+# chapter cards sit top-left, right over a character's face (microwave preview 2026-12-19): when any image under the
+# card has a character (its qshots ref is not "blank"), drop the card to the lower third, just above the captions
+_refs = {}
+for _f in os.listdir(proj):
+    if _f.startswith("qshots") and _f.endswith(".json"):
+        for _s in json.load(open(P(_f))): _refs.setdefault(_s["id"], _s.get("ref", ""))
+_root = lambda im: re.sub(r"_[a-z](~\w+)?\.png$", "", im)
+for o in overlays:
+    if o["type"] != "chapter": continue
+    under = [s["img"] for j, s in enumerate(out_shots) if s["at"] < o["until"] and (j + 1 == len(out_shots) or out_shots[j + 1]["at"] > o["at"])]
+    if any(_refs.get(_root(im), "blank") not in ("blank", "") for im in under): o["y"] = 730
 E0 = {"format": "long", "captions": True,
       "caption_style": {"y": 1000, "size": 64, "max_w": 1500, "words": 6, "highlight": False, "pop": False, "stroke": 14, "gap": 2.0}, "music_volume": 0.075, "vo_volume": 1.15, "scene_dir": a.scene_dir,
       "output": "final_long.mp4", "keywords": [], "shots": out_shots, "overlays": overlays}
