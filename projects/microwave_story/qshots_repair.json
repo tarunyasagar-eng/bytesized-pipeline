@@ -1,0 +1,93 @@
+[
+ {
+  "id": "n001_1",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding a melted candy bar in a plain red wrapper away from himself at arm's length in one hand, brown goo dripping onto the floor, grossed-out face with a clean mouth, his other hand empty, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+  "seg": 1,
+  "ref": "byte1",
+  "neg_add": "chocolate on face, eating, food in mouth, second candy bar, lollipop"
+ },
+ {
+  "id": "n009_1",
+  "prompt": "a stickman aunt with dot eyes and a small mouth with a hair bun, a long dark green dress and a white apron, and a stickman uncle with dot eyes and a small mouth in blue overalls and a straw hat, holding a tiny stickman baby with a plain round white head, dot eyes and a small mouth, wrapped in a white blanket, on the porch of a small wooden farmhouse in snowy 1890s Maine with pine trees and a smoking chimney",
+  "seg": 9,
+  "ref": "stick1",
+  "neg_add": "realistic baby, human baby face, pink skin, ears"
+ },
+ {
+  "id": "n012_1",
+  "prompt": "young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers standing alone outside a small schoolhouse, peeking in through its window from the side, wistful face, the window glass is dark",
+  "seg": 12,
+  "ref": "kidpercy",
+  "neg_add": "reflection, two boys, twin, mirror image"
+ },
+ {
+  "id": "n018_0",
+  "prompt": "a small 1920s brick workshop building near Boston with plain brick walls and no sign at all, trees and a gravel path, no people",
+  "seg": 18,
+  "ref": "blank",
+  "neg_add": "text, numbers, sign, lettering, date, plaque"
+ },
+ {
+  "id": "n023_1",
+  "prompt": "a thin metal submarine periscope tube with a small angled head sticking up out of a dark calm sea at night, a small white wake behind it, the submarine hidden underwater, no people",
+  "seg": 23,
+  "ref": "blank",
+  "neg_add": "diving helmet, dome, porthole, robot, face, lamp"
+ },
+ {
+  "id": "n029_0",
+  "prompt": "a stickman historian with a plain round white head, dot eyes and a small mouth, no ears and no nose, tufts of white hair, round spectacles and a tweed jacket, writing in a big book at a desk piled with old books, lamp light, the pages show only wavy lines",
+  "seg": 29,
+  "ref": "stick1",
+  "neg_add": "ears, skin colour, peach skin, human face"
+ },
+ {
+  "id": "n037_0",
+  "prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes frozen next to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing, facing the camera with a surprised face, one hand touching his coat pocket, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+  "seg": 37,
+  "ref": "percy",
+  "neg_add": "extra lens, broken glasses, three lenses"
+ },
+ {
+  "id": "n042_0",
+  "prompt": "Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes laughing as fluffy popcorn flies all around him in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables and round dials, bare brick walls with no posters and no signs, tall factory windows",
+  "seg": 42,
+  "ref": "percy",
+  "neg_add": "text, letters, sign, poster, writing, label"
+ },
+ {
+  "id": "n055_0",
+  "prompt": "the back of a giant steel 1940s microwave oven as tall as a refrigerator standing in a factory workshop, copper water pipes and a rubber hose running from a tap on the wall into the oven, a puff of steam, plain steel panels with no writing, no people",
+  "seg": 55,
+  "ref": "blank",
+  "neg_add": "desert, landscape, outdoors, eyes, face, second oven, small microwave"
+ },
+ {
+  "id": "n058_1",
+  "prompt": "inside a dusty 1955 appliance shop, a big microwave oven on display on a wooden counter, cobwebs, shelves with toasters and radios, blank walls, no people",
+  "seg": 58,
+  "ref": "blank",
+  "neg_add": "text, letters, numbers, sign, poster, price tag"
+ },
+ {
+  "id": "n073_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) holding a dry white plate by its rim with both hands, a bowl of steaming soup sitting on the plate, surprised happy face, in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+  "seg": 73,
+  "ref": "byte1",
+  "neg_add": "finger in soup, spoon"
+ },
+ {
+  "id": "n082_0",
+  "prompt": "a flat chocolate bar on a white plate on a kitchen counter with a neat row of evenly spaced melted spots, a plain wooden ruler with only tick marks and no numbers lying beside it, a modern kitchen in the background, no people",
+  "seg": 82,
+  "ref": "blank",
+  "neg_add": "numbers, digits, text, desert, landscape, outdoors"
+ },
+ {
+  "id": "n087_0",
+  "prompt": "a glowing purple-white plasma fireball crackling like a tiny lightning bolt between two halves of a green grape on a plate inside a dark microwave oven, no people",
+  "seg": 87,
+  "ref": "blank",
+  "neg_add": "purple grapes, red grapes, fire, flames, plums"
+ }
+]

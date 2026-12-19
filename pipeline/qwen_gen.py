@@ -109,6 +109,9 @@ def main():
         for sh in [s for s in shots if not in_space(s)]:
             sh["style"] = sh.get("style", STYLE).replace("simple clean background scenery, ", "") + ". " + DETAIL
             sh["negative"] = sh.get("negative", NEG) + ", plain background, empty background, simple flat background, blank wall, minimal scenery"
+    for sh in shots:   # repair batches: a per-shot "neg_add" appends to whatever negative the rules above chose
+        if sh.get("neg_add"):
+            sh["negative"] = sh.get("negative", NEG) + ", " + sh.pop("neg_add")
     if a.dry:
         for sh in shots: print(sh["id"], "|", sh["prompt"], "| NEG+" if sh.get("negative") else "", "| EMPTY" if sh.get("style") else "")
         return
