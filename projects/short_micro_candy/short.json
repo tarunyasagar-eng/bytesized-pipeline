@@ -1,0 +1,70 @@
+{
+ "title": "A Melted Candy Bar Invented the Microwave",
+ "src": "../microwave_story/scenes_qwen",
+ "hook": [
+  "IT MELTED",
+  "IN HIS POCKET?!"
+ ],
+ "top_title": "HOW THE MICROWAVE WAS BORN",
+ "segments": [
+  {
+   "text": "A melted candy bar gave you the microwave.",
+   "imgs": [
+    "n038_1_a.png"
+   ]
+  },
+  {
+   "text": "Near the end of the war, engineer Percy Spencer was testing a radar part called a magnetron.",
+   "imgs": [
+    "n036_0_a.png",
+    "n036_0_a~close.png"
+   ]
+  },
+  {
+   "text": "Then he felt something warm in his pocket. His candy bar had melted.",
+   "imgs": [
+    "n037_0_a.png",
+    "n035_1_a.png",
+    "n038_0_a.png"
+   ]
+  },
+  {
+   "text": "He didn't grab a napkin. He grabbed an experiment.",
+   "imgs": [
+    "n039_0_a.png"
+   ]
+  },
+  {
+   "text": "He held popcorn kernels near the magnetron... Pop. Pop pop pop!",
+   "imgs": [
+    "n040_0_a.png",
+    "n041_0_a.png"
+   ]
+  },
+  {
+   "text": "Popcorn, flying all over the lab. Maybe the first microwave popcorn in history.",
+   "imgs": [
+    "n042_0_a.png",
+    "n042_1_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 4,
+   "sfx": "voice/wow_m",
+   "rot": 6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

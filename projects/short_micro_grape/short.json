@@ -1,0 +1,60 @@
+{
+ "title": "Two Grape Halves Make a Fireball",
+ "src": "../microwave_story/scenes_qwen",
+ "hook": [
+  "GRAPE",
+  "PLASMA?!"
+ ],
+ "top_title": "THE WEIRDEST MICROWAVE TRICK",
+ "segments": [
+  {
+   "text": "Two grape halves can make a tiny fireball.",
+   "imgs": [
+    "n087_0_a.png"
+   ]
+  },
+  {
+   "text": "Put two halves of a grape side by side in a microwave...",
+   "imgs": [
+    "n086_0_a.png",
+    "n086_0_a~close.png"
+   ]
+  },
+  {
+   "text": "And they make plasma. A tiny glowing fireball, like a mini lightning bolt.",
+   "imgs": [
+    "n087_0_a.png",
+    "n087_0_a~close.png"
+   ]
+  },
+  {
+   "text": "Scientists published a whole study about it in twenty nineteen.",
+   "imgs": [
+    "d_grape.png"
+   ]
+  },
+  {
+   "text": "The grape halves trap the microwaves between them, until the energy bursts out as plasma.",
+   "imgs": [
+    "n086_0_a~close.png",
+    "n087_0_a.png"
+   ]
+  },
+  {
+   "text": "Please don't try it at home. It can wreck your microwave.",
+   "imgs": [
+    "n089_0_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 2,
+   "sfx": "voice/wow_m",
+   "rot": -6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

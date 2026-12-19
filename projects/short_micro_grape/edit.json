@@ -1,0 +1,102 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../microwave_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "GRAPE",
+   "PLASMA?!"
+  ],
+  "until": 2.6
+ },
+ "top_title": "THE WEIRDEST MICROWAVE TRICK",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "n087_0_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "n086_0_a.png",
+   "at": 2.418,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "n086_0_a~close.png",
+   "at": 4.347,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "n087_0_a.png",
+   "at": 6.276,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n087_0_a~close.png",
+   "at": 9.338,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "d_grape.png",
+   "at": 12.4,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "n086_0_a~close.png",
+   "at": 15.635,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "n087_0_a.png",
+   "at": 18.029,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "n089_0_a.png",
+   "at": 20.422,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m",
+   "rot": -6,
+   "color": "#2a9d8f",
+   "at": 10.9,
+   "dur": 1.29
+  }
+ ]
+}

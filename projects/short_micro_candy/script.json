@@ -1,0 +1,26 @@
+{
+ "title": "A Melted Candy Bar Invented the Microwave",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "A melted candy bar gave you the microwave.",
+   "pause": 1.03
+  },
+  {
+   "text": "Near the end of the war, engineer Percy Spencer was testing a radar part called a magnetron."
+  },
+  {
+   "text": "Then he felt something warm in his pocket. His candy bar had melted."
+  },
+  {
+   "text": "He didn't grab a napkin. He grabbed an experiment."
+  },
+  {
+   "text": "He held popcorn kernels near the magnetron... Pop. Pop pop pop!",
+   "pause": 1.54
+  },
+  {
+   "text": "Popcorn, flying all over the lab. Maybe the first microwave popcorn in history."
+  }
+ ]
+}

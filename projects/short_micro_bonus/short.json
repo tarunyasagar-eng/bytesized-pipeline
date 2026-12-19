@@ -1,0 +1,68 @@
+{
+ "title": "He Invented the Microwave and Got $2",
+ "src": "../microwave_story/scenes_qwen",
+ "hook": [
+  "TWO",
+  "DOLLARS?!"
+ ],
+ "top_title": "THE MICROWAVE PATENT",
+ "segments": [
+  {
+   "text": "His reward for the microwave? Reportedly, two dollars.",
+   "imgs": [
+    "n050_0_a.png"
+   ]
+  },
+  {
+   "text": "Percy Spencer had just shown that microwaves could cook food.",
+   "imgs": [
+    "n047_0_a.png"
+   ]
+  },
+  {
+   "text": "On October the eighth, nineteen forty-five, Raytheon filed a patent for cooking food with microwaves.",
+   "imgs": [
+    "d_patent.png",
+    "n048_1_a.png"
+   ]
+  },
+  {
+   "text": "The company usually gave a small bonus for each patent. Reportedly... two dollars.",
+   "imgs": [
+    "d_bonus.png",
+    "n049_1_a.png"
+   ]
+  },
+  {
+   "text": "Two dollars. For the microwave oven.",
+   "imgs": [
+    "n050_0_a.png"
+   ]
+  },
+  {
+   "text": "He never got rich from it. But he earned well over a hundred patents, and a place in the National Inventors Hall of Fame.",
+   "imgs": [
+    "n093_0_a.png",
+    "d_hall.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 4,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../microwave_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "SPEED OF LIGHT",
+   "WITH CHOCOLATE?!"
+  ],
+  "until": 1.88
+ },
+ "top_title": "KITCHEN SCIENCE",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "n080_0_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "n081_0_a.png",
+   "at": 2.904,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "n081_1_a.png",
+   "at": 6.382,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n082_0_a.png",
+   "at": 9.917,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "d_choc.png",
+   "at": 13.123,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "d_math.png",
+   "at": 16.33,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "d_light.png",
+   "at": 22.738,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "n084_1_a.png",
+   "at": 25.797,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 1.88,
+   "dur": 1.0
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m2",
+   "rot": 6,
+   "color": "#2a9d8f",
+   "at": 26.7,
+   "dur": 1.44
+  }
+ ]
+}

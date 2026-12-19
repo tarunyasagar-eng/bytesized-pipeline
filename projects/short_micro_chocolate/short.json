@@ -1,0 +1,67 @@
+{
+ "title": "Measure the Speed of Light With Chocolate",
+ "src": "../microwave_story/scenes_qwen",
+ "hook": [
+  "SPEED OF LIGHT",
+  "WITH CHOCOLATE?!"
+ ],
+ "top_title": "KITCHEN SCIENCE",
+ "segments": [
+  {
+   "text": "Measure the speed of light with chocolate.",
+   "imgs": [
+    "n080_0_a.png"
+   ]
+  },
+  {
+   "text": "Take the turntable out of your microwave, so nothing spins.",
+   "imgs": [
+    "n081_0_a.png"
+   ]
+  },
+  {
+   "text": "Put in a flat bar of chocolate, and heat it for just a few seconds.",
+   "imgs": [
+    "n081_1_a.png"
+   ]
+  },
+  {
+   "text": "You'll see melted spots. The gap between them is about six centimetres. That's half of one microwave.",
+   "imgs": [
+    "n082_0_a.png",
+    "d_choc.png"
+   ]
+  },
+  {
+   "text": "So one wave is about twelve centimetres. Multiply by two point four five billion waves a second...",
+   "imgs": [
+    "d_math.png"
+   ]
+  },
+  {
+   "text": "About three hundred thousand kilometres per second. The speed of light!",
+   "imgs": [
+    "d_light.png",
+    "n084_1_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 5,
+   "sfx": "voice/wow_m2",
+   "rot": 6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

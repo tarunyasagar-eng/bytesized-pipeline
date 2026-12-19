@@ -1,0 +1,70 @@
+{
+ "title": "The First Microwave Weighed 750 Pounds",
+ "src": "../microwave_story/scenes_qwen",
+ "hook": [
+  "750",
+  "POUNDS?!"
+ ],
+ "top_title": "THE FIRST MICROWAVE OVEN",
+ "segments": [
+  {
+   "text": "Early microwaves weighed about seven hundred fifty pounds.",
+   "imgs": [
+    "n053_0_a.png"
+   ]
+  },
+  {
+   "text": "They were called Radaranges. About six feet tall. As heavy as four grown men.",
+   "imgs": [
+    "d_name.png",
+    "d_heavy.png",
+    "n054_1_a.png"
+   ]
+  },
+  {
+   "text": "The magnetron ran so hot that the oven needed plumbing, with water flowing through to cool it.",
+   "imgs": [
+    "n055_0_a.png"
+   ]
+  },
+  {
+   "text": "And they cost thousands of dollars. More than a brand-new car.",
+   "imgs": [
+    "d_price.png",
+    "n056_1_a.png"
+   ]
+  },
+  {
+   "text": "In nineteen sixty-seven, a small one finally fit on a kitchen counter, for four hundred and ninety-five dollars.",
+   "imgs": [
+    "n060_0_a.png",
+    "d_495.png"
+   ]
+  },
+  {
+   "text": "From a seven-hundred-pound monster... to a box you can carry with one hand.",
+   "imgs": [
+    "d_shrink.png",
+    "n063_1_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 3,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "title": "This Egg Exploded in a Scientist's Face",
+ "src": "../microwave_story/scenes_qwen",
+ "hook": [
+  "THE EGG",
+  "EXPLODED?!"
+ ],
+ "top_title": "THE MICROWAVE EGG TEST",
+ "segments": [
+  {
+   "text": "This egg exploded right in a scientist's face.",
+   "imgs": [
+    "n045_1_a.png"
+   ]
+  },
+  {
+   "text": "Percy Spencer had just found that microwaves could pop popcorn.",
+   "imgs": [
+    "n042_1_a.png"
+   ]
+  },
+  {
+   "text": "So he put an egg in a kettle and aimed the microwaves at it.",
+   "imgs": [
+    "n043_0_a.png",
+    "n043_1_a.png"
+   ]
+  },
+  {
+   "text": "A doubtful colleague leaned in for a closer look...",
+   "imgs": [
+    "n044_0_a.png",
+    "n044_0_a~close.png"
+   ]
+  },
+  {
+   "text": "And the egg exploded. Right in his face.",
+   "imgs": [
+    "n045_0_a.png",
+    "n045_1_a.png"
+   ]
+  },
+  {
+   "text": "The microwaves heated the inside so fast that steam built up, with nowhere to go. Bang.",
+   "imgs": [
+    "d_egg.png",
+    "n045_0_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 0,
+   "sfx": "voice/omg_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 4,
+   "sfx": "voice/what_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "title": "This Egg Exploded in a Scientist's Face",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "This egg exploded right in a scientist's face.",
+   "pause": 1.35
+  },
+  {
+   "text": "Percy Spencer had just found that microwaves could pop popcorn."
+  },
+  {
+   "text": "So he put an egg in a kettle and aimed the microwaves at it."
+  },
+  {
+   "text": "A doubtful colleague leaned in for a closer look..."
+  },
+  {
+   "text": "And the egg exploded. Right in his face.",
+   "pause": 1.03
+  },
+  {
+   "text": "The microwaves heated the inside so fast that steam built up, with nowhere to go. Bang."
+  }
+ ]
+}

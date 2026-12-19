@@ -1,0 +1,125 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../microwave_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "IT MELTED",
+   "IN HIS POCKET?!"
+  ],
+  "until": 2.34
+ },
+ "top_title": "HOW THE MICROWAVE WAS BORN",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "n038_1_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "n036_0_a.png",
+   "at": 3.368,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "n036_0_a~close.png",
+   "at": 5.982,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "n037_0_a.png",
+   "at": 8.597,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n035_1_a.png",
+   "at": 9.891,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n038_0_a.png",
+   "at": 11.184,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "n039_0_a.png",
+   "at": 12.478,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "n040_0_a.png",
+   "at": 15.816,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "n041_0_a.png",
+   "at": 19.174,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "n042_0_a.png",
+   "at": 22.531,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "n042_1_a.png",
+   "at": 25.258,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946",
+   "at": 2.34,
+   "dur": 1.0
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m",
+   "rot": 6,
+   "color": "#2a9d8f",
+   "at": 21.02,
+   "dur": 1.29
+  }
+ ]
+}
