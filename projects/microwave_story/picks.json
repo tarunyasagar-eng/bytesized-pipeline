@@ -1,0 +1,437 @@
+{
+"g001": [
+"n000_0_a.png",
+"n000_1_a.png@warm"
+],
+"g002": [
+"n001_0_a.png",
+"n001_1_a.png@goo"
+],
+"g003": [
+"n002_0_a.png",
+"n002_1_a.png@room"
+],
+"g004": [
+"n003_0_a.png"
+],
+"g005": [
+"n004_0_a.png",
+"n004_1_a.png@kitchen"
+],
+"g006": [
+"d_question.png",
+"n005_1_a.png@what",
+"n005_1_a~close.png"
+],
+"g007": [
+"n006_0_a.png@egg",
+"d_heavy.png@oven",
+"n006_2_a.png@speed",
+"n006_0_a~close.png"
+],
+"g008": [
+"n007_0_a.png"
+],
+"g009": [
+"n008_0_a.png",
+"n008_1_a.png@Percy"
+],
+"g010": [
+"n009_0_a.png",
+"n009_1_a.png@aunt",
+"n009_0_a~close.png"
+],
+"g011": [
+"n010_0_a.png",
+"n010_0_a~close.png"
+],
+"g012": [
+"n011_0_a.png",
+"n011_1_a.png@sunrise",
+"n011_0_a~close.png"
+],
+"g013": [
+"n012_0_a.png",
+"n012_1_a.png@diploma"
+],
+"g014": [
+"n013_0_a.png",
+"n013_0_a~close.png"
+],
+"g015": [
+"n014_0_a.png",
+"n014_1_a.png@taught",
+"n014_0_a~close.png"
+],
+"g016": [
+"n015_0_a.png",
+"n015_1_a.png@radio",
+"n015_0_a~close.png"
+],
+"g017": [
+"n016_0_a.png"
+],
+"g018": [
+"n017_0_a.png",
+"n017_1_a.png@night",
+"n017_0_a~close.png"
+],
+"g019": [
+"n018_0_a.png",
+"n018_1_a.png@Raytheon"
+],
+"g020": [
+"n019_0_a.png",
+"n019_1_a.png@war"
+],
+"g021": [
+"n020_0_a.png"
+],
+"g022": [
+"n021_0_a.png",
+"n021_1_a.png@bombers"
+],
+"g023": [
+"n022_0_a.png",
+"d_radar.png@bounce",
+"n022_0_a~close.png"
+],
+"g024": [
+"d_shortwaves.png",
+"n023_1_a.png@periscope",
+"n023_1_a~close.png"
+],
+"g025": [
+"n024_0_a.png",
+"n024_0_a~close.png"
+],
+"g026": [
+"n025_0_a.png",
+"n025_1_a.png@Randall",
+"n025_2_a.png@hold",
+"n025_0_a~close.png"
+],
+"g027": [
+"n026_0_a.png",
+"n026_0_a~close.png",
+"n026_0_a~right.png"
+],
+"g028": [
+"n027_0_a.png",
+"n027_0_a~close.png"
+],
+"g029": [
+"n028_0_a.png",
+"n028_1_a.png@carried",
+"n028_0_a~close.png"
+],
+"g030": [
+"n029_0_a.png",
+"n029_1_a.png@valuable"
+],
+"g031": [
+"n030_0_a.png",
+"d_17.png@seventeen",
+"n030_0_a~close.png"
+],
+"g032": [
+"n031_0_a.png"
+],
+"g033": [
+"n032_0_a.png",
+"n032_1_a.png@punch"
+],
+"g034": [
+"d_production.png",
+"n033_1_a.png@shot"
+],
+"g035": [
+"n034_0_a.png",
+"n034_0_a~close.png"
+],
+"g036": [
+"n035_0_a.png",
+"n035_1_a.png@candy",
+"n035_0_a~close.png"
+],
+"g037": [
+"n036_0_a.png",
+"n036_0_a~close.png",
+"n036_0_a~right.png"
+],
+"g038": [
+"n037_0_a.png",
+"n037_0_a~close.png"
+],
+"g039": [
+"n038_0_a.png",
+"n038_1_a.png@melted"
+],
+"g040": [
+"n039_0_a.png",
+"n039_0_a~close.png",
+"n039_0_a~right.png"
+],
+"g041": [
+"n040_0_a.png",
+"n040_0_a~close.png"
+],
+"g042": [
+"n041_0_a.png"
+],
+"g043": [
+"n042_0_a.png",
+"n042_1_a.png@first"
+],
+"g044": [
+"n043_0_a.png",
+"n043_1_a.png@aimed"
+],
+"g045": [
+"n044_0_a.png",
+"n044_0_a~close.png"
+],
+"g046": [
+"n045_0_a.png",
+"n045_1_a.png@face"
+],
+"g047": [
+"n043_0_a.png",
+"d_egg.png@inside",
+"n045_0_a.png@Bang"
+],
+"g048": [
+"n047_0_a.png",
+"n047_0_a~close.png",
+"n047_0_a~right.png"
+],
+"g049": [
+"d_patent.png",
+"n048_1_a.png@filed",
+"n048_1_a~close.png"
+],
+"g050": [
+"d_bonus.png",
+"n049_1_a.png@Reportedly",
+"n049_1_a~close.png"
+],
+"g051": [
+"n050_0_a.png"
+],
+"g052": [
+"n051_0_a.png",
+"n051_0_a~close.png",
+"n051_0_a~right.png"
+],
+"g053": [
+"n052_0_a.png",
+"d_name.png@winner",
+"n052_0_a~close.png",
+"n052_0_a~right.png"
+],
+"g054": [
+"n053_0_a.png",
+"n053_0_a~close.png"
+],
+"g055": [
+"d_heavy.png",
+"n054_1_a.png@feet"
+],
+"g056": [
+"n055_0_a.png",
+"n055_0_a~close.png"
+],
+"g057": [
+"d_price.png",
+"n056_1_a.png@car"
+],
+"g058": [
+"n057_0_a.png",
+"n057_1_a.png@Trains",
+"n057_2_a.png@liners",
+"n057_3_a.png@Savannah"
+],
+"g059": [
+"n058_0_a.png",
+"n058_1_a.png@nobody",
+"n058_0_a~close.png"
+],
+"g060": [
+"n059_0_a.png",
+"n059_1_a.png@dinner"
+],
+"g061": [
+"n060_0_a.png",
+"d_495.png@four",
+"n060_0_a~close.png"
+],
+"g062": [
+"n061_0_a.png",
+"n061_0_a~close.png"
+],
+"g063": [
+"d_adoption.png",
+"n062_1_a.png@nineteen ninety",
+"n062_1_a~close.png"
+],
+"g064": [
+"d_shrink.png",
+"n063_1_a.png@box"
+],
+"g065": [
+"n064_0_a.png",
+"n064_0_a~close.png"
+],
+"g066": [
+"n065_0_a.png",
+"n065_1_a.png@magnetron",
+"n065_0_a~close.png"
+],
+"g067": [
+"n065_1_a.png",
+"d_box.png@bounce",
+"n065_1_a~close.png"
+],
+"g068": [
+"n067_0_a.png",
+"n067_1_a.png@water"
+],
+"g069": [
+"n067_1_a~close.png",
+"d_molecule.png@tiny"
+],
+"g070": [
+"n065_1_a~close.png",
+"d_flip.png@flip",
+"n065_1_a~right.png"
+],
+"g071": [
+"d_twist.png",
+"n067_1_a.png@Back",
+"d_twist.png@Billions"
+],
+"g072": [
+"d_heat.png",
+"n067_0_a~close.png@heat"
+],
+"g073": [
+"n072_0_a.png",
+"n072_1_a.png@dance",
+"n072_0_a~close.png"
+],
+"g074": [
+"n073_0_a.png",
+"n073_0_a~close.png"
+],
+"g075": [
+"n074_0_a.png",
+"d_mesh.png@microwave",
+"n074_0_a~close.png",
+"n074_0_a~right.png",
+"n074_0_a~left.png"
+],
+"g076": [
+"n075_0_a.png",
+"n075_0_a~close.png"
+],
+"g077": [
+"d_hotspots.png",
+"n076_1_a.png@turntable",
+"n076_1_a~close.png",
+"n076_1_a~right.png",
+"n076_1_a~left.png"
+],
+"g078": [
+"n077_0_a.png",
+"d_ice.png@crystal",
+"n077_0_a~close.png"
+],
+"g079": [
+"n078_0_a.png",
+"n078_0_a~close.png",
+"n078_0_a~right.png"
+],
+"g080": [
+"n079_0_a.png",
+"n079_0_a~close.png",
+"n079_0_a~right.png"
+],
+"g081": [
+"n080_0_a.png",
+"n080_0_a~close.png"
+],
+"g082": [
+"n081_0_a.png",
+"n081_1_a.png@flat",
+"n081_0_a~close.png"
+],
+"g083": [
+"n082_0_a.png",
+"d_choc.png@half",
+"n082_0_a~close.png"
+],
+"g084": [
+"d_choc.png",
+"d_math.png@multiply"
+],
+"g085": [
+"d_light.png",
+"n084_1_a.png@speed"
+],
+"g086": [
+"n085_0_a.png",
+"n085_1_a.png@Percy"
+],
+"g087": [
+"n086_0_a.png",
+"n086_0_a~close.png"
+],
+"g088": [
+"n087_0_a.png",
+"n087_0_a~close.png"
+],
+"g089": [
+"d_grape.png",
+"n086_0_a~close.png@grape",
+"n087_0_a.png@bursts",
+"n086_0_a~right.png"
+],
+"g090": [
+"n089_0_a.png",
+"n089_0_a~close.png"
+],
+"g091": [
+"d_wifi.png",
+"n090_1_a.png@slows",
+"n090_1_a~close.png",
+"n090_1_a~right.png"
+],
+"g092": [
+"n091_0_a.png",
+"n091_0_a~close.png"
+],
+"g093": [
+"n011_0_a.png",
+"n028_1_a.png@secret",
+"n038_0_a.png@candy",
+"n042_0_a.png@popcorn",
+"n045_1_a.png@unlucky"
+],
+"g094": [
+"n093_0_a.png",
+"d_hall.png@place",
+"n093_0_a~close.png"
+],
+"g095": [
+"n038_0_a.png",
+"n094_1_a.png@why"
+],
+"g096": [
+"n095_0_a.png",
+"n095_0_a~close.png"
+],
+"g097": [
+"n096_0_a.png",
+"n096_0_a~close.png"
+]
+}

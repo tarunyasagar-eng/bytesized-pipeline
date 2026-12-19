@@ -364,7 +364,9 @@
    "text": "Why? The microwaves heated the inside of the egg so fast that steam built up, with nowhere to go. Bang.",
    "pause": 0.35,
    "shots": [
-    "D: d_egg | an egg cut in half: steam builds up inside with nowhere to go, then BANG"
+    "R: n043_0_a.png",
+    "D: d_egg | an egg cut in half: steam builds up inside with nowhere to go, then BANG@@inside",
+    "R: n045_0_a.png@@Bang"
    ]
   },
   {
@@ -520,7 +522,8 @@
    "text": "It fires microwaves into a metal box, where they bounce off the walls, back and forth, again and again.",
    "pause": 0.35,
    "shots": [
-    "D: d_box | microwaves bouncing back and forth inside the metal box"
+    "R: n065_1_a.png",
+    "D: d_box | microwaves bouncing back and forth inside the metal box@@bounce"
    ]
   },
   {
@@ -535,28 +538,33 @@
    "text": "Each water molecule is a bit like a tiny magnet, with a plus end and a minus end.",
    "pause": 0.35,
    "shots": [
-    "D: d_molecule | a water molecule like a tiny magnet with a plus end and a minus end"
+    "R: n067_1_a~close.png",
+    "D: d_molecule | a water molecule like a tiny magnet with a plus end and a minus end@@tiny"
    ]
   },
   {
    "text": "The microwaves flip their electric field about two point four five billion times every second.",
    "pause": 0.35,
    "shots": [
-    "D: d_flip | the electric field flipping back and forth: about 2.45 billion times a second"
+    "R: n065_1_a~close.png",
+    "D: d_flip | the electric field flipping back and forth: about 2.45 billion times a second@@flip"
    ]
   },
   {
    "text": "And every time it flips, the water molecules twist to follow it. Back and forth. Billions of times a second.",
    "pause": 0.35,
    "shots": [
-    "D: d_twist | rows of water molecules twisting back and forth to follow the field"
+    "D: d_twist | rows of water molecules twisting back and forth to follow the field",
+    "R: n067_1_a.png@@Back",
+    "R: d_twist.png@@Billions"
    ]
   },
   {
    "text": "All that twisting, and bumping into their neighbours... is heat.",
    "pause": 0.35,
    "shots": [
-    "D: d_heat | jiggling molecules bumping into their neighbours and glowing warm"
+    "D: d_heat | jiggling molecules bumping into their neighbours and glowing warm",
+    "R: n067_0_a~close.png@@heat"
    ]
   },
   {
@@ -647,7 +655,8 @@
    "text": "So one whole wave is about twelve centimetres. Now multiply that by how many waves the oven makes every second: two point four five billion.",
    "pause": 0.35,
    "shots": [
-    "D: d_math | 12 cm x 2.45 billion waves every second"
+    "R: d_choc.png",
+    "D: d_math | 12 cm x 2.45 billion waves every second@@multiply"
    ]
   },
   {
@@ -684,7 +693,9 @@
    "text": "Scientists published a whole study about it in twenty nineteen. The two grape halves trap the microwaves between them, until the energy bursts out as plasma.",
    "pause": 0.35,
    "shots": [
-    "D: d_grape | two grape halves trap the microwaves until the energy bursts out as plasma (2019 study)"
+    "D: d_grape | two grape halves trap the microwaves until the energy bursts out as plasma (2019 study)",
+    "R: n086_0_a~close.png@@grape",
+    "R: n087_0_a.png@@bursts"
    ]
   },
   {

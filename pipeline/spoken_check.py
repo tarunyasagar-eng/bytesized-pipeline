@@ -20,18 +20,30 @@ def norm(text):
     """lowercase word tokens; hyphens split words ("forty-five" -> forty five); digits kept as one token"""
     text = text.replace("’", "'").replace("%", " percent")
     text = re.sub(r"(?<=\d),(?=\d{3})", "", text)
-    text = re.sub(r"(?<=\d)\.(?=\d)", " point ", text)                       # "23.5" -> "23 point 5"
+    text = re.sub(r"(?<=\d)\.(\d+)", lambda m: " point " + " ".join(m.group(1)), text)   # "2.45" -> "2 point 4 5" (digits after the point are said one by one)
     text = re.sub(r"(?<=\d)\s?(cm|km|mm)\b", lambda m: " " + UNITS[m.group(1)], text)   # "3.8cm"
     text = re.sub(r"(?i)\bbite[\s-]sized\b", "bytesized", text)                # the channel name, said aloud
     text = re.sub(r"£\s?(\d+)", r"\1 pounds", text); text = re.sub(r"\$\s?(\d+)", r"\1 dollars", text)
     # apostrophes are dropped: "ship's"/"ships'"/"ships" and "Cook's"/"Cooks" sound the same, and Whisper picks freely
     return [w for w in (re.sub(r"[^a-z0-9]", "", x.lower()) for x in re.split(r"[\s\-—–/]+", text)) if w]
+MONTHS = {"january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"}
+ORD = {1: "first", 2: "second", 3: "third", 5: "fifth", 8: "eighth", 9: "ninth", 12: "twelfth", 20: "twentieth", 30: "thirtieth"}
+def _ordinal(n):
+    if n in ORD: return [ORD[n]]
+    if n > 20 and n % 10: return [TENS[n // 10]] + _ordinal(n % 10)
+    return [_cardinal(n)[0] + "th"]
+def _hundreds(n):
+    """1295 -> "twelve hundred ninety five" (prices and counts said in hundreds)"""
+    return _cardinal(n // 100) + ["hundred"] + (_cardinal(n % 100) if n % 100 else [])
 def _expand(tokens):
     """all spellings of a token list, digits spelled out year-style and cardinal-style (capped)"""
     outs = [[]]
-    for t in tokens:
-        if t.isdigit():
+    for i, t in enumerate(tokens):
+        if t.isdigit() and i and tokens[i - 1] in MONTHS and 1 <= int(t) <= 31:   # "October 8" = "October (the) eighth"
+            n = int(t); alts = {tuple(_cardinal(n)), tuple(_ordinal(n)), ("the",) + tuple(_ordinal(n))}
+        elif t.isdigit():
             n = int(t); alts = {tuple(_cardinal(n)), tuple(_year(n))}
+            if 1100 <= n <= 9999 and n % 1000 >= 100: alts.add(tuple(_hundreds(n)))
         elif re.fullmatch(r"\d+s", t):   # "1850s" -> "eighteen fifties"
             n = int(t[:-1]); y = _year(n); alts = {tuple(y[:-1] + [y[-1][:-1] + "ies" if y[-1].endswith("y") else y[-1] + "s"])}
         elif re.fullmatch(r"\d+(st|nd|rd|th)", t):
@@ -43,7 +55,7 @@ def _expand(tokens):
 UNITS = {"cm": "centimetres", "km": "kilometres", "mm": "millimetres"}
 SPELLING = {"centimeters": "centimetres", "kilometers": "kilometres", "millimeters": "millimetres", "meters": "metres",
             # same sound, different spelling (UK/US) or a proper noun Whisper spells by ear
-            "story": "storey", "gray": "grey", "tons": "tonnes", "ton": "tonne", "siwa": "sihwa", "shiwa": "sihwa"}
+            "story": "storey", "gray": "grey", "neighbors": "neighbours", "neighbor": "neighbour", "tons": "tonnes", "ton": "tonne", "siwa": "sihwa", "shiwa": "sihwa"}
 # True homophones (identical pronunciation) that speech-to-text picks between by guessing the meaning.
 HOMOPHONE = {"breaking": "braking", "break": "brake", "breaks": "brakes"}
 # Whisper spells uncommon names by sound; these are the same spoken word. Only names go here, never ordinary words.

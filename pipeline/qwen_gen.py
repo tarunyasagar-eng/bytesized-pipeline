@@ -120,6 +120,9 @@ def main():
     shutil.rmtree(work, ignore_errors=True); os.makedirs(work)
     src = open(os.path.join(ROOT, "kaggle", "qwen_edit_template.py")).read()
     src = src.replace("__SHOTS_JSON__", json.dumps(shots)).replace("__CONFIG_JSON__", json.dumps(cfg)).replace("__REFS_JSON__", json.dumps(refs))
+    if len(src) > 950_000 and not a.dry:   # Kaggle answers a bigger script with a bare "400 Bad Request" (microwave part 1, 2026-12-19)
+        sys.exit(f"kernel script is {len(src)/1e6:.2f} MB (limit about 1 MB): shrink the cast/*_ref.png files "
+                 "(PIL quantize to 256 colours) or split the batch so it carries fewer reference sheets")
     open(f"{work}/generator.py", "w").write(src)
     json.dump({"id": f"{OWNER}/{a.slug}", "title": a.slug.replace("-", " ").title(), "code_file": "generator.py",
                "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True,
