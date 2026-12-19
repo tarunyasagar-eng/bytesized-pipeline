@@ -55,7 +55,7 @@ SHORTS = {
   desc="The first Radarange microwave ovens of the late 1940s were about six feet tall, weighed around 750 pounds, needed water pipes to cool them and cost more than a new car.",
   tags=["microwave", "radarange", "history", "inventions", "shorts"], hashtags="#microwave #history #inventions #facts #shorts"),
  "short_micro_chocolate": dict(
-  title="Measure the Speed of Light With Chocolate", hook=["SPEED OF LIGHT", "WITH CHOCOLATE?!"], top_title="KITCHEN SCIENCE",
+  title="Measure the Speed of Light With Chocolate", hook=["SPEED OF LIGHT", "FROM CANDY?!"], top_title="KITCHEN SCIENCE",
   segs=[("Measure the speed of light with chocolate.", ["n080_0_a.png"]),
         ("Take the turntable out of your microwave, so nothing spins.", ["n081_0_a.png"]),
         ("Put in a flat bar of chocolate, and heat it for just a few seconds.", ["n081_1_a.png"]),

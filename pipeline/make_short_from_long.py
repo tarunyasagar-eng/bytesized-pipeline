@@ -12,8 +12,11 @@ ap.add_argument("--engine", default="kokoro", choices=["kokoro", "edge"]); ap.ad
 ap.add_argument("--pace", default="1.08"); a = ap.parse_args()
 P = lambda f: os.path.join(a.proj, f)
 S = json.load(open(P("short.json")))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from zoomcrop import make as _crop   # "~close" crops are (re)cut here, so a repaired frame never ships with a stale crop
 for seg in S["segments"]:
     for im in seg["imgs"]:
+        if "~" in im: _crop(os.path.join(a.proj, S["src"]), im)
         assert os.path.exists(os.path.join(a.proj, S["src"], im)), im
 import wave as _wave
 VOICE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "sfx")

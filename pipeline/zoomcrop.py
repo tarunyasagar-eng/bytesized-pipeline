@@ -9,10 +9,13 @@ KINDS = {"close": (1.38, 0.5, 0.45), "left": (1.25, 0.3, 0.5), "right": (1.25, 0
 
 def make(scene_dir, name):
     out = os.path.join(scene_dir, name)
-    if os.path.exists(out) or "~" not in name: return out
+    if "~" not in name: return out
     base, kind = name[:-4].split("~", 1)
+    src = os.path.join(scene_dir, base + ".png")
+    # re-cut when the frame was repaired after the crop was made (stale crops of replaced frames reached a render, microwave 2026-12-19)
+    if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(src): return out
     z, fx, fy = KINDS[kind]
-    im = Image.open(os.path.join(scene_dir, base + ".png")).convert("RGB")
+    im = Image.open(src).convert("RGB")
     W, H = im.size; w, h = round(W / z), round(H / z)
     x0 = min(max(round(fx * W - w / 2), 0), W - w); y0 = min(max(round(fy * H - h / 2), 0), H - h)
     im.crop((x0, y0, x0 + w, y0 + h)).resize((W, H), Image.LANCZOS).save(out)
