@@ -1356,13 +1356,6 @@
    "transition": "cut"
   },
   {
-   "img": "n082_0_a~close.png",
-   "at": 485.548,
-   "move": "drift",
-   "group": 82,
-   "transition": "cut"
-  },
-  {
    "img": "d_choc.png",
    "at": 486.541,
    "move": "drift_l",
