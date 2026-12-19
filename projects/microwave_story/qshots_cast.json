@@ -1,0 +1,42 @@
+[
+ {
+  "id": "percy_opt1",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes, standing facing the camera, arms relaxed, friendly smile, on a plain light grey background, this is the only character"
+ },
+ {
+  "id": "percy_opt2",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes, standing facing the camera, one hand raised in a small wave, friendly smile, on a plain light grey background, this is the only character"
+ },
+ {
+  "id": "kidpercy_opt1",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers, standing facing the camera, arms relaxed, friendly smile, on a plain light grey background, this is the only character"
+ },
+ {
+  "id": "kidpercy_opt2",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers, standing facing the camera, one hand raised in a small wave, friendly smile, on a plain light grey background, this is the only character"
+ },
+ {
+  "id": "sailor_opt1",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of Percy as a young sailor, a stickman with dot eyes and a small mouth, a plain round white head, a white sailor uniform with a navy blue collar and a white sailor cap, standing facing the camera, arms relaxed, friendly smile, on a plain light grey background, this is the only character"
+ },
+ {
+  "id": "sailor_opt2",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of Percy as a young sailor, a stickman with dot eyes and a small mouth, a plain round white head, a white sailor uniform with a navy blue collar and a white sailor cap, standing facing the camera, one hand raised in a small wave, friendly smile, on a plain light grey background, this is the only character"
+ },
+ {
+  "id": "colleague_opt1",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of the colleague, a stickman man with dot eyes and a small mouth, a plain round white head, thick black glasses, a yellow bow tie and a brown vest over a light blue shirt, standing facing the camera, arms relaxed, friendly smile, on a plain light grey background, this is the only character"
+ },
+ {
+  "id": "colleague_opt2",
+  "ref": "stick1",
+  "prompt": "a full-body character sheet of the colleague, a stickman man with dot eyes and a small mouth, a plain round white head, thick black glasses, a yellow bow tie and a brown vest over a light blue shirt, standing facing the camera, one hand raised in a small wave, friendly smile, on a plain light grey background, this is the only character"
+ }
+]

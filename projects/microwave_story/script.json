@@ -1,0 +1,801 @@
+{
+ "title": "How a Melted Candy Bar Gave Us the Microwave",
+ "voice": "chatterbox:michael_onyx40",
+ "notes": "Owner picked 2026-12-19, script approved 2026-12-19. Same voice and pipeline as Moon v3.",
+ "segments": [
+  {
+   "text": "Imagine you're standing next to a humming machine... and you feel something warm and sticky in your pocket.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) standing next to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, touching his hoodie pocket, surprised face",
+    "S: close-up of a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing, glowing tubes humming, no people@@warm"
+   ],
+   "ch": "Cold open"
+  },
+  {
+   "text": "You reach in. Your candy bar has melted. Into goo.",
+   "pause": 0.35,
+   "shots": [
+    "S: a candy bar in a plain red wrapper with no writing melted into brown goo and dripping off the edge of a wooden workbench, no people",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) holding up a dripping melted candy bar between two fingers, grossed-out face, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows@@goo"
+   ]
+  },
+  {
+   "text": "Nobody touched it. There's no fire. No stove. The room isn't even hot.",
+   "pause": 0.35,
+   "shots": [
+    "S: a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, calm and tidy, no fire and no stove anywhere, no people",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) looking around a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows with a confused face, palms up@@room"
+   ]
+  },
+  {
+   "text": "Most people would shrug and grab a napkin.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) shrugging and wiping his hand with a white paper napkin in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, bored face"
+   ]
+  },
+  {
+   "text": "But one man stopped... and asked a question that ended up in almost every kitchen on Earth.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, looking down at his coat pocket with one finger raised, curious face",
+    "S: a cosy kitchen at night with a glowing microwave oven on the counter, no people@@kitchen"
+   ]
+  },
+  {
+   "text": "How did a melted snack give you the microwave oven? And what is that box really doing to your food every time you press start?",
+   "pause": 0.45,
+   "shots": [
+    "D: d_question | a melted candy bar, a big question mark, and a microwave oven",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window looking at the microwave oven with a puzzled face, finger on chin@@what"
+   ]
+  },
+  {
+   "text": "On the way, you'll see an egg explode in a scientist's face, an oven that weighed as much as four grown men, and a way to measure the speed of light... with a bar of chocolate.",
+   "pause": 0.35,
+   "shots": [
+    "S: a raw egg bursting out of an old metal kettle in a splash of yellow yolk on a lab bench, no people@@egg",
+    "D: d_heavy | the giant first microwave oven on a balance scale against four stickman figures@@oven",
+    "S: a flat bar of chocolate on a white plate with a neat row of evenly spaced melted spots, no people@@speed"
+   ]
+  },
+  {
+   "text": "Let's press start.",
+   "pause": 0.6,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) pressing the start button of the white microwave oven in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, the oven light glowing, big grin"
+   ]
+  },
+  {
+   "text": "First, meet the man with the candy bar. His name was Percy Spencer.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows with his arms crossed, smiling at the viewer",
+    "C: percy | close-up portrait of Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, friendly smile@@Percy"
+   ],
+   "ch": "Chapter 1: The boy who taught himself"
+  },
+  {
+   "text": "He was born in Maine, in eighteen ninety-four. When he was a baby, his father died, and his mother couldn't keep him. So an aunt and uncle took him in.",
+   "pause": 0.35,
+   "shots": [
+    "S: a small wooden farmhouse in snowy 1890s Maine with pine trees and a smoking chimney, no people",
+    "S: a stickman aunt with dot eyes and a small mouth with a hair bun, a long dark green dress and a white apron, and a stickman uncle with dot eyes and a small mouth in blue overalls and a straw hat, holding a tiny baby wrapped in a blanket on the porch of a small wooden farmhouse in snowy 1890s Maine with pine trees and a smoking chimney@@aunt"
+   ]
+  },
+  {
+   "text": "Then his uncle died too. Percy was seven.",
+   "pause": 0.35,
+   "shots": [
+    "C: kidpercy | young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers sitting alone on the porch steps of a small wooden farmhouse with an empty rocking chair beside him, autumn leaves falling, sad face"
+   ]
+  },
+  {
+   "text": "By twelve, he'd left school to work in a spool mill, from sunrise to sunset, to help keep food on the table.",
+   "pause": 0.35,
+   "shots": [
+    "C: kidpercy | young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers carrying a tall stack of wooden spools in an old wooden spool mill with spinning leather belts, piles of wooden thread spools and dusty sunbeams, tired face",
+    "S: an old wooden mill building beside a river at sunrise, smoke from its chimney, no people@@sunrise"
+   ]
+  },
+  {
+   "text": "No science classes. No diploma. He never even finished grammar school.",
+   "pause": 0.35,
+   "shots": [
+    "S: an empty old schoolroom with wooden desks, an iron stove and a blank chalkboard, no people",
+    "C: kidpercy | young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers looking in through the window of a small schoolhouse from outside, wistful face@@diploma"
+   ]
+  },
+  {
+   "text": "But Percy was curious about one thing above everything else: electricity.",
+   "pause": 0.35,
+   "shots": [
+    "C: kidpercy | young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers staring amazed at a glowing light bulb hanging from a wire in an old wooden spool mill with spinning leather belts, piles of wooden thread spools and dusty sunbeams, eyes wide"
+   ]
+  },
+  {
+   "text": "When a local paper mill switched to electric power, hardly anyone in town understood it. So Percy taught himself, and got the job wiring it up. As a teenager.",
+   "pause": 0.35,
+   "shots": [
+    "S: a big old paper mill beside a river with brand-new wooden electric poles and wires, 1910, no people",
+    "C: kidpercy | young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers on a wooden ladder wiring a big electric switchboard covered in glowing bulbs and switches in a paper mill, determined face@@taught"
+   ]
+  },
+  {
+   "text": "Then, in nineteen twelve, the Titanic sank. Percy read about its radio operators, tapping out calls for help as the ship went down.",
+   "pause": 0.35,
+   "shots": [
+    "S: a huge ocean liner with four funnels sinking at night in an icy sea, icebergs and tiny lifeboats, no people",
+    "S: a ship's radio room at night with an old telegraph key, sparking radio equipment and headphones on the desk, no people@@radio"
+   ]
+  },
+  {
+   "text": "That was it. Radio.",
+   "pause": 0.45,
+   "shots": [
+    "C: kidpercy | young Percy, a small stickman boy with dot eyes and a small mouth, a plain round white head, a brown flat cap, a patched beige shirt with brown braces and short grey trousers wearing big old headphones next to a homemade crystal radio set on a wooden table, excited face"
+   ]
+  },
+  {
+   "text": "He joined the U.S. Navy as a radio operator. On long night watches, he taught himself from textbooks: maths, chemistry, physics.",
+   "pause": 0.35,
+   "shots": [
+    "C: sailor | Percy as a young sailor, a stickman with dot eyes and a small mouth, a plain round white head, a white sailor uniform with a navy blue collar and a white sailor cap tapping a telegraph key with headphones on in a navy ship's radio room",
+    "C: sailor | Percy as a young sailor, a stickman with dot eyes and a small mouth, a plain round white head, a white sailor uniform with a navy blue collar and a white sailor cap reading a thick textbook by lantern light on a ship's deck at night under the stars@@night"
+   ]
+  },
+  {
+   "text": "After the Navy, he joined a small company near Boston called Raytheon.",
+   "pause": 0.35,
+   "shots": [
+    "S: a small 1920s brick workshop building near Boston with trees and a gravel path, no signs, no people",
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes soldering wires at a workbench in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, focused@@Raytheon"
+   ]
+  },
+  {
+   "text": "And that's where Percy got his hands on a machine so secret... it would help win a world war.",
+   "pause": 0.35,
+   "shots": [
+    "S: a mysterious copper device glowing on a dark velvet cloth in a dark room, dramatic light, no people",
+    "S: a squadron of old propeller planes with no markings flying above the clouds at sunset, no people@@war"
+   ]
+  },
+  {
+   "text": "So what was it?",
+   "pause": 0.6,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes in a dim a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows leaning toward the viewer with a raised finger and a mysterious smile"
+   ]
+  },
+  {
+   "text": "Picture nineteen forty. Britain is at war, and enemy bombers are coming at night.",
+   "pause": 0.35,
+   "shots": [
+    "S: an old city at night in 1940 with searchlight beams crossing the sky above dark rooftops and chimneys, no people",
+    "S: dark silhouettes of old propeller bombers with no markings flying through the night sky over clouds, no people@@bombers"
+   ],
+   "ch": "Chapter 2: The most valuable cargo"
+  },
+  {
+   "text": "To spot them, you need radar. You send out radio waves, they bounce off a plane, and you catch the echo.",
+   "pause": 0.35,
+   "shots": [
+    "S: a 1940s radar station on a seaside cliff with a big lattice radar antenna and a small hut, at dusk, no people",
+    "D: d_radar | a radar dish sending waves to a plane and catching the echo@@bounce"
+   ]
+  },
+  {
+   "text": "The shorter the waves, the sharper you see. Short waves could pick out a plane in the dark... or even a submarine's periscope poking out of the sea.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_shortwaves | long waves give a blurry blob, short waves give a sharp plane",
+    "S: a submarine periscope poking out of a dark calm sea at night, a small white wake, no people@@periscope"
+   ]
+  },
+  {
+   "text": "But making short, powerful waves was really hard.",
+   "pause": 0.35,
+   "shots": [
+    "S: a messy 1940 lab bench with broken glass tubes, tangled wires and a puff of smoke, no people"
+   ]
+  },
+  {
+   "text": "Then, at a university in Birmingham, two scientists, John Randall and Harry Boot, built a small block of copper with holes drilled through it. Something you could hold in your hand.",
+   "pause": 0.35,
+   "shots": [
+    "S: a red brick university building with tall arched windows in 1940, no people",
+    "S: two stickman scientists with dot eyes and a small mouth in a 1940 university lab, one in a brown tweed jacket with a green bow tie, the other in a navy sweater vest with rolled-up sleeves, proudly holding up a small copper block@@Randall",
+    "S: close-up of a small round copper block with eight holes drilled in a ring around a centre hole on a wooden bench, no people@@hold"
+   ]
+  },
+  {
+   "text": "They called it the cavity magnetron. And it blasted out microwaves far more powerful than anything before.",
+   "pause": 0.35,
+   "shots": [
+    "S: the round copper block glowing hot orange with beams of energy shooting out of it in a dark lab, no people"
+   ]
+  },
+  {
+   "text": "There was a problem, though. Britain was being bombed. It couldn't build nearly enough of them.",
+   "pause": 0.35,
+   "shots": [
+    "S: an old brick factory with a broken roof and smoke rising at dawn, rubble in the yard, no people"
+   ]
+  },
+  {
+   "text": "So in September nineteen forty, a secret British team carried one across the Atlantic, to America.",
+   "pause": 0.35,
+   "shots": [
+    "S: an old grey steamship crossing the stormy Atlantic Ocean at night, big waves, no people",
+    "S: a small black metal box with brass corners locked on a table in a ship's cabin, a porthole showing the stormy sea, no people@@carried"
+   ]
+  },
+  {
+   "text": "An American historian later called it \"the most valuable cargo ever brought to our shores.\"",
+   "pause": 0.35,
+   "shots": [
+    "S: a stickman historian with dot eyes and a small mouth with white hair, round spectacles and a tweed jacket writing in a big book at a desk piled with old books, lamp light, the pages show only wavy lines",
+    "S: the small black metal box open on a table with the glowing copper block inside, golden light, no people@@valuable"
+   ]
+  },
+  {
+   "text": "Raytheon got the job of building them. But each one was carved by hand. In nineteen forty-one, the company could make about seventeen a day.",
+   "pause": 0.35,
+   "shots": [
+    "S: a 1941 factory floor where three stickman workers with dot eyes and a small mouth, one in a flat cap, one with a red headscarf and one in grey overalls, carefully carve copper blocks by hand at lathes",
+    "D: d_17 | seventeen small copper blocks: about 17 a day@@seventeen"
+   ]
+  },
+  {
+   "text": "Percy looked at that and thought: way too slow.",
+   "pause": 0.45,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing with his arms crossed on a 1941 factory floor, unimpressed face, shaking his head"
+   ]
+  },
+  {
+   "text": "So he worked out how to punch the parts out of sheet metal, like cookie cutters, instead of carving each one.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes holding up a metal sheet with neat shapes punched out of it like a cookie cutter sheet, excited face",
+    "S: a big 1940s punch press stamping copper shapes out of a metal sheet, sparks, no people@@punch"
+   ]
+  },
+  {
+   "text": "Production shot up to about two thousand six hundred a day.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_production | a short bar for 17 a day and a giant bar for 2,600 a day",
+    "S: a long conveyor belt carrying hundreds of shiny copper blocks in neat rows through a big factory, no people@@shot"
+   ]
+  },
+  {
+   "text": "The boy who never finished school was now one of America's top radar experts.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing proudly with his hands on his hips in front of rows of big radar machines, confident smile"
+   ]
+  },
+  {
+   "text": "And he spent his days standing right next to these machines. Which is exactly where that candy bar comes in.",
+   "pause": 0.6,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing right next to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+    "S: close-up of a candy bar in a plain red wrapper with no writing peeking out of the pocket of a white lab coat@@candy"
+   ]
+  },
+  {
+   "text": "Near the end of the war, Percy was testing a magnetron. He stood beside it, like he did every day.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes turning a dial on a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, focused face, the tubes glowing"
+   ],
+   "ch": "Chapter 3: The melted candy bar"
+  },
+  {
+   "text": "Then he felt it. Something warm in his pocket.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes frozen next to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing, looking down at his coat pocket, surprised face"
+   ]
+  },
+  {
+   "text": "His candy bar had melted.",
+   "pause": 0.45,
+   "shots": [
+    "S: a candy bar in a plain red wrapper with no writing melted and oozing brown goo on a lab bench, no people",
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes holding up a dripping melted candy bar in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, amazed face@@melted"
+   ]
+  },
+  {
+   "text": "Other people might have noticed things like this before. But Percy did what curious people do. He didn't grab a napkin. He grabbed an experiment.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes rolling up his sleeves next to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing, eager grin"
+   ]
+  },
+  {
+   "text": "He brought in a bag of popcorn kernels and held them near the magnetron...",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes holding a small paper bag of popcorn kernels up to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows"
+   ]
+  },
+  {
+   "text": "Pop. Pop pop pop!",
+   "pause": 0.45,
+   "shots": [
+    "S: popcorn kernels bursting into fluffy white popcorn in mid-air next to glowing vacuum tubes, no people"
+   ]
+  },
+  {
+   "text": "Popcorn, flying all over the lab. Maybe the first microwave popcorn in history.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes laughing as fluffy popcorn flies all around him in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+    "S: popcorn scattered all over the workbenches and the floor of a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows, no people@@first"
+   ]
+  },
+  {
+   "text": "Then he tried an egg. He put it in a kettle and aimed the microwaves at it.",
+   "pause": 0.35,
+   "shots": [
+    "S: a raw egg sitting inside an old metal kettle on a lab bench with a metal horn aimed at it, no people",
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes aiming a metal horn connected to a big humming magnetron test machine with glowing orange vacuum tubes, copper pipes and round dials with no writing at an old kettle on the bench@@aimed"
+   ]
+  },
+  {
+   "text": "A doubtful colleague leaned in for a closer look...",
+   "pause": 0.35,
+   "shots": [
+    "C: colleague | the colleague, a stickman man with dot eyes and a small mouth, a plain round white head, thick black glasses, a yellow bow tie and a brown vest over a light blue shirt leaning in close and peering into an old metal kettle on a lab bench, doubtful face, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows"
+   ]
+  },
+  {
+   "text": "And the egg exploded. Right in his face.",
+   "pause": 0.45,
+   "shots": [
+    "S: a raw egg exploding out of an old metal kettle in a big splash of yellow yolk, no people",
+    "C: colleague | the colleague, a stickman man with dot eyes and a small mouth, a plain round white head, thick black glasses, a yellow bow tie and a brown vest over a light blue shirt with his face and glasses splattered with yellow egg yolk, shocked face, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows@@face"
+   ]
+  },
+  {
+   "text": "Why? The microwaves heated the inside of the egg so fast that steam built up, with nowhere to go. Bang.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_egg | an egg cut in half: steam builds up inside with nowhere to go, then BANG"
+   ]
+  },
+  {
+   "text": "Gross? Yes. But Percy was thrilled. He had just shown that microwaves could cook food. Fast.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes jumping with joy with both fists in the air in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows"
+   ]
+  },
+  {
+   "text": "On October the eighth, nineteen forty-five, Raytheon filed a patent for cooking food with microwaves.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_patent | a patent paper with a drawing of an oven box: filed 8 October 1945",
+    "S: a fountain pen and a red wax seal on a wooden office desk, warm lamp light, no people@@filed"
+   ]
+  },
+  {
+   "text": "And Percy's reward? Raytheon usually gave a small bonus for each patent. Reportedly... two dollars.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_bonus | a big $2 plaque next to a microwave oven",
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes holding two small silver coins in his open palm, awkward smile, in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows@@Reportedly"
+   ]
+  },
+  {
+   "text": "Two dollars. For the microwave oven.",
+   "pause": 0.5,
+   "shots": [
+    "C: percy | close-up of Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes with a flat, unimpressed face, holding two small silver coins"
+   ]
+  },
+  {
+   "text": "But turning it into an oven people could actually buy? That was going to be a much bigger problem. Literally.",
+   "pause": 0.6,
+   "shots": [
+    "S: a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it standing in an empty warehouse, much taller than the door beside it, no people"
+   ]
+  },
+  {
+   "text": "Raytheon held a contest among its workers to name the new machine. The winner: Radarange. Radar, plus range, an old word for a cooker.",
+   "pause": 0.35,
+   "shots": [
+    "S: a wooden box overflowing with folded blank paper slips on an office desk, no people",
+    "D: d_name | RADAR + RANGE = RADARANGE@@winner"
+   ],
+   "ch": "Chapter 4: The oven as tall as a man"
+  },
+  {
+   "text": "The first ones, in the late nineteen forties, were monsters.",
+   "pause": 0.35,
+   "shots": [
+    "S: a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it in a 1940s restaurant kitchen with steel counters, pots and pans hanging, and checkered floor tiles, no people"
+   ]
+  },
+  {
+   "text": "About six feet tall. Around seven hundred and fifty pounds. As heavy as four grown men.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_heavy | the giant oven: about 6 feet tall, about 750 pounds, as heavy as four grown men",
+    "S: a stickman chef with dot eyes and a small mouth in a tall white chef hat and apron standing next to a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it in a 1940s restaurant kitchen with steel counters, pots and pans hanging, and checkered floor tiles, the oven much taller than him@@feet"
+   ]
+  },
+  {
+   "text": "The magnetron ran so hot that the oven needed plumbing, with water flowing through to cool it.",
+   "pause": 0.35,
+   "shots": [
+    "S: the back of a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it with copper water pipes, a tap and a rubber hose connected, a puff of steam, no people"
+   ]
+  },
+  {
+   "text": "And the price? Thousands of dollars. More than a brand-new car.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_price | the oven's price tag: thousands of dollars, more than a new car",
+    "S: a shiny 1940s car parked on a quiet street, no people@@car"
+   ]
+  },
+  {
+   "text": "So who bought one? Restaurants. Trains. Ocean liners. Even the Savannah, a nuclear-powered ship, had a Radarange in its kitchen.",
+   "pause": 0.35,
+   "shots": [
+    "S: a giant steel 1947 microwave oven as tall as a refrigerator, with a small door window and round dials, no writing on it in a busy a 1940s restaurant kitchen with steel counters, pots and pans hanging, and checkered floor tiles, plates of hot food on the counter, no people",
+    "S: the steel kitchen of an old train dining car with a big steel oven, the countryside outside the window, no people@@Trains",
+    "S: a huge ocean liner sailing on a sunny sea, no people@@liners",
+    "S: a sleek white cargo ship with a rounded bow sailing on a calm sea, no people@@Savannah"
+   ]
+  },
+  {
+   "text": "In nineteen fifty-five, the first microwave for homes went on sale. It cost about twelve hundred and ninety-five dollars... and almost nobody bought it.",
+   "pause": 0.35,
+   "shots": [
+    "S: a 1955 kitchen with pastel mint cabinets and a big built-in wall microwave oven with chrome trim, no people",
+    "S: a dusty 1955 appliance shop with a big microwave oven on display under cobwebs, no signs, no people@@nobody"
+   ]
+  },
+  {
+   "text": "People were nervous, too. Radiation? In my kitchen? Next to my dinner?",
+   "pause": 0.45,
+   "shots": [
+    "S: a stickman woman with dot eyes and a small mouth with curly red hair and a polka-dot dress peeking nervously at a big microwave oven from behind a kitchen door in 1955",
+    "S: a stickman man with dot eyes and a small mouth with a black moustache and a brown cardigan holding his dinner plate away from a big microwave oven, worried face, 1955 kitchen@@dinner"
+   ]
+  },
+  {
+   "text": "Then, in nineteen sixty-seven, came the game changer: a small Radarange that sat on your kitchen counter, for four hundred and ninety-five dollars.",
+   "pause": 0.35,
+   "shots": [
+    "S: a small 1967 countertop microwave oven with wood-grain sides and a big round dial on the counter of an orange and brown 1960s kitchen, no people",
+    "D: d_495 | price tag: $495, 1967@@four"
+   ]
+  },
+  {
+   "text": "Still pricey. But now it fit in a normal home.",
+   "pause": 0.35,
+   "shots": [
+    "S: a cosy 1960s family kitchen with the small wood-grain countertop microwave and a set dinner table, no people"
+   ]
+  },
+  {
+   "text": "Prices kept falling. In nineteen eighty-six, about one in four American homes had a microwave. By nineteen ninety-seven, it was about nine in ten.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_adoption | homes with a microwave: about 1 in 4 in 1986, about 9 in 10 in 1997",
+    "S: a 1990s suburban street of houses at dusk with warm lit windows, no people@@nineteen ninety"
+   ]
+  },
+  {
+   "text": "From a seven-hundred-pound monster... to a box you can carry with one hand.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_shrink | the giant 1947 oven next to a small modern microwave",
+    "S: a small modern white microwave oven on a kitchen counter, no people@@box"
+   ]
+  },
+  {
+   "text": "But here's the question most people never ask. What's actually going on in there?",
+   "pause": 0.6,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) peering curiously into the glowing window of the microwave oven in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window"
+   ]
+  },
+  {
+   "text": "Press start. Hear that hum? That's a magnetron. A great-great-grandchild of the one that crossed the Atlantic.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) pressing the start button of the microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, listening with a hand at his ear",
+    "S: cutaway view inside a modern microwave oven showing a small glowing magnetron box behind the side wall, no people@@magnetron"
+   ],
+   "ch": "Chapter 5: The dance inside the box"
+  },
+  {
+   "text": "It fires microwaves into a metal box, where they bounce off the walls, back and forth, again and again.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_box | microwaves bouncing back and forth inside the metal box"
+   ]
+  },
+  {
+   "text": "Now zoom in on your food. Way in. Down to the water.",
+   "pause": 0.35,
+   "shots": [
+    "S: a bowl of steaming tomato soup on the glass turntable inside a microwave oven, close-up, no people",
+    "S: extreme close-up of the surface of the soup with tiny glowing droplets, like a microscope view, no people@@water"
+   ]
+  },
+  {
+   "text": "Each water molecule is a bit like a tiny magnet, with a plus end and a minus end.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_molecule | a water molecule like a tiny magnet with a plus end and a minus end"
+   ]
+  },
+  {
+   "text": "The microwaves flip their electric field about two point four five billion times every second.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_flip | the electric field flipping back and forth: about 2.45 billion times a second"
+   ]
+  },
+  {
+   "text": "And every time it flips, the water molecules twist to follow it. Back and forth. Billions of times a second.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_twist | rows of water molecules twisting back and forth to follow the field"
+   ]
+  },
+  {
+   "text": "All that twisting, and bumping into their neighbours... is heat.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_heat | jiggling molecules bumping into their neighbours and glowing warm"
+   ]
+  },
+  {
+   "text": "So your microwave doesn't heat the air, or the plate. It makes the water inside your food dance until it's hot.",
+   "pause": 0.35,
+   "shots": [
+    "S: a cold empty dinner plate beside a bowl of steaming food inside a microwave oven, no people",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) holding a steaming bowl of soup in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, happy face@@dance"
+   ]
+  },
+  {
+   "text": "That's why a dry plate can stay cool while the soup on it gets steaming.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) touching the cool rim of a plate with one finger while the soup on it steams, surprised face, in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window"
+   ]
+  },
+  {
+   "text": "Now look at the door. See that metal mesh full of tiny holes? A microwave is about twelve centimetres long. Far too big to squeeze through those holes. But light waves are tiny, so they slip right through.",
+   "pause": 0.35,
+   "shots": [
+    "S: close-up of a microwave oven door with a metal mesh of tiny holes and a glowing plate of food behind it, no people",
+    "D: d_mesh | a big 12 cm microwave can't fit through the tiny holes, but small light waves pass through@@microwave"
+   ]
+  },
+  {
+   "text": "So you can watch your food, while the microwaves stay locked inside.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) watching a plate of food spin through the window of the microwave door in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, happy face"
+   ]
+  },
+  {
+   "text": "Ever wondered why your food has cold spots? The bouncing waves pile up into a pattern of hot and cold patches, a few centimetres apart. That's why many microwaves have a turntable. It spins your food through the hot spots.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_hotspots | a pattern of hot and cold patches a few centimetres apart",
+    "S: a glass turntable spinning a plate of food inside a microwave oven, no people@@turntable"
+   ]
+  },
+  {
+   "text": "Frozen food? Ice is stubborn. Its water molecules are locked in a crystal, so they can't twist easily. That's why defrosting takes so long.",
+   "pause": 0.35,
+   "shots": [
+    "S: a frozen block of frosty food on a plate inside a microwave oven, ice crystals, no people",
+    "D: d_ice | water molecules locked in an ice crystal can't twist@@crystal"
+   ]
+  },
+  {
+   "text": "And a metal fork? Never. Microwaves bounce off metal, and at the sharp tips, the energy piles up until it sparks.",
+   "pause": 0.35,
+   "shots": [
+    "S: a metal fork on a plate inside a microwave oven with bright blue sparks at its tips, no people"
+   ]
+  },
+  {
+   "text": "So your microwave is a wave trap, built around a war machine. And you can use it to do real science.",
+   "pause": 0.6,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) wearing safety goggles over his cap, standing proudly next to the microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window"
+   ]
+  },
+  {
+   "text": "Here's a trick scientists love. You can measure the speed of light... with a bar of chocolate.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) holding up a big flat chocolate bar with a grin in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window"
+   ],
+   "ch": "Chapter 6: Science in your kitchen"
+  },
+  {
+   "text": "Take the turntable out, so nothing spins. Put in a flat bar of chocolate, and heat it for just a few seconds.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) lifting the round glass turntable out of the open microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+    "S: a flat chocolate bar on a white plate inside a microwave oven with no turntable, no people@@flat"
+   ]
+  },
+  {
+   "text": "You'll see melted spots. Measure the gap between them. It's about six centimetres. That's half of one microwave.",
+   "pause": 0.35,
+   "shots": [
+    "S: a flat chocolate bar with a neat row of evenly spaced melted spots and a plain wooden ruler with only tick marks beside it, no people",
+    "D: d_choc | melted spots about 6 cm apart: half of one microwave@@half"
+   ]
+  },
+  {
+   "text": "So one whole wave is about twelve centimetres. Now multiply that by how many waves the oven makes every second: two point four five billion.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_math | 12 cm x 2.45 billion waves every second"
+   ]
+  },
+  {
+   "text": "The answer? About three hundred thousand kilometres per second. The speed of light!",
+   "pause": 0.45,
+   "shots": [
+    "D: d_light | = about 300,000 km per second, the speed of light",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) with his jaw dropped and eyes wide in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, amazed@@speed"
+   ]
+  },
+  {
+   "text": "From a chocolate bar. In your kitchen. Percy would have loved that.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) happily biting a chocolate bar in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window",
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes smiling and giving a thumbs-up in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows@@Percy"
+   ]
+  },
+  {
+   "text": "And here's the weirdest one. Put two halves of a grape side by side in a microwave...",
+   "pause": 0.35,
+   "shots": [
+    "S: two halves of a green grape side by side on a small plate inside a microwave oven, no people"
+   ]
+  },
+  {
+   "text": "And they make plasma. A tiny glowing fireball, like a mini lightning bolt.",
+   "pause": 0.45,
+   "shots": [
+    "S: a glowing purple-white plasma fireball crackling between two grape halves inside a dark microwave oven, no people"
+   ]
+  },
+  {
+   "text": "Scientists published a whole study about it in twenty nineteen. The two grape halves trap the microwaves between them, until the energy bursts out as plasma.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_grape | two grape halves trap the microwaves until the energy bursts out as plasma (2019 study)"
+   ]
+  },
+  {
+   "text": "Please don't try that one. It can wreck your microwave.",
+   "pause": 0.45,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) shaking his head and wagging one finger next to the microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, serious face"
+   ]
+  },
+  {
+   "text": "One more surprise. Your microwave and your Wi-Fi use almost the same kind of wave. That's why some Wi-Fi slows down when somebody heats up leftovers.",
+   "pause": 0.6,
+   "shots": [
+    "D: d_wifi | microwave oven 2.45 GHz and Wi-Fi 2.4 GHz: almost the same wave",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) frowning at a laptop on the kitchen table while the microwave runs behind him in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window@@slows"
+   ]
+  },
+  {
+   "text": "So next time you press start, remember what's in that box.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) with one finger on the start button of the microwave in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, looking at the viewer"
+   ],
+   "ch": "Outro"
+  },
+  {
+   "text": "A boy who left school at twelve. A secret machine that crossed an ocean. A melted candy bar, flying popcorn... and one very unlucky face.",
+   "pause": 0.35,
+   "shots": [
+    "R: n011_0_a.png",
+    "R: n028_1_a.png@@secret",
+    "R: n038_0_a.png@@candy",
+    "R: n042_0_a.png@@popcorn",
+    "R: n045_1_a.png@@unlucky"
+   ]
+  },
+  {
+   "text": "Percy Spencer never got rich from the microwave. But he earned well over a hundred patents, and a place in the National Inventors Hall of Fame.",
+   "pause": 0.35,
+   "shots": [
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes standing proudly beside a long shelf full of small brass inventions and gadgets in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows",
+    "D: d_hall | well over 100 patents and the National Inventors Hall of Fame@@place"
+   ]
+  },
+  {
+   "text": "And it all started because he didn't just wipe off his pocket. He asked: why?",
+   "pause": 0.5,
+   "shots": [
+    "R: n038_0_a.png",
+    "C: percy | Percy, a stickman man with dot eyes and a small mouth, a plain round white head, small round wire glasses, a white lab coat over a grey suit with a dark red tie, and brown shoes with a finger on his chin looking thoughtfully at the viewer in a 1940s electronics lab with wooden workbenches, glowing vacuum tubes, copper parts, coiled cables, round dials and gauges with no writing, and tall factory windows@@why"
+   ]
+  },
+  {
+   "text": "So what ordinary thing near you is hiding a story like this? Tell me in the comments.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) looking curiously around a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window at a toaster and a kettle, finger on chin"
+   ]
+  },
+  {
+   "text": "And if you'd like more stories like this one, subscribe. I'll see you in the next one.",
+   "pause": 0.6,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) waving goodbye at the viewer in a bright modern kitchen with white cabinets, a wooden counter with a white microwave oven, a fruit bowl, plants on the windowsill and a big window, big smile"
+   ]
+  }
+ ],
+ "meta": {
+  "hook_line": "Imagine you're standing next to a humming machine... and you feel something warm and sticky in your pocket.",
+  "summary": "How a self-taught orphan, a top-secret wartime radar part and one melted candy bar gave the world the microwave oven: the popcorn test, the exploding egg, the $2 patent bonus, the 750-pound first oven, what really happens to the water in your food, and how to measure the speed of light with a chocolate bar.",
+  "bullets": [
+   "Percy Spencer: the orphan who taught himself electricity",
+   "The cavity magnetron: the most valuable cargo of the war",
+   "The melted candy bar, the popcorn and the exploding egg",
+   "The Radarange: an oven as tall as a man",
+   "What a microwave really does to the water in your food",
+   "Kitchen science: the speed of light with chocolate, grape plasma, Wi-Fi"
+  ],
+  "sources": [
+   "APS News, This Month in Physics History: October 8, 1945, first patent for a microwave oven (popcorn, egg, the $2 patent bonus)",
+   "IEEE Spectrum: A brief history of the microwave oven (Radarange 1946-47, Tappan 1955 at $1,295, Amana RR-4 1967 at $495, ownership 25% in 1986, 90% in 1997)",
+   "National Inventors Hall of Fame (invent.org): Percy L. Spencer (17 magnetrons a day in 1941, 2,600 a day after his changes)",
+   "Lemelson Center (MIT): Percy Spencer",
+   "US patent 2,495,429, Method of treating foodstuffs (filed 8 Oct 1945, granted 24 Jan 1950)",
+   "Wikipedia, Percy Spencer (early life: orphaned, spool mill, Navy radio after the Titanic)",
+   "IEEE Spectrum and Physics Today: the cavity magnetron (Randall and Boot, Birmingham, 1940) and the Tizard Mission",
+   "James Phinney Baxter III, Scientists Against Time (1946): \"the most valuable cargo ever brought to our shores\"",
+   "McGill Office for Science and Society: water molecules flip about 2.45 billion times a second",
+   "Khattak, Bianucci & Slepkov (2019), PNAS: Linking plasma formation in grapes to microwave resonances of aqueous dimers",
+   "Physics classroom experiment: measuring the speed of light with chocolate (2.45 GHz, wavelength about 12.2 cm)"
+  ],
+  "cta": "Subscribe to ByteSized AI for more stories behind the everyday things around you. What should we explain next?",
+  "hashtags": [
+   "#microwave",
+   "#inventions",
+   "#history",
+   "#science",
+   "#ByteSizedAI"
+  ],
+  "tags": [
+   "microwave oven",
+   "how the microwave was invented",
+   "percy spencer",
+   "invention history",
+   "magnetron",
+   "radarange",
+   "science explained",
+   "kitchen science",
+   "speed of light chocolate",
+   "history of inventions"
+  ],
+  "categoryId": 27
+ }
+}
