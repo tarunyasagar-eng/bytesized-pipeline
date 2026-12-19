@@ -465,7 +465,7 @@
    "transition": "cut"
   },
   {
-   "img": "n029_0_a.png",
+   "img": "n028_1_a~close.png",
    "at": 163.007,
    "move": "drift_r",
    "group": 29
@@ -918,15 +918,8 @@
    "group": 58
   },
   {
-   "img": "n058_1_a.png",
-   "at": 327.463,
-   "move": "drift",
-   "group": 58,
-   "transition": "cut"
-  },
-  {
    "img": "n058_0_a~close.png",
-   "at": 328.216,
+   "at": 327.463,
    "move": "drift",
    "group": 58,
    "transition": "cut"
