@@ -31,6 +31,8 @@ TUNNEL = "a huge round brick sewer tunnel being built in 1860s London, wooden sc
 PUMPHALL = ("the inside of a Victorian pumping station hall with huge iron columns painted green and red, ornate "
             "decorative ironwork, giant steam engine beams and brass railings")
 MODERN = "a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day"
+DOCS = (f"three different Victorian stickman doctors {F} in top hats and black coats: one with a white beard, "
+        "one with round spectacles, one with a red cravat")
 NP = "no people"
 
 SHOTS = {
@@ -87,8 +89,7 @@ SHOTS = {
      "D: d_cholera | the word CHOLERA in big dripping green letters@@cholera"],
 23: [f"S: a quiet Victorian bedroom with an empty bed and a cup of tea going cold on the bedside table, morning light, {NP}",
      "D: d_deaths | a map of London with many small dark dots@@tens"],
-24: [f"S: three different Victorian stickman doctors {F} in top hats and black coats, one with a white beard, one with spectacles, "
-     "one with a red cravat, nodding together confidently in a wood-panelled room"],
+24: [f"S: {DOCS}, nodding together confidently in a wood-panelled room"],
 25: [f"S: a spooky greenish poisonous fog rising from a pile of rotting rubbish in a Victorian alley, {NP}",
      "D: d_miasma | MIASMA = bad air (the old theory)@@miasma"],
 26: ["D: d_fog | rotting filth gives off a fog, the fog makes you sick (what people believed)",
@@ -97,8 +98,7 @@ SHOTS = {
 27: [f"C: snow | {SNOW} standing in a Victorian doctor's study full of books, arms crossed, doubtful face",
      f"C: snow | close-up portrait of {SNOW}, thoughtful face@@Snow"],
 28: [f"C: snow | {SNOW} writing at a desk piled with papers and a small booklet, candle light",
-     f"S: the three Victorian doctors from before waving their hands dismissively and turning away in a wood-panelled room, "
-     f"{F}@@brushed"],
+     f"S: {DOCS}, waving their hands dismissively and turning away in a wood-panelled room@@brushed"],
 29: [f"S: {SOHO}, {NP}",
      f"S: {SOHO} with black mourning ribbons on several doors and closed shutters, {NP}@@died"],
 30: [f"C: snow | {SNOW} leaning over a big paper street map on a desk, marking it with a pencil",

@@ -1,0 +1,320 @@
+[
+{
+"id": "n000_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) standing on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun, fanning himself with one hand, sweaty hot face",
+"seg": 0,
+"ref": "byte1"
+},
+{
+"id": "n000_1",
+"prompt": "an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun, heat shimmering in the air, no people",
+"seg": 0,
+"ref": "blank"
+},
+{
+"id": "n001_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) leaning over the stone railing of the bridge and looking down at the river, curious face",
+"seg": 1,
+"ref": "byte1"
+},
+{
+"id": "n001_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) recoiling from the railing with both hands over his nose, eyes squeezed shut, on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun",
+"seg": 1,
+"ref": "byte1"
+},
+{
+"id": "n002_0",
+"prompt": "close-up of Byte (the only stickman in an orange cap and teal hoodie) with watery eyes pulling the collar of his teal hoodie up over his nose, disgusted face",
+"seg": 2,
+"ref": "byte1"
+},
+{
+"id": "n002_1",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) on the bridge with his hoodie pulled over his nose, green stink lines in the air around him, miserable face",
+"seg": 2,
+"ref": "byte1"
+},
+{
+"id": "n003_0",
+"prompt": "close-up of the murky brown river water bubbling and thick with sludge, floating rubbish, no people",
+"seg": 3,
+"ref": "blank"
+},
+{
+"id": "n003_1",
+"prompt": "the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, no people",
+"seg": 3,
+"ref": "blank"
+},
+{
+"id": "n004_0",
+"prompt": "a crowded 1850s London street with tall brick houses, cobblestones, horse carts and gas lamps, many different stickman Londoners with dot eyes and a small mouth in Victorian clothes, top hats, bonnets and flat caps, walking about",
+"seg": 4,
+"ref": "stick1"
+},
+{
+"id": "n005_0",
+"prompt": "a huge gothic stone parliament building with tall towers standing right on the riverbank in 1858, the murky river in front, no people",
+"seg": 5,
+"ref": "blank"
+},
+{
+"id": "n005_1",
+"prompt": "Benjamin Disraeli, a stickman man with dot eyes and a small mouth, a plain round white head, one black curl of hair on his forehead, a small black pointed goatee, a dark purple waistcoat under a black frock coat, and black shoes holding a white handkerchief over his nose in a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows looking out over the river, disgusted face",
+"seg": 5,
+"ref": "disraeli"
+},
+{
+"id": "n006_1",
+"prompt": "Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots standing in a huge round brick sewer tunnel being built in 1860s London, wooden scaffolding, lanterns glowing on the curved brick walls, proudly pointing at the brick walls",
+"seg": 6,
+"ref": "bazalgette"
+},
+{
+"id": "n007_0",
+"prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes on a small wooden steamboat on the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, dropping small white cards into the water",
+"seg": 7,
+"ref": "faraday"
+},
+{
+"id": "n007_1",
+"prompt": "tall velvet curtains hanging over a gothic window, dripping wet with a pale chemical, a bucket below, no people",
+"seg": 7,
+"ref": "blank"
+},
+{
+"id": "n007_2",
+"prompt": "a huge neat stack of red bricks piled high on a Victorian building site, no people",
+"seg": 7,
+"ref": "blank"
+},
+{
+"id": "n008_0",
+"prompt": "Byte (the only stickman in an orange cap and teal hoodie) pinching his nose shut and giving a thumbs-up on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun, determined grin",
+"seg": 8,
+"ref": "byte1"
+},
+{
+"id": "n009_0",
+"prompt": "a bird's-eye view of a huge sprawling 1850s London with smoky chimneys, church spires and the winding river, no people",
+"seg": 9,
+"ref": "blank"
+},
+{
+"id": "n009_1",
+"prompt": "a crowded 1850s London street with tall brick houses, cobblestones, horse carts and gas lamps, busy with stickman Londoners with dot eyes and a small mouth in different Victorian clothes, carts and market stalls",
+"seg": 9,
+"ref": "stick1"
+},
+{
+"id": "n010_0",
+"prompt": "a cutaway view of a Victorian brick house showing a dark brick cesspit pit dug under the floor, no people",
+"seg": 10,
+"ref": "blank"
+},
+{
+"id": "n011_0",
+"prompt": "two stickman night-soil men with dot eyes and a small mouth, one in a brown flat cap and a leather apron, one in a red neckerchief and grey waistcoat, shovelling into a wooden cart by lantern light at night in a narrow 1850s alley",
+"seg": 11,
+"ref": "stick1"
+},
+{
+"id": "n011_1",
+"prompt": "a wooden horse cart rolling along a country lane at dawn towards green fields and farms, no people",
+"seg": 11,
+"ref": "blank"
+},
+{
+"id": "n012_0",
+"prompt": "a shiny new Victorian flushing toilet with a blue and white patterned porcelain bowl, a high wooden cistern and a pull chain, in a tiled room, no people",
+"seg": 12,
+"ref": "blank"
+},
+{
+"id": "n013_1",
+"prompt": "a Victorian street with workmen's tools beside an open trench where brick drain pipes join a house to the street, no people",
+"seg": 13,
+"ref": "blank"
+},
+{
+"id": "n014_1",
+"prompt": "a big brick sewer outlet pouring dark brown water into the River Thames, no people",
+"seg": 14,
+"ref": "blank"
+},
+{
+"id": "n015_0",
+"prompt": "three different stickman Londoners with dot eyes and a small mouth on the muddy riverbank: a fisherman in a blue jacket, a washerwoman in a striped apron with a basket of laundry, and a dock worker in a flat cap carrying a crate",
+"seg": 15,
+"ref": "stick1"
+},
+{
+"id": "n015_1",
+"prompt": "an old Victorian water company pumping house by the river with big iron pipes leading from the water, no people",
+"seg": 15,
+"ref": "blank"
+},
+{
+"id": "n016_0",
+"prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes sitting on a small wooden steamboat on the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, looking at the water with a serious face",
+"seg": 16,
+"ref": "faraday"
+},
+{
+"id": "n017_0",
+"prompt": "close-up of Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes's hands tearing a white card into small pieces, a wooden boat rail behind",
+"seg": 17,
+"ref": "faraday"
+},
+{
+"id": "n017_1",
+"prompt": "small pieces of white card dropping into murky brown river water, no people",
+"seg": 17,
+"ref": "blank"
+},
+{
+"id": "n018_0",
+"prompt": "close-up underwater view of murky brown water where a small white card fades out of sight just under the surface, no people",
+"seg": 18,
+"ref": "blank"
+},
+{
+"id": "n018_1",
+"prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes leaning over the boat rail and staring at the water in shock",
+"seg": 18,
+"ref": "faraday"
+},
+{
+"id": "n019_0",
+"prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes writing a letter with a quill pen at a wooden desk by candlelight, papers covered in wavy lines",
+"seg": 19,
+"ref": "faraday"
+},
+{
+"id": "n020_0",
+"prompt": "a group of different stickman Londoners with dot eyes and a small mouth in top hats and bonnets laughing and pointing at a newspaper",
+"seg": 20,
+"ref": "stick1"
+},
+{
+"id": "n020_1",
+"prompt": "the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, still brown and dirty, a dead fish floating, no people",
+"seg": 20,
+"ref": "blank"
+},
+{
+"id": "n021_0",
+"prompt": "a creepy greenish fog drifting low over the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat at dusk, no people",
+"seg": 21,
+"ref": "blank"
+},
+{
+"id": "n022_0",
+"prompt": "a dark Victorian London street at night with a thick greenish fog swirling between the houses, an eerie glow, no people",
+"seg": 22,
+"ref": "blank"
+},
+{
+"id": "n023_0",
+"prompt": "a quiet Victorian bedroom with an empty bed and a cup of tea going cold on the bedside table, morning light, no people",
+"seg": 23,
+"ref": "blank"
+},
+{
+"id": "n024_0",
+"prompt": "three different Victorian stickman doctors with dot eyes and a small mouth in top hats and black coats: one with a white beard, one with round spectacles, one with a red cravat, nodding together confidently in a wood-panelled room",
+"seg": 24,
+"ref": "stick1"
+},
+{
+"id": "n025_0",
+"prompt": "a spooky greenish poisonous fog rising from a pile of rotting rubbish in a Victorian alley, no people",
+"seg": 25,
+"ref": "blank"
+},
+{
+"id": "n026_1",
+"prompt": "a Victorian stickman gentleman with dot eyes and a small mouth in a grey top hat holding a perfumed handkerchief to his nose as he hurries past a smelly alley, worried face",
+"seg": 26,
+"ref": "stick1"
+},
+{
+"id": "n027_0",
+"prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes standing in a Victorian doctor's study full of books, arms crossed, doubtful face",
+"seg": 27,
+"ref": "snow"
+},
+{
+"id": "n027_1",
+"prompt": "close-up portrait of John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes, thoughtful face",
+"seg": 27,
+"ref": "snow"
+},
+{
+"id": "n028_0",
+"prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes writing at a desk piled with papers and a small booklet, candle light",
+"seg": 28,
+"ref": "snow"
+},
+{
+"id": "n028_1",
+"prompt": "three different Victorian stickman doctors with dot eyes and a small mouth in top hats and black coats: one with a white beard, one with round spectacles, one with a red cravat, waving their hands dismissively and turning away in a wood-panelled room",
+"seg": 28,
+"ref": "stick1"
+},
+{
+"id": "n029_0",
+"prompt": "a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement, no people",
+"seg": 29,
+"ref": "blank"
+},
+{
+"id": "n029_1",
+"prompt": "a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement with black mourning ribbons on several doors and closed shutters, no people",
+"seg": 29,
+"ref": "blank"
+},
+{
+"id": "n030_0",
+"prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes leaning over a big paper street map on a desk, marking it with a pencil",
+"seg": 30,
+"ref": "snow"
+},
+{
+"id": "n032_0",
+"prompt": "a Victorian brewery yard with big wooden barrels and its own small well with a bucket, no people",
+"seg": 32,
+"ref": "blank"
+},
+{
+"id": "n032_1",
+"prompt": "two different stickman brewery workers with dot eyes and a small mouth, one in a green apron, one in a brown cap, happily raising mugs of beer",
+"seg": 32,
+"ref": "stick1"
+},
+{
+"id": "n033_0",
+"prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes standing next to the old iron water pump on a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement, pointing at it, determined face",
+"seg": 33,
+"ref": "snow"
+},
+{
+"id": "n034_0",
+"prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes watching as a stickman workman with dot eyes and a small mouth in blue overalls removes the long handle from the iron water pump on a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement",
+"seg": 34,
+"ref": "snow"
+},
+{
+"id": "n034_1",
+"prompt": "the old iron water pump on a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement with its handle missing, no people",
+"seg": 34,
+"ref": "blank"
+},
+{
+"id": "n036_0",
+"prompt": "the hazy summer sun blazing over the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, no people",
+"seg": 36,
+"ref": "blank"
+}
+]
