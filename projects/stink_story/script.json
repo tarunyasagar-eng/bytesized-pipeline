@@ -1,0 +1,762 @@
+{
+ "title": "The Stink That Saved London",
+ "voice": "chatterbox:michael_onyx40",
+ "notes": "Owner picked 2026-12-28, script approved 2026-12-28. Same voice and pipeline as the microwave video.",
+ "segments": [
+  {
+   "text": "Imagine you're standing on a bridge in London. It's the summer of eighteen fifty-eight, and it's hot. Really hot.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) standing on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun, fanning himself with one hand, sweaty hot face",
+    "S: an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun, heat shimmering in the air, no people@@hot"
+   ],
+   "ch": "Cold open"
+  },
+  {
+   "text": "You lean over the railing to look at the river... and the smell hits you like a wall.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) leaning over the stone railing of the bridge and looking down at the river, curious face",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) recoiling from the railing with both hands over his nose, eyes squeezed shut, on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun@@smell"
+   ]
+  },
+  {
+   "text": "Your eyes water. You pull your shirt over your nose. It doesn't help.",
+   "pause": 0.35,
+   "shots": [
+    "B: close-up of Byte (the only stickman in an orange cap and teal hoodie) with watery eyes pulling the collar of his teal hoodie up over his nose, disgusted face",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) on the bridge with his hoodie pulled over his nose, green stink lines in the air around him, miserable face@@help"
+   ]
+  },
+  {
+   "text": "Below you, the River Thames is brown, thick and bubbling. And it isn't just mud.",
+   "pause": 0.35,
+   "shots": [
+    "S: close-up of the murky brown river water bubbling and thick with sludge, floating rubbish, no people",
+    "S: the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, no people@@mud"
+   ]
+  },
+  {
+   "text": "It's the toilet of more than two million people.",
+   "pause": 0.35,
+   "shots": [
+    "S: a crowded 1850s London street with tall brick houses, cobblestones, horse carts and gas lamps, many different stickman Londoners with dot eyes and a small mouth in Victorian clothes, top hats, bonnets and flat caps, walking about"
+   ]
+  },
+  {
+   "text": "The smell gets so bad that it reaches the most powerful people in the country, sitting in Parliament, right on the riverbank. And in just eighteen days, they do something governments almost never do. They act. Fast.",
+   "pause": 0.35,
+   "shots": [
+    "S: a huge gothic stone parliament building with tall towers standing right on the riverbank in 1858, the murky river in front, no people",
+    "C: disraeli | Benjamin Disraeli, a stickman man with dot eyes and a small mouth, a plain round white head, one black curl of hair on his forehead, a small black pointed goatee, a dark purple waistcoat under a black frock coat, and black shoes holding a white handkerchief over his nose in a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows looking out over the river, disgusted face@@powerful",
+    "D: d_18days | a calendar: 15 July to 2 August = 18 days@@eighteen"
+   ]
+  },
+  {
+   "text": "So what was really in that river? Why did people think the smell itself could kill them? And how did one engineer with a giant moustache build a hidden world under London that you can still flush into today?",
+   "pause": 0.45,
+   "shots": [
+    "D: d_questions | a murky river, a nose with a question mark, and a hidden tunnel under a city",
+    "C: bazalgette | Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots standing in a huge round brick sewer tunnel being built in 1860s London, wooden scaffolding, lanterns glowing on the curved brick walls, proudly pointing at the brick walls@@engineer"
+   ]
+  },
+  {
+   "text": "On the way, you'll see a famous scientist drop white cards into the river, curtains soaked in chemicals, three hundred and eighteen million bricks... and a twist nobody saw coming.",
+   "pause": 0.35,
+   "shots": [
+    "C: faraday | Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes on a small wooden steamboat on the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, dropping small white cards into the water@@scientist",
+    "S: tall velvet curtains hanging over a gothic window, dripping wet with a pale chemical, a bucket below, no people@@curtains",
+    "S: a huge neat stack of red bricks piled high on a Victorian building site, no people@@bricks"
+   ]
+  },
+  {
+   "text": "Hold your nose. Let's go.",
+   "pause": 0.6,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) pinching his nose shut and giving a thumbs-up on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun, determined grin"
+   ]
+  },
+  {
+   "text": "First, picture London in the eighteen fifties. It's the biggest city in the world, and it's growing fast.",
+   "pause": 0.35,
+   "shots": [
+    "S: a bird's-eye view of a huge sprawling 1850s London with smoky chimneys, church spires and the winding river, no people",
+    "S: a crowded 1850s London street with tall brick houses, cobblestones, horse carts and gas lamps, busy with stickman Londoners with dot eyes and a small mouth in different Victorian clothes, carts and market stalls@@growing"
+   ],
+   "ch": "Chapter 1: A river of everything"
+  },
+  {
+   "text": "Every single day, all those people need a toilet. And for hundreds of years, the answer was a cesspit: a big hole under the house where everything collected.",
+   "pause": 0.35,
+   "shots": [
+    "S: a cutaway view of a Victorian brick house showing a dark brick cesspit pit dug under the floor, no people",
+    "D: d_cesspit | a house with a cesspit under it: everything collects in a hole@@cesspit"
+   ]
+  },
+  {
+   "text": "When it filled up, night-soil men came after dark to dig it out by hand, and carted it away to farms as fertiliser.",
+   "pause": 0.35,
+   "shots": [
+    "S: two stickman night-soil men with dot eyes and a small mouth, one in a brown flat cap and a leather apron, one in a red neckerchief and grey waistcoat, shovelling into a wooden cart by lantern light at night in a narrow 1850s alley",
+    "S: a wooden horse cart rolling along a country lane at dawn towards green fields and farms, no people@@farms"
+   ]
+  },
+  {
+   "text": "Then a new invention got popular: the flushing toilet. Clean, modern, amazing.",
+   "pause": 0.35,
+   "shots": [
+    "S: a shiny new Victorian flushing toilet with a blue and white patterned porcelain bowl, a high wooden cistern and a pull chain, in a tiled room, no people"
+   ]
+  },
+  {
+   "text": "But here's the problem. A flush uses a lot of water. Cesspits overflowed. So, in the eighteen forties, London started closing its cesspits and connecting homes to the sewers.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_flush | each flush adds lots of water: the cesspit overflows",
+    "S: a Victorian street with workmen's tools beside an open trench where brick drain pipes join a house to the street, no people@@connecting"
+   ]
+  },
+  {
+   "text": "And where did the sewers go? Straight into the Thames.",
+   "pause": 0.45,
+   "shots": [
+    "D: d_sewers | pipes from houses run downhill into the river",
+    "S: a big brick sewer outlet pouring dark brown water into the River Thames, no people@@Thames"
+   ]
+  },
+  {
+   "text": "The same river where people fished, washed and worked. The same river that some water companies had been pumping drinking water from.",
+   "pause": 0.35,
+   "shots": [
+    "S: three different stickman Londoners with dot eyes and a small mouth on the muddy riverbank: a fisherman in a blue jacket, a washerwoman in a striped apron with a basket of laundry, and a dock worker in a flat cap carrying a crate",
+    "S: an old Victorian water company pumping house by the river with big iron pipes leading from the water, no people@@drinking"
+   ]
+  },
+  {
+   "text": "In eighteen fifty-five, the famous scientist Michael Faraday took a boat trip on the Thames to test it.",
+   "pause": 0.35,
+   "shots": [
+    "C: faraday | Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes sitting on a small wooden steamboat on the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, looking at the water with a serious face",
+    "R: n016_0_a~close.png@@test"
+   ]
+  },
+  {
+   "text": "He tore up some white cards, wet them so they would sink, and dropped them into the water.",
+   "pause": 0.35,
+   "shots": [
+    "C: faraday | close-up of Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes's hands tearing a white card into small pieces, a wooden boat rail behind",
+    "S: small pieces of white card dropping into murky brown river water, no people@@dropped"
+   ]
+  },
+  {
+   "text": "They disappeared before they'd sunk even an inch.",
+   "pause": 0.45,
+   "shots": [
+    "S: close-up underwater view of murky brown water where a small white card fades out of sight just under the surface, no people",
+    "C: faraday | Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes leaning over the boat rail and staring at the water in shock@@inch"
+   ]
+  },
+  {
+   "text": "Faraday wrote to The Times newspaper to warn everyone. The whole river, he said, was an opaque, pale brown fluid. A magazine even drew a cartoon of him handing his card to a filthy Father Thames.",
+   "pause": 0.35,
+   "shots": [
+    "C: faraday | Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes writing a letter with a quill pen at a wooden desk by candlelight, papers covered in wavy lines",
+    "D: d_brown | a glass of opaque pale brown river water@@opaque",
+    "D: d_cartoon | a simple cartoon: a scientist holding out a card to a grumpy old river man covered in mud@@cartoon"
+   ]
+  },
+  {
+   "text": "People laughed. But nobody fixed it.",
+   "pause": 0.35,
+   "shots": [
+    "S: a group of different stickman Londoners with dot eyes and a small mouth in top hats and bonnets laughing and pointing at a newspaper",
+    "S: the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, still brown and dirty, a dead fish floating, no people@@nobody"
+   ]
+  },
+  {
+   "text": "Because there was something even scarier than the smell. Something people thought was riding on it.",
+   "pause": 0.6,
+   "shots": [
+    "S: a creepy greenish fog drifting low over the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat at dusk, no people"
+   ]
+  },
+  {
+   "text": "Its name was cholera.",
+   "pause": 0.35,
+   "shots": [
+    "S: a dark Victorian London street at night with a thick greenish fog swirling between the houses, an eerie glow, no people",
+    "D: d_cholera | the word CHOLERA in big dripping green letters@@cholera"
+   ],
+   "ch": "Chapter 2: The deadly mystery"
+  },
+  {
+   "text": "You could feel fine at breakfast and be dead by dinner. It swept through London again and again, killing tens of thousands of people.",
+   "pause": 0.35,
+   "shots": [
+    "S: a quiet Victorian bedroom with an empty bed and a cup of tea going cold on the bedside table, morning light, no people",
+    "D: d_deaths | a map of London with many small dark dots@@tens"
+   ]
+  },
+  {
+   "text": "So what caused it? Most doctors had an answer, and they were sure about it.",
+   "pause": 0.35,
+   "shots": [
+    "S: three different Victorian stickman doctors with dot eyes and a small mouth in top hats and black coats, one with a white beard, one with spectacles, one with a red cravat, nodding together confidently in a wood-panelled room"
+   ]
+  },
+  {
+   "text": "Bad air. They called it miasma.",
+   "pause": 0.45,
+   "shots": [
+    "S: a spooky greenish poisonous fog rising from a pile of rotting rubbish in a Victorian alley, no people",
+    "D: d_miasma | MIASMA = bad air (the old theory)@@miasma"
+   ]
+  },
+  {
+   "text": "The idea was that rotting filth gave off a poisonous fog, and if you breathed it in, you got sick. So a terrible smell wasn't just gross. To them, it was deadly.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_fog | rotting filth gives off a fog, the fog makes you sick (what people believed)",
+    "S: a Victorian stickman gentleman with dot eyes and a small mouth in a grey top hat holding a perfumed handkerchief to his nose as he hurries past a smelly alley, worried face@@deadly"
+   ]
+  },
+  {
+   "text": "But one doctor wasn't convinced. His name was John Snow.",
+   "pause": 0.35,
+   "shots": [
+    "C: snow | John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes standing in a Victorian doctor's study full of books, arms crossed, doubtful face",
+    "C: snow | close-up portrait of John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes, thoughtful face@@Snow"
+   ]
+  },
+  {
+   "text": "Back in eighteen forty-nine, he had already written that cholera spread through something people swallowed. Most doctors brushed him off.",
+   "pause": 0.35,
+   "shots": [
+    "C: snow | John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes writing at a desk piled with papers and a small booklet, candle light",
+    "S: the three Victorian doctors from before waving their hands dismissively and turning away in a wood-panelled room, with dot eyes and a small mouth@@brushed"
+   ]
+  },
+  {
+   "text": "In eighteen fifty-four, cholera exploded in one small part of Soho. Hundreds of people died within a few weeks.",
+   "pause": 0.35,
+   "shots": [
+    "S: a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement, no people",
+    "S: a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement with black mourning ribbons on several doors and closed shutters, no people@@died"
+   ]
+  },
+  {
+   "text": "Snow got a map and marked every death with a little line. And he noticed something.",
+   "pause": 0.35,
+   "shots": [
+    "C: snow | John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes leaning over a big paper street map on a desk, marking it with a pencil",
+    "D: d_snowmap | a simple street map with little black bars stacked at each house@@noticed"
+   ]
+  },
+  {
+   "text": "Nearly all the deaths had taken place within a short distance of one water pump, on Broad Street.",
+   "pause": 0.35,
+   "shots": [
+    "R: d_snowmap.png",
+    "D: d_pump | the bars cluster around one water pump on Broad Street@@pump"
+   ]
+  },
+  {
+   "text": "Here's a weird clue. A brewery right next to the pump had almost no cholera at all. Why? It had its own well... and its workers were given beer to drink.",
+   "pause": 0.45,
+   "shots": [
+    "S: a Victorian brewery yard with big wooden barrels and its own small well with a bucket, no people",
+    "S: two different stickman brewery workers with dot eyes and a small mouth, one in a green apron, one in a brown cap, happily raising mugs of beer@@beer"
+   ]
+  },
+  {
+   "text": "Snow was convinced. Cholera wasn't floating in the air. It was in the water.",
+   "pause": 0.35,
+   "shots": [
+    "C: snow | John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes standing next to the old iron water pump on a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement, pointing at it, determined face"
+   ]
+  },
+  {
+   "text": "He persuaded the local officials to take the pump's handle off, so nobody could use it.",
+   "pause": 0.35,
+   "shots": [
+    "C: snow | John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes watching as a stickman workman with dot eyes and a small mouth in blue overalls removes the long handle from the iron water pump on a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement",
+    "S: the old iron water pump on a narrow 1854 London street with brick houses and an old black iron water pump with a long handle on the pavement with its handle missing, no people@@nobody"
+   ]
+  },
+  {
+   "text": "But most experts still didn't buy it. The smell theory was too strong.",
+   "pause": 0.35,
+   "shots": [
+    "R: n024_0_a.png",
+    "R: n026_1_a.png@@smell"
+   ]
+  },
+  {
+   "text": "And four years later, the smell was about to get a whole lot worse.",
+   "pause": 0.6,
+   "shots": [
+    "S: the hazy summer sun blazing over the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, no people"
+   ]
+  },
+  {
+   "text": "The summer of eighteen fifty-eight was a scorcher. Day after day, the heat wouldn't let up.",
+   "pause": 0.35,
+   "shots": [
+    "S: a blazing sun over the rooftops and chimneys of 1858 London, heat haze, wilting flowers in a window box, no people",
+    "D: d_thermo | an old thermometer in the red, summer 1858@@heat"
+   ],
+   "ch": "Chapter 3: The summer the river stank"
+  },
+  {
+   "text": "The river sank lower than normal. Waste piled up on the muddy banks and baked in the sun.",
+   "pause": 0.35,
+   "shots": [
+    "S: the River Thames very low in 1858 with wide muddy banks exposed, sludge drying and cracking in the sun, no people",
+    "S: close-up of grey-brown sludge baking on a muddy riverbank in the sun, flies buzzing, no people@@baked"
+   ]
+  },
+  {
+   "text": "And then came the smell. The newspapers had a name for it: the Great Stink.",
+   "pause": 0.35,
+   "shots": [
+    "S: the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, green stink fumes rising off the water, no people",
+    "D: d_greatstink | THE GREAT STINK, 1858@@Great"
+   ]
+  },
+  {
+   "text": "Now, remember where Parliament sits? Right on the bank of the Thames.",
+   "pause": 0.35,
+   "shots": [
+    "S: a huge gothic stone parliament building with tall towers standing right on the riverbank in 1858, the murky river in front, green stink fumes drifting from the river towards it, no people"
+   ]
+  },
+  {
+   "text": "Inside, the members tried everything. They hung curtains over the windows and soaked them in chloride of lime, a strong chemical, to block the stench.",
+   "pause": 0.35,
+   "shots": [
+    "S: a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows looking out over the river where different stickman members of Parliament with dot eyes and a small mouth in black frock coats and top hats hold handkerchiefs to their noses",
+    "R: n007_1_a.png@@curtains"
+   ]
+  },
+  {
+   "text": "It didn't work.",
+   "pause": 0.5,
+   "shots": [
+    "S: a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows looking out over the river where a stickman member of Parliament with dot eyes and a small mouth in a grey top hat and a blue waistcoat faints onto a green leather bench"
+   ]
+  },
+  {
+   "text": "Some even talked about moving Parliament out of London altogether.",
+   "pause": 0.35,
+   "shots": [
+    "S: different stickman members of Parliament with dot eyes and a small mouth in top hats loading big trunks and papers onto a horse-drawn coach outside a gothic building, worried faces"
+   ]
+  },
+  {
+   "text": "One of the most powerful men in the country, Benjamin Disraeli, called the river \"a Stygian pool, reeking with ineffable and intolerable horrors.\"",
+   "pause": 0.35,
+   "shots": [
+    "C: disraeli | Benjamin Disraeli, a stickman man with dot eyes and a small mouth, a plain round white head, one black curl of hair on his forehead, a small black pointed goatee, a dark purple waistcoat under a black frock coat, and black shoes giving a dramatic speech in a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows looking out over the river, one arm stretched out, disgusted face",
+    "D: d_stygian | quote card: \"a Stygian pool, reeking with ineffable and intolerable horrors\" - Disraeli@@Stygian"
+   ]
+  },
+  {
+   "text": "Stygian, as in the Styx: the river of the underworld in Greek myth.",
+   "pause": 0.35,
+   "shots": [
+    "S: a dark gloomy underworld river from Greek myth with a ghostly ferryboat and a lantern, purple mist, no people"
+   ]
+  },
+  {
+   "text": "For years, politicians had argued about who should pay to clean up the river. Plan after plan had been talked about and never built.",
+   "pause": 0.35,
+   "shots": [
+    "S: a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows looking out over the river where different stickman members of Parliament with dot eyes and a small mouth in top hats argue loudly, waving rolled-up papers",
+    "S: a dusty pile of old rolled-up building plans tied with red ribbon on a shelf, cobwebs, no people@@never"
+   ]
+  },
+  {
+   "text": "But now the smell was coming through their own windows.",
+   "pause": 0.35,
+   "shots": [
+    "C: disraeli | Benjamin Disraeli, a stickman man with dot eyes and a small mouth, a plain round white head, one black curl of hair on his forehead, a small black pointed goatee, a dark purple waistcoat under a black frock coat, and black shoes by a tall gothic window with green stink fumes drifting in, pinching his nose"
+   ]
+  },
+  {
+   "text": "On the fifteenth of July, Disraeli brought a new law to Parliament. By the second of August, it had passed. Eighteen days.",
+   "pause": 0.35,
+   "shots": [
+    "C: disraeli | Benjamin Disraeli, a stickman man with dot eyes and a small mouth, a plain round white head, one black curl of hair on his forehead, a small black pointed goatee, a dark purple waistcoat under a black frock coat, and black shoes holding up a document with a red wax seal in a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows looking out over the river, determined face",
+    "R: d_18days.png@@passed"
+   ]
+  },
+  {
+   "text": "The money was there. Now they just needed someone who could actually do it.",
+   "pause": 0.6,
+   "shots": [
+    "S: a heavy wooden money chest overflowing with coins on a table in a Victorian office, no people",
+    "R: n046_1_a.png@@someone"
+   ]
+  },
+  {
+   "text": "His name was Joseph Bazalgette, the chief engineer of the Metropolitan Board of Works. And yes, he had a truly magnificent moustache.",
+   "pause": 0.35,
+   "shots": [
+    "C: bazalgette | Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots standing in a Victorian engineering office with drawing boards and rolled-up plans, friendly smile",
+    "C: bazalgette | close-up portrait of Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots, proudly twirling the end of his moustache@@moustache"
+   ],
+   "ch": "Chapter 4: The man with the plan"
+  },
+  {
+   "text": "Bazalgette had a plan, and it was enormous.",
+   "pause": 0.35,
+   "shots": [
+    "C: bazalgette | Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots unrolling a gigantic plan of London's sewers across a long table, excited face"
+   ]
+  },
+  {
+   "text": "The old sewers all ran downhill, straight into the river. So he would build giant new tunnels running alongside the Thames, called intercepting sewers.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_oldsewers | old sewers run straight downhill into the river",
+    "D: d_interceptors | new big tunnels run alongside the river and catch the old sewers@@intercepting"
+   ]
+  },
+  {
+   "text": "They would catch the waste before it reached the river, and carry it east, far away from the centre of London.",
+   "pause": 0.35,
+   "shots": [
+    "R: d_interceptors.png",
+    "D: d_east | the waste flows east, away from the centre of London@@east"
+   ]
+  },
+  {
+   "text": "Where the land was too flat for it to flow, huge steam engines in pumping stations would lift it up, so it could keep going.",
+   "pause": 0.35,
+   "shots": [
+    "S: the inside of a Victorian pumping station hall with huge iron columns painted green and red, ornate decorative ironwork, giant steam engine beams and brass railings with a giant steam engine beam rocking up and down, steam puffing, no people",
+    "D: d_lift | a pump lifts the waste up so it can flow on@@lift"
+   ]
+  },
+  {
+   "text": "Think about the size of this.",
+   "pause": 0.35,
+   "shots": [
+    "C: bazalgette | Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots standing at the entrance of a huge round brick sewer tunnel being built in 1860s London, wooden scaffolding, lanterns glowing on the curved brick walls, arms wide open"
+   ]
+  },
+  {
+   "text": "About eighty-two miles of giant intercepting sewers. About eleven hundred miles of smaller street sewers feeding into them.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_miles | about 82 miles of giant sewers, about 1,100 miles of street sewers",
+    "S: a huge round brick sewer tunnel being built in 1860s London, wooden scaffolding, lanterns glowing on the curved brick walls, stretching far into the distance, no people@@eleven"
+   ]
+  },
+  {
+   "text": "And around three hundred and eighteen million bricks.",
+   "pause": 0.35,
+   "shots": [
+    "S: different stickman bricklayers with dot eyes and a small mouth in flat caps and shirtsleeves laying bricks inside a huge round brick sewer tunnel being built in 1860s London, wooden scaffolding, lanterns glowing on the curved brick walls",
+    "D: d_bricks | about 318 million bricks@@million"
+   ]
+  },
+  {
+   "text": "Bazalgette also insisted on a fairly new material: Portland cement. It actually hardens when it's wet. Perfect for a sewer.",
+   "pause": 0.35,
+   "shots": [
+    "C: bazalgette | Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots holding up a grey lump of cement and inspecting it closely at a Victorian building site",
+    "D: d_cement | Portland cement: it hardens when it's wet@@hardens"
+   ]
+  },
+  {
+   "text": "Some of his sewers were hidden inside brand-new riverside walls called embankments, built out into the Thames itself. The Victoria Embankment hid a sewer, an underground railway, and a wide new road on top.",
+   "pause": 0.35,
+   "shots": [
+    "S: a huge new stone river wall being built out into the Thames in the 1860s, cranes and wooden scaffolding, no people",
+    "D: d_embankment | cutaway of the embankment: a road on top, a railway and a sewer hidden inside@@railway"
+   ]
+  },
+  {
+   "text": "In eighteen sixty-five, the Prince of Wales came to switch on the engines at a pumping station called Crossness.",
+   "pause": 0.35,
+   "shots": [
+    "S: a stickman prince with dot eyes and a small mouth in a red military coat with gold buttons and a feathered hat turning a big brass wheel in the inside of a Victorian pumping station hall with huge iron columns painted green and red, ornate decorative ironwork, giant steam engine beams and brass railings",
+    "C: bazalgette | Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots standing proudly beside a giant steam engine in the inside of a Victorian pumping station hall with huge iron columns painted green and red, ornate decorative ironwork, giant steam engine beams and brass railings@@Crossness"
+   ]
+  },
+  {
+   "text": "And these weren't ugly sheds. They were decorated like palaces, with painted ironwork and columns. Another one, Abbey Mills, got the nickname \"the cathedral of sewage.\"",
+   "pause": 0.35,
+   "shots": [
+    "S: the inside of a Victorian pumping station hall with huge iron columns painted green and red, ornate decorative ironwork, giant steam engine beams and brass railings, close-up of the colourful ornate ironwork and painted columns, no people",
+    "S: a grand Victorian pumping station building with tall chimneys and a fancy domed roof, like a palace, no people@@cathedral"
+   ]
+  },
+  {
+   "text": "Then, just as the work was nearing the end, cholera came back. And this time it handed London the proof.",
+   "pause": 0.6,
+   "shots": [
+    "R: n022_0_a.png",
+    "C: bazalgette | Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots looking worried, holding a rolled-up plan, in a huge round brick sewer tunnel being built in 1860s London, wooden scaffolding, lanterns glowing on the curved brick walls@@proof"
+   ]
+  },
+  {
+   "text": "In eighteen sixty-six, cholera struck again. Almost four thousand people died in the East End.",
+   "pause": 0.35,
+   "shots": [
+    "S: a poor crowded East End London street in 1866 with run-down houses, washing lines and grey sky, no people",
+    "D: d_1866 | 1866: almost 4,000 deaths in the East End@@thousand"
+   ],
+   "ch": "Chapter 5: The twist"
+  },
+  {
+   "text": "And here's the thing. Most of London was already safe.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_connected | a map of London: most of it green and safe, one area in the east still red"
+   ]
+  },
+  {
+   "text": "The East End was the one big area that wasn't yet connected to Bazalgette's new system. And investigators traced the outbreak to the water one company supplied there.",
+   "pause": 0.35,
+   "shots": [
+    "R: d_connected.png",
+    "S: an old Victorian water company reservoir, uncovered and murky, with iron pipes, no people@@water"
+   ]
+  },
+  {
+   "text": "So the experts finally had to admit it. John Snow had been right. Cholera came from dirty water, not from bad air.",
+   "pause": 0.35,
+   "shots": [
+    "C: snow | John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes with a small satisfied smile, arms crossed, in a doctor's study",
+    "D: d_water_not_air | dirty water: YES. bad air: NO@@dirty"
+   ]
+  },
+  {
+   "text": "Here's the science. A smell is just tiny molecules drifting through the air into your nose. Disgusting, but they can't give you cholera.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) on a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day pointing at his own nose with one finger, ready to explain, friendly face",
+    "D: d_smell | tiny smell molecules drifting into a nose@@molecules"
+   ]
+  },
+  {
+   "text": "Cholera is caused by a bacterium, a living thing far too small to see. To make you sick, it has to get into your mouth. Usually in water or food.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_bacterium | a cholera bacterium, a tiny comma-shaped living thing, under a magnifying glass",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) covering his mouth with one hand and pointing at a glass of brown water with the other, serious face@@mouth"
+   ]
+  },
+  {
+   "text": "So you could stand next to the stinkiest river on Earth, and the smell alone wouldn't give you cholera. But one sip of that water could.",
+   "pause": 0.45,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) standing on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun holding his nose, shrugging",
+    "B: Byte (the only stickman in an orange cap and teal hoodie) pushing away a glass of murky brown water with a horrified face@@sip"
+   ]
+  },
+  {
+   "text": "Which brings you to the twist.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) leaning in towards the viewer with a raised finger, excited face"
+   ]
+  },
+  {
+   "text": "The people of London built the sewers to get rid of the smell. They thought the stink was what was killing them.",
+   "pause": 0.35,
+   "shots": [
+    "S: different stickman Londoners with dot eyes and a small mouth in Victorian clothes holding their noses and pointing angrily at the river"
+   ]
+  },
+  {
+   "text": "They were wrong about that. But the sewers took the waste away from the drinking water anyway.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_reason | what they thought: the smell kills. what really killed: the water"
+   ]
+  },
+  {
+   "text": "So they fixed the right problem... for the wrong reason.",
+   "pause": 0.55,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) standing on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun with a wry grin, shrugging with one thumb up"
+   ]
+  },
+  {
+   "text": "That was the last big cholera outbreak London ever had.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_last | 1866: London's last big cholera outbreak"
+   ]
+  },
+  {
+   "text": "But the story doesn't end in the eighteen hundreds. Because you're connected to this too.",
+   "pause": 0.6,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) standing on a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day, looking down at a round iron manhole cover at his feet, curious face"
+   ]
+  },
+  {
+   "text": "When you flush a toilet in London today, there's a good chance your waste still travels through Bazalgette's tunnels. More than a hundred and fifty years later, many of them are still in use.",
+   "pause": 0.35,
+   "shots": [
+    "S: a modern bathroom with a white flushing toilet and blue tiles, no people",
+    "R: n056_1_a.png@@tunnels"
+   ],
+   "ch": "Chapter 6: Your flush today"
+  },
+  {
+   "text": "From your toilet, it flows into the pipe under your street. Then into a bigger sewer. Then into one of the giant interceptors, heading east... all the way to huge treatment works like Beckton, where the water is cleaned before it goes back into the river.",
+   "pause": 0.35,
+   "shots": [
+    "D: d_flushpath | your toilet -> street pipe -> bigger sewer -> giant interceptor -> treatment works",
+    "S: a huge modern water treatment works with big round tanks of water beside a river, seen from above, no people@@Beckton"
+   ]
+  },
+  {
+   "text": "But the city kept growing. About nine million people now live in London.",
+   "pause": 0.35,
+   "shots": [
+    "S: a bird's-eye view of modern London stretching to the horizon with tall glass skyscrapers and the river, no people"
+   ]
+  },
+  {
+   "text": "And when it rains hard, the old tunnels fill up and overflow... into the Thames.",
+   "pause": 0.35,
+   "shots": [
+    "S: heavy rain pouring over modern London streets, puddles, umbrellas, no people",
+    "D: d_overflow | heavy rain fills the old tunnels and the overflow spills into the river@@overflow"
+   ]
+  },
+  {
+   "text": "In nineteen fifty-seven, scientists from London's Natural History Museum declared large parts of the river biologically dead.",
+   "pause": 0.35,
+   "shots": [
+    "S: a grey polluted river in 1957 London with oily water, old cranes and factories, no people",
+    "D: d_dead | 1957: biologically dead@@dead"
+   ]
+  },
+  {
+   "text": "So London went back to work. Better treatment works. Cleaner water. And in twenty twenty-five, a brand-new super sewer was finished: the Thames Tideway Tunnel, twenty-five kilometres long, deep under the river, built to catch the overflow.",
+   "pause": 0.35,
+   "shots": [
+    "S: a giant modern tunnel boring machine inside a huge round concrete tunnel deep underground, bright work lights, no people",
+    "D: d_tideway | the Thames Tideway Tunnel: 25 km long, finished in 2025@@twenty-five"
+   ]
+  },
+  {
+   "text": "And the river came back to life.",
+   "pause": 0.35,
+   "shots": [
+    "S: a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day, birds flying over the sparkling water, no people"
+   ]
+  },
+  {
+   "text": "Today, scientists count seals in the Thames. Seahorses have been found there. Even small sharks.",
+   "pause": 0.35,
+   "shots": [
+    "S: a group of grey seals resting on a muddy sandbank in the Thames estuary, no people",
+    "S: a small seahorse among green seaweed underwater in murky green water, no people@@Seahorses",
+    "S: a small grey shark swimming in murky green river water, no people@@sharks"
+   ]
+  },
+  {
+   "text": "All because, one hot summer, the smell got too close to the people in charge.",
+   "pause": 0.6,
+   "shots": [
+    "R: n040_0_a.png",
+    "R: n047_0_a.png@@people"
+   ]
+  },
+  {
+   "text": "So next time you flush, remember what's happening down there.",
+   "pause": 0.35,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) on a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day, crouching beside a round iron manhole cover and tapping it, smiling"
+   ],
+   "ch": "Outro"
+  },
+  {
+   "text": "A city that dumped everything into its river. A scientist and his vanishing white cards. A doctor with a map and a pump handle. Curtains soaked in chemicals... and an engineer who built a whole hidden world out of three hundred and eighteen million bricks.",
+   "pause": 0.35,
+   "shots": [
+    "R: n014_1_a.png",
+    "R: n017_1_a.png@@cards",
+    "R: n034_0_a.png@@pump",
+    "R: n007_1_a.png@@Curtains",
+    "R: n050_1_a.png@@engineer"
+   ]
+  },
+  {
+   "text": "It all started with a smell that nobody could ignore.",
+   "pause": 0.35,
+   "shots": [
+    "R: n039_0_a.png",
+    "R: n040_0_a.png@@ignore"
+   ]
+  },
+  {
+   "text": "So what's under your street that you've never even thought about? Tell me in the comments.",
+   "pause": 0.45,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) looking curiously down at a round iron manhole cover on a modern street, finger on chin"
+   ]
+  },
+  {
+   "text": "And if you'd like more stories like this one, subscribe. I'll see you in the next one.",
+   "pause": 0.6,
+   "shots": [
+    "B: Byte (the only stickman in an orange cap and teal hoodie) waving goodbye at the viewer on a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day, big smile"
+   ]
+  }
+ ],
+ "meta": {
+  "hook_line": "Imagine you're standing on a bridge in London. It's the summer of 1858, and it's hot. Really hot.",
+  "summary": "In the summer of 1858, the River Thames smelled so bad that Parliament acted in 18 days. How London's river became a sewer, why people thought the smell itself could kill them, how John Snow traced cholera to a water pump, and how Joseph Bazalgette built a hidden world of tunnels out of 318 million bricks, which you can still flush into today.",
+  "bullets": [
+   "Why the Thames turned into London's toilet",
+   "Michael Faraday's white-card test of the river",
+   "Cholera, 'bad air' and John Snow's Broad Street pump",
+   "The Great Stink and the 18-day law",
+   "Joseph Bazalgette's sewers: 82 miles of tunnels and 318 million bricks",
+   "The twist: the right fix for the wrong reason",
+   "Where your flush goes today, and the river's comeback"
+  ],
+  "sources": [
+   "London Museum: A very smelly summer in the city (the Great Stink of 1858; MPs, the heat and the river)",
+   "London Museum / Museum of London: How Bazalgette built London's first super-sewer (82 miles of intercepting sewers, about 1,100 miles of street sewers, 318 million bricks, Portland cement, Crossness opened 1865, completed in the 1870s)",
+   "Institution of Civil Engineers: The London sewer system; Sir Joseph Bazalgette (Portland cement hardens with water)",
+   "Historic England: The Great Stink (embankments and flood defence)",
+   "Wikipedia, Great Stink (curtains soaked in chloride of lime, Disraeli's \"Stygian pool\" speech, bill of 15 July passed by 2 August 1858)",
+   "Michael Faraday, letter to The Times, 7 July 1855, \"Observations on the Filth of the Thames\"; Punch, 21 July 1855, \"Faraday Giving His Card to Father Thames\"",
+   "London Museum: John Snow, cholera and the Broad Street pump (1854); Science History Institute, \"John Snow hunts the Blue Death\" (the brewery workers)",
+   "Geological Society, Monster Soup exhibition: The Blue Plague (1866: 5,548 cholera deaths in London, 3,909 in the East End); William Farr's 1866 report (East London Waterworks Company)",
+   "Smithsonian Magazine and ZSL State of the Thames report: \"biologically dead\" in 1957, and the river's recovery (seals, seahorses, sharks)",
+   "Tideway / Dezeen (2025): the Thames Tideway Tunnel, 25 km, fully connected in February 2025"
+  ],
+  "cta": "Subscribe to ByteSized AI for more stories behind the everyday things around you. What should we explain next?",
+  "hashtags": [
+   "#history",
+   "#london",
+   "#greatstink",
+   "#science",
+   "#ByteSizedAI"
+  ],
+  "tags": [
+   "great stink",
+   "great stink 1858",
+   "joseph bazalgette",
+   "london sewers",
+   "history of london",
+   "john snow cholera",
+   "michael faraday thames",
+   "victorian london",
+   "history explained",
+   "how sewers work"
+  ],
+  "categoryId": 27
+ }
+}
