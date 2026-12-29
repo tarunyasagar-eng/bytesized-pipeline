@@ -124,5 +124,117 @@
   "seg": 34,
   "ref": "blank",
   "neg_add": "pump handle, lever, long handle, curved handle"
+ },
+ {
+  "id": "n038_1",
+  "prompt": "close-up of grey-brown sludge baking and cracking on the muddy bank of the murky brown River Thames in 1858 London, flies buzzing, old brick warehouses in the hazy background, no people",
+  "seg": 38,
+  "ref": "blank",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains"
+ },
+ {
+  "id": "n041_0",
+  "prompt": "a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows looking out over the murky brown river, where five different stickman members of Parliament, each with a plain round white head, dot eyes and a small mouth, clean-shaven, in black frock coats: one in a tall top hat, one in a grey top hat, one bald with round spectacles, one in a brown waistcoat, one in a red cravat sit on the benches holding white handkerchiefs to their noses, every face visible",
+  "seg": 41,
+  "ref": "stick1",
+  "neg_add": "human face, realistic face, nose, skin colour, pink skin, wrinkles, beard, headless, stick figure without body, giant head, faceless"
+ },
+ {
+  "id": "n043_0",
+  "prompt": "four different stickman members of Parliament, each with a plain round white head, dot eyes and a small mouth, clean-shaven, in black frock coats: one in a tall top hat, one in a grey top hat, one bald with round spectacles, one in a brown waistcoat loading big trunks and papers onto a horse-drawn coach outside a gothic stone building in 1858 London, worried faces",
+  "seg": 43,
+  "ref": "stick1",
+  "neg_add": "human face, realistic face, nose, skin colour, pink skin, wrinkles, beard, grey hair, sideburns"
+ },
+ {
+  "id": "n046_0",
+  "prompt": "a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows looking out over the murky brown river, where five different stickman members of Parliament, each with a plain round white head, dot eyes and a small mouth, clean-shaven, in black frock coats: one in a tall top hat, one in a grey top hat, one bald with round spectacles, one in a brown waistcoat, one in a red cravat argue loudly, waving rolled-up papers",
+  "seg": 46,
+  "ref": "stick1",
+  "neg_add": "human face, realistic face, nose, skin colour, pink skin, wrinkles, beard, faceless"
+ },
+ {
+  "id": "n049_0",
+  "prompt": "a heavy wooden money chest overflowing with plain round gold coins on a table in a Victorian office in 1858 London, the coins have no symbols on them, no paper money, no people",
+  "seg": 49,
+  "ref": "blank",
+  "neg_add": "dollar sign, $, banknotes, paper money, symbols, text"
+ },
+ {
+  "id": "n050_1",
+  "prompt": "head-and-shoulders close-up of Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots, proudly twirling the end of his moustache, in a Victorian engineer's office with rolled plans on the shelves",
+  "seg": 50,
+  "ref": "bazalgette",
+  "neg_add": "pipe, smoking, countryside, gravestones, trees"
+ },
+ {
+  "id": "n051_0",
+  "prompt": "Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots standing beside a long wooden table and unrolling a gigantic plan of London's sewers across it, excited face, he is the only person in the room, a Victorian office with bookshelves",
+  "seg": 51,
+  "ref": "bazalgette",
+  "neg_add": "other people, crowd, standing on the table, human face"
+ },
+ {
+  "id": "n059_0",
+  "prompt": "a huge new stone river wall being built out into the murky Thames in 1860s London, old wooden cranes and derricks, wooden scaffolding, brick buildings and church spires behind, no people",
+  "seg": 59,
+  "ref": "blank",
+  "neg_add": "tower crane, steel crane, modern crane, modern buildings, skyscrapers, tower blocks, Tower Bridge, cars"
+ },
+ {
+  "id": "n060_1",
+  "prompt": "Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots standing proudly beside a giant beam engine in the inside of a Victorian pumping station hall with huge iron columns painted green and red, ornate decorative ironwork, a giant beam engine with a huge iron beam high overhead and tall vertical pistons, brass railings",
+  "seg": 60,
+  "ref": "bazalgette",
+  "neg_add": "railway locomotive, train, steam train, wheels, chimney on engine"
+ },
+ {
+  "id": "n061_1",
+  "prompt": "a grand Victorian pumping station building with tall brick chimneys and a fancy domed roof, like a palace, among brick houses on the flat marshes of 1860s East London, no people",
+  "seg": 61,
+  "ref": "blank",
+  "neg_add": "desert, hills, wooden shacks, wild west"
+ },
+ {
+  "id": "n065_1",
+  "prompt": "an old uncovered Victorian water company reservoir in 1866 East London, a big open brick-lined pond of murky water with iron pipes running into it, brick houses and chimneys behind, no people",
+  "seg": 65,
+  "ref": "blank",
+  "neg_add": "water tower, text, letters, sign, label, writing"
+ },
+ {
+  "id": "n068_1",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) covering his mouth with one hand and pointing at a glass of murky brown water on a table with the other, serious face, on a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day",
+  "seg": 68,
+  "ref": "byte1",
+  "neg_add": "forest, trees in foreground, holding the glass"
+ },
+ {
+  "id": "n069_1",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) pushing away a glass of murky brown water on a table with a horrified face, on a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day",
+  "seg": 69,
+  "ref": "byte1",
+  "neg_add": "forest"
+ },
+ {
+  "id": "n070_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) leaning in towards the viewer with a raised finger, excited face, on a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day",
+  "seg": 70,
+  "ref": "byte1",
+  "neg_add": "forest, rocks"
+ },
+ {
+  "id": "n079_0",
+  "prompt": "heavy rain pouring over a modern London street, big puddles and water rushing into a drain in the kerb, wet pavements and parked cars, no people",
+  "seg": 79,
+  "ref": "blank",
+  "neg_add": "umbrellas, people, pedestrians"
+ },
+ {
+  "id": "n081_0",
+  "prompt": "a giant modern tunnel boring machine inside a huge round concrete tunnel deep underground, bright work lights, no people at all",
+  "seg": 81,
+  "ref": "blank",
+  "neg_add": "people, workers, men, figures, hard hats"
  }
 ]

@@ -56,6 +56,51 @@ FIX = {
  "n034_1": (f"{SOHO}, an old black iron water pump post on the pavement with NO handle at all, only a bare round stump where the handle "
             "used to be and a spout, no people", "pump handle, lever, long handle, curved handle"),
 }
-out = [dict(shots[i], prompt=p, neg_add=n) for i, (p, n) in FIX.items()]
-json.dump(out, open(f"{D}/qshots_repair.json", "w"), indent=1)
-print(len(out), "repair shots")
+BAZ = shots["n051_0"]["prompt"].split(" unrolling")[0]
+CHAMBER = ("a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows "
+           "looking out over the murky brown river")
+# MPs: each one described, all clean-shaven white round heads (beards and grey side hair came out as human faces)
+MPS = ("five different stickman members of Parliament, each with a plain round white head, dot eyes and a small mouth, clean-shaven, "
+       "in black frock coats: one in a tall top hat, one in a grey top hat, one bald with round spectacles, one in a brown waistcoat, "
+       "one in a red cravat")
+PUMP_HALL = ("the inside of a Victorian pumping station hall with huge iron columns painted green and red, ornate decorative ironwork, "
+             "a giant beam engine with a huge iron beam high overhead and tall vertical pistons, brass railings")
+MODERN = "a modern riverside path along the clean blue River Thames in London, modern glass buildings and trees, sunny day"
+FIX2 = {
+ "n038_1": ("close-up of grey-brown sludge baking and cracking on the muddy bank of the murky brown River Thames in 1858 London, flies "
+            "buzzing, old brick warehouses in the hazy background, no people", WATER),
+ "n041_0": (f"{CHAMBER}, where {MPS} sit on the benches holding white handkerchiefs to their noses, every face visible",
+            FACE + ", headless, stick figure without body, giant head, faceless"),
+ "n043_0": (f"{MPS.replace('five', 'four').replace(', one in a red cravat', '')} loading big trunks and papers onto a horse-drawn "
+            "coach outside a gothic stone building in 1858 London, worried faces", FACE + ", grey hair, sideburns"),
+ "n046_0": (f"{CHAMBER}, where {MPS} argue loudly, waving rolled-up papers", FACE + ", faceless"),
+ "n049_0": ("a heavy wooden money chest overflowing with plain round gold coins on a table in a Victorian office in 1858 London, "
+            "the coins have no symbols on them, no paper money, no people", "dollar sign, $, banknotes, paper money, symbols, text"),
+ "n050_1": (f"head-and-shoulders close-up of {BAZ}, proudly twirling the end of his "
+            "moustache, in a Victorian engineer's office with rolled plans on the shelves", "pipe, smoking, countryside, gravestones, trees"),
+ "n051_0": (f"{BAZ} standing beside a long wooden table and unrolling a gigantic plan of London's sewers across it, excited face, "
+            "he is the only person in the room, a Victorian office with bookshelves",
+            "other people, crowd, standing on the table, human face"),
+ "n059_0": ("a huge new stone river wall being built out into the murky Thames in 1860s London, old wooden cranes and derricks, "
+            "wooden scaffolding, brick buildings and church spires behind, no people", "tower crane, steel crane, modern crane, " + OLD),
+ "n060_1": (f"{BAZ} standing proudly beside a giant beam engine in {PUMP_HALL}",
+            "railway locomotive, train, steam train, wheels, chimney on engine"),
+ "n061_1": ("a grand Victorian pumping station building with tall brick chimneys and a fancy domed roof, like a palace, among brick "
+            "houses on the flat marshes of 1860s East London, no people", "desert, hills, wooden shacks, wild west"),
+ "n065_1": ("an old uncovered Victorian water company reservoir in 1866 East London, a big open brick-lined pond of murky water with "
+            "iron pipes running into it, brick houses and chimneys behind, no people",
+            "water tower, text, letters, sign, label, writing"),
+ "n068_1": (f"{BYTE} covering his mouth with one hand and pointing at a glass of murky brown water on a table with the other, serious "
+            f"face, on {MODERN}", "forest, trees in foreground, holding the glass"),
+ "n069_1": (f"{BYTE} pushing away a glass of murky brown water on a table with a horrified face, on {MODERN}", "forest"),
+ "n070_0": (f"{BYTE} leaning in towards the viewer with a raised finger, excited face, on {MODERN}", "forest, rocks"),
+ "n079_0": ("heavy rain pouring over a modern London street, big puddles and water rushing into a drain in the kerb, wet pavements "
+            "and parked cars, no people", "umbrellas, people, pedestrians"),
+ "n081_0": ("a giant modern tunnel boring machine inside a huge round concrete tunnel deep underground, bright work lights, "
+            "no people at all", "people, workers, men, figures, hard hats"),
+}
+mk = lambda fix: [dict(shots[i], prompt=p, neg_add=n) for i, (p, n) in fix.items()]
+json.dump(mk(FIX), open(f"{D}/qshots_repair1.json", "w"), indent=1)
+json.dump(mk(FIX2), open(f"{D}/qshots_repair2.json", "w"), indent=1)
+json.dump(mk(FIX) + mk(FIX2), open(f"{D}/qshots_repair.json", "w"), indent=1)
+print(len(FIX), "+", len(FIX2), "repair shots")
