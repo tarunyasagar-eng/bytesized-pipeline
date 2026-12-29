@@ -1,0 +1,68 @@
+{
+ "title": "London Stank So Badly That Parliament Panicked",
+ "src": "../stink_story/scenes_qwen",
+ "hook": [
+  "TOO SMELLY",
+  "FOR PARLIAMENT?!"
+ ],
+ "top_title": "THE GREAT STINK OF 1858",
+ "segments": [
+  {
+   "text": "The smell was so bad, Parliament panicked.",
+   "imgs": [
+    "n041_0_a.png"
+   ]
+  },
+  {
+   "text": "In the summer of eighteen fifty-eight, London's river baked in the heat. The newspapers called it the Great Stink.",
+   "imgs": [
+    "n038_1_a.png",
+    "n039_0_a.png"
+   ]
+  },
+  {
+   "text": "And Parliament sits right on the riverbank.",
+   "imgs": [
+    "n040_0_a.png"
+   ]
+  },
+  {
+   "text": "They soaked their curtains in chemicals to block the smell. It didn't work.",
+   "imgs": [
+    "n041_0_a~close.png",
+    "n042_0_a.png"
+   ]
+  },
+  {
+   "text": "Some even talked about moving Parliament out of London.",
+   "imgs": [
+    "n043_0_a.png"
+   ]
+  },
+  {
+   "text": "So they passed a new law to clean up the river... in just eighteen days.",
+   "imgs": [
+    "n048_0_a.png",
+    "d_18days.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 0,
+   "sfx": "voice/omg_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 4,
+   "sfx": "voice/what_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

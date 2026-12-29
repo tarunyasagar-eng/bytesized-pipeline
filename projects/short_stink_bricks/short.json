@@ -1,0 +1,70 @@
+{
+ "title": "318 Million Bricks Under London",
+ "src": "../stink_story/scenes_qwen",
+ "hook": [
+  "318 MILLION",
+  "BRICKS?!"
+ ],
+ "top_title": "LONDON'S HIDDEN SEWERS",
+ "segments": [
+  {
+   "text": "This moustache built a hidden world under London.",
+   "imgs": [
+    "n050_1_a.png"
+   ]
+  },
+  {
+   "text": "Joseph Bazalgette was London's chief engineer, and he had a giant plan.",
+   "imgs": [
+    "n050_0_a.png",
+    "n051_0_a.png"
+   ]
+  },
+  {
+   "text": "Build huge new tunnels alongside the river, to catch the waste before it reached the water.",
+   "imgs": [
+    "d_oldsewers.png",
+    "d_interceptors.png"
+   ]
+  },
+  {
+   "text": "About eighty-two miles of giant sewers. About eleven hundred miles of smaller ones.",
+   "imgs": [
+    "d_miles.png",
+    "n056_1_a.png"
+   ]
+  },
+  {
+   "text": "And around three hundred and eighteen million bricks.",
+   "imgs": [
+    "n057_0_a.png",
+    "d_bricks.png"
+   ]
+  },
+  {
+   "text": "More than a hundred and fifty years later, many of his tunnels are still in use.",
+   "imgs": [
+    "n076_0_a.png",
+    "n056_1_a~close.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 0,
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 4,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "title": "He Dropped Cards in the River. They Vanished.",
+ "src": "../stink_story/scenes_qwen",
+ "hook": [
+  "CARDS VANISHED",
+  "IN THE RIVER?!"
+ ],
+ "top_title": "THE FILTHIEST RIVER TEST",
+ "segments": [
+  {
+   "text": "He dropped white cards into a river.",
+   "imgs": [
+    "n017_1_a.png"
+   ]
+  },
+  {
+   "text": "In eighteen fifty-five, the famous scientist Michael Faraday took a boat trip on the Thames.",
+   "imgs": [
+    "n016_0_a.png",
+    "n016_0_a~close.png"
+   ]
+  },
+  {
+   "text": "He tore up some white cards, wet them so they would sink, and dropped them in.",
+   "imgs": [
+    "n017_0_a.png"
+   ]
+  },
+  {
+   "text": "They disappeared before they'd sunk even an inch.",
+   "imgs": [
+    "n018_0_a.png",
+    "n018_1_a.png"
+   ]
+  },
+  {
+   "text": "The whole river, he wrote, was an opaque, pale brown fluid.",
+   "imgs": [
+    "d_brown.png",
+    "n019_0_a.png"
+   ]
+  },
+  {
+   "text": "People laughed. But nobody fixed it... until the river began to stink.",
+   "imgs": [
+    "n020_0_a.png",
+    "n020_1_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 3,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

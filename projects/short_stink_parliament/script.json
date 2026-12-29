@@ -1,0 +1,26 @@
+{
+ "title": "London Stank So Badly That Parliament Panicked",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "The smell was so bad, Parliament panicked.",
+   "pause": 1.35
+  },
+  {
+   "text": "In the summer of eighteen fifty-eight, London's river baked in the heat. The newspapers called it the Great Stink."
+  },
+  {
+   "text": "And Parliament sits right on the riverbank."
+  },
+  {
+   "text": "They soaked their curtains in chemicals to block the smell. It didn't work."
+  },
+  {
+   "text": "Some even talked about moving Parliament out of London.",
+   "pause": 1.03
+  },
+  {
+   "text": "So they passed a new law to clean up the river... in just eighteen days."
+  }
+ ]
+}

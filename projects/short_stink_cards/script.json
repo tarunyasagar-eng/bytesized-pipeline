@@ -1,0 +1,26 @@
+{
+ "title": "He Dropped Cards in the River. They Vanished.",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "He dropped white cards into a river.",
+   "pause": 1.03
+  },
+  {
+   "text": "In eighteen fifty-five, the famous scientist Michael Faraday took a boat trip on the Thames."
+  },
+  {
+   "text": "He tore up some white cards, wet them so they would sink, and dropped them in."
+  },
+  {
+   "text": "They disappeared before they'd sunk even an inch.",
+   "pause": 1.35
+  },
+  {
+   "text": "The whole river, he wrote, was an opaque, pale brown fluid."
+  },
+  {
+   "text": "People laughed. But nobody fixed it... until the river began to stink."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "layout": "panel",
+ "panel_y": 520,
+ "scene_dir": "../stink_story/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1520,
+  "size": 108,
+  "max_w": 980,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "318 MILLION",
+   "BRICKS?!"
+  ],
+  "until": 2.3
+ },
+ "top_title": "LONDON'S HIDDEN SEWERS",
+ "keywords": [],
+ "shots": [
+  {
+   "img": "n050_1_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "n050_0_a.png",
+   "at": 3.961,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "n051_0_a.png",
+   "at": 6.129,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "d_oldsewers.png",
+   "at": 8.297,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "d_interceptors.png",
+   "at": 10.599,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "d_miles.png",
+   "at": 12.901,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "n056_1_a.png",
+   "at": 15.415,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "n057_0_a.png",
+   "at": 17.93,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "d_bricks.png",
+   "at": 19.855,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "n076_0_a.png",
+   "at": 21.78,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "n056_1_a~close.png",
+   "at": 24.351,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f",
+   "at": 2.3,
+   "dur": 1.44
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946",
+   "at": 20.47,
+   "dur": 1.1
+  }
+ ]
+}

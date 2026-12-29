@@ -1,0 +1,26 @@
+{
+ "title": "Beer Kept These Workers Safe From Cholera",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "Beer kept these workers safe from cholera.",
+   "pause": 1.03
+  },
+  {
+   "text": "In eighteen fifty-four, cholera exploded in one small part of London. Hundreds died within weeks."
+  },
+  {
+   "text": "Doctor John Snow marked every death on a map."
+  },
+  {
+   "text": "Nearly all of them were close to one water pump, on Broad Street."
+  },
+  {
+   "text": "But a brewery right next to the pump had almost no cholera. It had its own well, and its workers drank beer.",
+   "pause": 1.54
+  },
+  {
+   "text": "Snow was sure. Cholera wasn't in the air. It was in the water. So they took the pump's handle off."
+  }
+ ]
+}

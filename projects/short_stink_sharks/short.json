@@ -1,0 +1,64 @@
+{
+ "title": "There Are Sharks in the River Thames",
+ "src": "../stink_story/scenes_qwen",
+ "hook": [
+  "SHARKS",
+  "IN LONDON?!"
+ ],
+ "top_title": "THE RIVER THAT CAME BACK",
+ "segments": [
+  {
+   "text": "There are sharks in the River Thames.",
+   "imgs": [
+    "n083_2_a.png"
+   ]
+  },
+  {
+   "text": "In nineteen fifty-seven, scientists declared large parts of the river biologically dead.",
+   "imgs": [
+    "n080_0_a.png",
+    "d_dead.png"
+   ]
+  },
+  {
+   "text": "And when it rains hard, London's old sewers still overflow into the Thames.",
+   "imgs": [
+    "n079_0_a.png",
+    "d_overflow.png"
+   ]
+  },
+  {
+   "text": "So London built better treatment works, and a brand-new super sewer deep under the river.",
+   "imgs": [
+    "n081_0_a.png",
+    "d_tideway.png"
+   ]
+  },
+  {
+   "text": "And the river came back to life. Seals. Seahorses. Even small sharks.",
+   "imgs": [
+    "n082_0_a.png",
+    "n083_0_a.png",
+    "n083_1_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 4,
+   "sfx": "voice/wow_m",
+   "rot": 6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

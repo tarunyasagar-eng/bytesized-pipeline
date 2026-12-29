@@ -1,0 +1,23 @@
+{
+ "title": "There Are Sharks in the River Thames",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "There are sharks in the River Thames.",
+   "pause": 1.03
+  },
+  {
+   "text": "In nineteen fifty-seven, scientists declared large parts of the river biologically dead."
+  },
+  {
+   "text": "And when it rains hard, London's old sewers still overflow into the Thames."
+  },
+  {
+   "text": "So London built better treatment works, and a brand-new super sewer deep under the river."
+  },
+  {
+   "text": "And the river came back to life. Seals. Seahorses. Even small sharks.",
+   "pause": 1.54
+  }
+ ]
+}

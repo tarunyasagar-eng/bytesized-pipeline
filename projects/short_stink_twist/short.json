@@ -1,0 +1,70 @@
+{
+ "title": "They Fixed the Right Problem for the Wrong Reason",
+ "src": "../stink_story/scenes_qwen",
+ "hook": [
+  "RIGHT FIX,",
+  "WRONG REASON?!"
+ ],
+ "top_title": "THE GREAT STINK TWIST",
+ "segments": [
+  {
+   "text": "Right fix. Totally wrong reason.",
+   "imgs": [
+    "d_reason.png"
+   ]
+  },
+  {
+   "text": "Victorian London thought bad smells caused cholera. They called it miasma.",
+   "imgs": [
+    "n025_0_a.png",
+    "d_miasma.png"
+   ]
+  },
+  {
+   "text": "So they built giant sewers to get rid of the stink.",
+   "imgs": [
+    "n060_1_a.png",
+    "n061_1_a.png"
+   ]
+  },
+  {
+   "text": "But a smell is just tiny molecules in the air. It can't give you cholera.",
+   "imgs": [
+    "n067_0_a.png",
+    "d_smell.png"
+   ]
+  },
+  {
+   "text": "Cholera is caused by a bacterium. It has to get into your mouth, usually in dirty water.",
+   "imgs": [
+    "d_bacterium.png",
+    "n068_1_a.png"
+   ]
+  },
+  {
+   "text": "The sewers took the waste away from the drinking water anyway. London never had a big cholera outbreak again.",
+   "imgs": [
+    "n073_0_a.png",
+    "d_last.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 3,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

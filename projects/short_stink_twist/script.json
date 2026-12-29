@@ -1,0 +1,26 @@
+{
+ "title": "They Fixed the Right Problem for the Wrong Reason",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "Right fix. Totally wrong reason.",
+   "pause": 1.03
+  },
+  {
+   "text": "Victorian London thought bad smells caused cholera. They called it miasma."
+  },
+  {
+   "text": "So they built giant sewers to get rid of the stink."
+  },
+  {
+   "text": "But a smell is just tiny molecules in the air. It can't give you cholera.",
+   "pause": 1.35
+  },
+  {
+   "text": "Cholera is caused by a bacterium. It has to get into your mouth, usually in dirty water."
+  },
+  {
+   "text": "The sewers took the waste away from the drinking water anyway. London never had a big cholera outbreak again."
+  }
+ ]
+}
