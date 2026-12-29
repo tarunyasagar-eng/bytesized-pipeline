@@ -61,7 +61,8 @@
    "after": 0,
    "sfx": "voice/what_m",
    "rot": -6,
-   "color": "#e63946"
+   "color": "#e63946",
+   "y": 1210
   },
   {
    "type": "react",
@@ -69,7 +70,9 @@
    "after": 3,
    "sfx": "voice/omg_m",
    "rot": 6,
-   "color": "#e63946"
+   "color": "#e63946",
+   "y": 1210
   }
- ]
+ ],
+ "hook_y": 1210
 }

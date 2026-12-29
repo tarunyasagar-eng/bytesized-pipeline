@@ -60,6 +60,7 @@ E0 = {"layout": "panel", "panel_y": 520, "scene_dir": S["src"], "output": "final
 if S.get("full"):   # full-screen vertical art (market review 2026-12-29: breakout Shorts fill the screen; no blurred bars, no title strip)
     for k in ("layout", "panel_y", "top_title"): E0.pop(k)
     E0["caption_style"].update(y=1400, size=112, max_w=900)      # above the Shorts buttons and channel name
+    if "hook_y" in S: E0["hook"]["y"] = S["hook_y"]
     for o in E0["overlays"]:
         if o["type"] == "react": o.setdefault("y", 285)   # the free space above the heads, where the hook card was
 json.dump(E0, open(P("edit.json"), "w"), indent=1)

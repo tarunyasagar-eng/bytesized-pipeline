@@ -1,0 +1,139 @@
+{
+ "scene_dir": "../stink_shorts/scenes_qwen",
+ "output": "final_short.mp4",
+ "captions": true,
+ "caption_style": {
+  "y": 1400,
+  "size": 112,
+  "max_w": 900,
+  "words": 3,
+  "highlight": false,
+  "pop": true,
+  "stroke": 22
+ },
+ "music_volume": 0.075,
+ "vo_volume": 1.15,
+ "hook": {
+  "lines": [
+   "318 MILLION",
+   "BRICKS?!"
+  ],
+  "until": 1.85,
+  "y": 1210
+ },
+ "keywords": [],
+ "shots": [
+  {
+   "img": "k0_a.png",
+   "at": 0.05,
+   "move": "punch",
+   "group": 0
+  },
+  {
+   "img": "p1_a.png",
+   "at": 3.51,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "c8_a.png",
+   "at": 6.583,
+   "move": "drift_r",
+   "group": 1,
+   "transition": "cut"
+  },
+  {
+   "img": "k2_a.png",
+   "at": 9.657,
+   "move": "drift",
+   "group": 2,
+   "transition": "cut"
+  },
+  {
+   "img": "k3_a.png",
+   "at": 13.544,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "k3_a~close.png",
+   "at": 15.633,
+   "move": "drift_l",
+   "group": 3,
+   "transition": "cut"
+  },
+  {
+   "img": "k4_a.png",
+   "at": 17.721,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "k4_a~close.png",
+   "at": 20.011,
+   "move": "pull",
+   "group": 4,
+   "transition": "cut"
+  },
+  {
+   "img": "k5_a.png",
+   "at": 22.3,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "k6_a.png",
+   "at": 25.258,
+   "move": "push",
+   "group": 5,
+   "transition": "cut"
+  },
+  {
+   "img": "k7_a.png",
+   "at": 28.216,
+   "move": "drift_r",
+   "group": 6,
+   "transition": "cut"
+  },
+  {
+   "img": "k8_a.png",
+   "at": 33.203,
+   "move": "drift",
+   "group": 7,
+   "transition": "cut"
+  },
+  {
+   "img": "k0_a~close.png",
+   "at": 35.435,
+   "move": "drift",
+   "group": 7,
+   "transition": "cut"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f",
+   "y": 1210,
+   "at": 1.85,
+   "dur": 1.44
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946",
+   "y": 1210,
+   "at": 26.9,
+   "dur": 1.1
+  }
+ ]
+}

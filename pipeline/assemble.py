@@ -183,10 +183,11 @@ def hook(gt):
     fade = 1 - ease((gt - HOOK["until"] + 0.3) / 0.3)
     k = gt / 0.25
     l1, l2 = HOOK["lines"]
-    cx, y0 = W / 2, (190 if H > W else 600)
+    cx, y0 = W / 2, HOOK.get("y", 190 if H > W else 600)      # "y": move the card off a tall hat
+    fit = [min(130, round(130 * 850 / ImageFont.truetype(FONT, 130).getlength(l))) for l in (l1, l2)]   # text stays inside the card
     return (f'<rect x="{cx-480}" y="{y0}" width="960" height="330" rx="40" fill="#e63946" stroke="{INK}" stroke-width="10" opacity="{fade:.2f}" transform="rotate(-2 {cx} {y0+165})"/>'
-            + label(cx, y0 + 140, l1, 130, "#ffffff", INK, 18, rot=-2, scale=pop(k), opacity=fade)
-            + label(cx, y0 + 280, l2, 130, "#ffd166", INK, 18, rot=-2, scale=pop(k - 0.4) if k > 0.4 else 0.001, opacity=fade))
+            + label(cx, y0 + 140, l1, fit[0], "#ffffff", INK, 18, rot=-2, scale=pop(k), opacity=fade)
+            + label(cx, y0 + 280, l2, fit[1], "#ffd166", INK, 18, rot=-2, scale=pop(k - 0.4) if k > 0.4 else 0.001, opacity=fade))
 
 def overlay(o, gt):
     lt = gt - o["t"]
