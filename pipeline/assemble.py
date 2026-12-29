@@ -3,6 +3,8 @@ usage: python pipeline/assemble.py projects/<name>          (reads edit.json, wo
        python pipeline/assemble.py projects/<name> --preview 1.0 8.5 16.5   (writes preview PNGs)"""
 import io, json, math, os, subprocess, sys
 import cairosvg
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import framing
 from PIL import Image, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -130,7 +132,18 @@ def camera_frame(s, gt):
     cx = im.width / 2 + px * (im.width - cw) / 2
     cy = im.height / 2 + py * (im.height - ch) / 2
     box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
+    if not os.path.basename(s.get("img", "")).startswith(("d", "b_")):
+        box = framing.fit_box(box, _keep(s["img"], im), im.width, im.height)   # never cut a head or hat (owner 2026-12-29)
     return im.resize((OW, OH), Image.BILINEAR, box=box)
+
+_KEEP = {}
+def _keep(key, im):
+    """the characters' head + hat box of a shot picture, in the resized picture's pixels"""
+    if key not in _KEEP:
+        path = os.path.join(SCENE_DIR, key); kb = framing.keep_box(path)
+        sc = im.width / framing._size(path)[0]
+        _KEEP[key] = None if kb is None else tuple(v * sc for v in kb)
+    return _KEEP[key]
 
 # ---------------- overlays ----------------
 def captions(gt):

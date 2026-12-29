@@ -35,7 +35,11 @@
      Describe each character differently (clothes, colour, hat, pose) so nobody looks like a copy, and give every face
      "dot eyes and a small mouth", facing the camera or 3/4. Byte at most once per frame.
      The hard rule is quality: no missing eyes or mouths, no clones, no broken characters.
-  2. Run `pipeline/qc_frames.py` (flags clones, faceless heads, duplicate Byte). It is a coarse aid with false positives.
+  2. Run `pipeline/qc_frames.py` (flags clones, faceless heads, duplicate Byte, EDGE_CUT). It is a coarse aid with false positives.
+  - **Everything fits in the frame (owner, 2026-12-29):** no head or hat may be cut off by the frame edge.
+    Prompts ask for wide framing with space above heads; regenerate any EDGE_CUT image in the repair run.
+    `pipeline/framing.py` keeps every head and hat inside the camera box in `assemble.py` and in `zoomcrop.py` crops;
+    run `python pipeline/framing.py projects/<name>` before the render, and check rendered frames for cut-off heads.
   3. Then review EVERY image at large size (its 2x2 review sheets at 768 px), never on tiny contact sheets.
   4. Keep about 20% of the week's GPU for a repair run: regenerate failures with a new seed and a fixed prompt.
      If a frame still fails, swap in a pose-library composite or drop it (hold the previous frame).

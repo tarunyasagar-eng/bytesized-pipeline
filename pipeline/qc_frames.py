@@ -1,11 +1,12 @@
 """Automatic clean-frame checks for stickman scenes, run on every generated image before it is used.
 Flags: CLONES (2+ near-identical characters side by side), NO_FACE (a stickman head without 2 eyes),
-BYTE_x2 (more than one orange cap), plus review sheets (2x2 at 768 px) for a final visual pass.
+BYTE_x2 (more than one orange cap), EDGE_CUT (a head or hat at the picture edge), plus review sheets (2x2 at 768 px) for a final visual pass.
 usage: python pipeline/qc_frames.py <image dir> [--sheets out_dir] [--json report.json]"""
-import argparse, json, os
+import argparse, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cv2, numpy as np
 
-def heads(img):
+def heads(img, max_frac=0.12, min_fill=0.72):
     """Round white stickman heads: bright, low-saturation, roughly circular blobs with a dark outline."""
     hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
     white = ((hsv[..., 2] > 215) & (hsv[..., 1] < 40)).astype(np.uint8)
@@ -14,9 +15,9 @@ def heads(img):
     H, W = white.shape; out = []
     for i in range(1, n):
         x, y, w, h, a = st[i]
-        if a < 0.0012 * H * W or a > 0.12 * H * W or not (0.7 < w / max(h, 1) < 1.35): continue
+        if a < 0.0012 * H * W or a > max_frac * H * W or not (0.7 < w / max(h, 1) < 1.35): continue
         r = (w + h) / 4; fill = a / (np.pi * r * r)
-        if fill < 0.72: continue
+        if fill < min_fill: continue
         ring = cv2.dilate((lab == i).astype(np.uint8), np.ones((7, 7), np.uint8)) - (lab == i).astype(np.uint8)
         g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
         if (g[ring > 0] < 90).mean() < 0.35: continue          # needs a dark outline
@@ -67,6 +68,10 @@ def check(path):
         y0, y1 = max(0, h["y"] - h["h"] // 2), h["y"] + h["h"] // 3
         if org[y0:y1, x0:x1].mean() > 0.18: capped += 1
     if capped > 1: flags.append("BYTE_x2")
+    try:   # a head already at the picture's edge: the camera can't zoom out past it, so regenerate (owner 2026-12-29)
+        import framing
+        if framing.edge_cut(path): flags.append("EDGE_CUT")
+    except Exception as e: print("framing check skipped:", e)
     return dict(heads=len(hs), eyes=[h["eyes"] for h in hs], flags=flags)
 
 if __name__ == "__main__":

@@ -10,11 +10,14 @@ STYLE = ("2D cartoon illustration, clean thin black outlines, soft cel shading, 
          "Draw ONLY the characters the description mentions, no extra people and no background crowds unless the description asks for them. "
          "EVERY character, including historical figures and any background figures, is a stickman with a plain round white head, "
          "dot eyes and a small mouth (hats, wigs, beards and costumes are fine); never draw realistic humans or human faces. "
-         "Characters wear exactly the clothes the description gives them. No writing or letters anywhere")
+         "Characters wear exactly the clothes the description gives them. "
+         "Frame it like a wide film shot: every character is fully inside the picture with clear empty space above the head "
+         "and hat, nothing cut off at the edges. No writing or letters anywhere")
 NEG = ("photorealistic, 3d render, text, watermark, extra limbs, deformed hands, blurry, messy lines, gore, "
        "realistic human, human face, detailed face, nose, wrinkles, anime face, portrait of a person, old man face, "
        "duplicate characters, identical twins, cloned people, faceless, blank face, missing eyes, missing mouth, "
-       "crowd of people, background people, realistic people in background, letters, words, garbled text, signature, caption")
+       "crowd of people, background people, realistic people in background, letters, words, garbled text, signature, caption, "
+       "cropped, cut off, out of frame, head cut off, hat cut off, head touching the top edge, extreme close-up")
 
 STYLE_EMPTY = ("2D cartoon illustration, clean thin black outlines, soft cel shading, warm muted natural colors. "
                "A scene of objects and scenery only. No writing or letters anywhere")
