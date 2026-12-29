@@ -125,7 +125,7 @@ The old sewers all ran downhill, straight into the river. So he would build gian
 
 They would catch the waste before it reached the river, and carry it east, far away from the centre of London.
 
-Where the land was too flat for it to flow, huge steam engines in pumping stations would lift it up, so it could keep going.
+Where the land was too flat for it to flow, huge steam engines inside pumping stations would lift it up, so it could keep going.
 
 Think about the size of this.
 
@@ -135,7 +135,7 @@ And around three hundred and eighteen million bricks.
 
 Bazalgette also insisted on a fairly new material: Portland cement. It actually hardens when it's wet. Perfect for a sewer.
 
-Some of his sewers were hidden inside brand-new riverside walls called embankments, built out into the Thames itself. The Victoria Embankment hid a sewer, an underground railway, and a wide new road on top.
+Some of his sewers were hidden inside brand-new riverside walls called embankments, built out into the Thames itself. The Victoria Embankment carried a sewer, an underground railway, and a wide new road on top.
 
 In eighteen sixty-five, the Prince of Wales came to switch on the engines at a pumping station called Crossness.
 
@@ -150,7 +150,7 @@ In eighteen sixty-six, cholera struck again. Almost four thousand people died in
 
 And here's the thing. Most of London was already safe.
 
-The East End was the one big area that wasn't yet connected to Bazalgette's new system. And investigators traced the outbreak to the water one company supplied there.
+The East End was the one big area that wasn't yet connected to the new system Bazalgette was building. And investigators traced the outbreak to the water one company supplied there.
 
 So the experts finally had to admit it. John Snow had been right. Cholera came from dirty water, not from bad air.
 
