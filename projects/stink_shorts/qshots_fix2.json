@@ -1,0 +1,32 @@
+[
+ {
+  "id": "k0",
+  "ref": "bazalgette",
+  "prompt": "Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots standing with one arm straight down and holding up a glowing lantern with the other hand, neat curled moustache, proud smile, in front of the round dark entrance of a huge red brick tunnel",
+  "neg_add": "text, letters, writing, numbers, second lantern, long moustache strand, smoke, pipe"
+ },
+ {
+  "id": "k4",
+  "ref": "stick1",
+  "prompt": "a stickman engineer in a grey flat cap, white shirt and brown braces with a plain round white head, dot eyes and a small mouth pulling a big floor lever, behind him a gigantic stationary Victorian pumping station beam engine with one enormous spoked iron flywheel, tall green iron columns, a huge rocking iron beam overhead and thick vertical piston rods, white steam, a tall ornate hall with arched windows",
+  "neg_add": "text, letters, writing, numbers, train, locomotive, train, locomotive, railway, rails, wheels on track, cowcatcher"
+ },
+ {
+  "id": "k8",
+  "ref": "byte1",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) standing in a clean modern bathroom beside a simple plain white toilet with the lid closed, one finger pressing the round flush button on top of the tank, happy amazed face with eyebrows raised, plain tiled wall",
+  "neg_add": "text, letters, writing, numbers, angry eyebrows, open toilet, pipes"
+ },
+ {
+  "id": "t0",
+  "ref": "stick1",
+  "prompt": "one single proud Victorian stickman gentleman alone in the middle of an empty street, a grey top hat, red waistcoat and black coat with a plain round white head, dot eyes and a small smiling mouth, giving a big thumbs up with one hand, the other hand on his hip, green stink clouds drifting around his feet, an empty 1850s London street with brick houses, nobody else",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars, pedestrians, bystanders, people in background, crowd"
+ },
+ {
+  "id": "c7",
+  "ref": "stick1",
+  "prompt": "two Victorian stickman Londoners laughing out loud at an open newspaper, one stickman in a grey flat cap and green waistcoat, one stickman in a brown bowler hat and blue coat, each with a plain round white head, dot eyes and a small mouth, nobody else, an empty cobbled 1850s London street with plain brick houses and gas lamps, no shops",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars, pedestrians, bystanders, people in background, shop sign, letters"
+ }
+]
