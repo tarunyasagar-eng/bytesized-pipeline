@@ -1,0 +1,32 @@
+{
+ "title": "These Workers Drank Beer and Dodged Cholera",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "These workers drank beer, and dodged cholera.",
+   "pause": 1.03
+  },
+  {
+   "text": "It's eighteen fifty-four. In one small part of London, hundreds of people die in a few weeks. Doctors blame bad air."
+  },
+  {
+   "text": "But one doctor, John Snow, isn't buying it. He knocks on doors, and marks every death on a map."
+  },
+  {
+   "text": "The marks crowd around one water pump, on Broad Street."
+  },
+  {
+   "text": "But right next to that pump is a brewery. More than seventy men work there. And almost none of them get sick."
+  },
+  {
+   "text": "Why? They get free beer. And the brewery has its own well, so nobody needs the pump."
+  },
+  {
+   "text": "That was the clue. It was never the air. It was the water.",
+   "pause": 1.54
+  },
+  {
+   "text": "So Snow got the pump's handle taken off. No handle, no water."
+  }
+ ]
+}

@@ -28,7 +28,7 @@ def head_boxes(path):
     from qc_frames import heads
     img = cv2.imread(path); H, W = img.shape[:2]; boxes = []
     for h in heads(img, max_frac=0.35, min_fill=0.6):      # big close-up heads and heads partly behind a hand count here
-        if h["r"] < _MIN_R * H: continue
+        if h["r"] < _MIN_R * H or h["w"] > 0.7 * W: continue   # tiny extras, or a pale sky seen as one huge head
         boxes.append((h["x"] - SIDE * h["w"], h["y"] - HAT * h["h"], h["x"] + h["w"] * (1 + SIDE), h["y"] + h["h"] * (1 + BELOW)))
     # Byte: his orange cap sits on his head and breaks its round outline, so find the cap and keep the head under it
     hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
@@ -43,16 +43,28 @@ def head_boxes(path):
     json.dump(_C[cp], open(cp, "w"))
     return boxes
 
-def keep_box(path):
-    """The union of all head + hat boxes, clipped to the picture. A project can also name objects that must stay whole
-    (a sun, a raised trophy) in <scene_dir>/../keep.json: {"p1_a.png": [x0, y0, x1, y1]} as fractions of the picture."""
-    bs = list(head_boxes(path)); f = os.path.join(os.path.dirname(path), "..", "keep.json")
-    if os.path.exists(f):
-        k = json.load(open(f)).get(os.path.basename(path))
-        if k: w, h = _size(path); bs.append((k[0] * w, k[1] * h, k[2] * w, k[3] * h))
+def source_keep(src, name):
+    """What must stay whole in the source picture when it is shown as `name` (itself or one of its "~close" crops): all head + hat
+    boxes, clipped to the picture. A project can set the area by hand in <scene_dir>/../keep.json, which replaces the detection:
+    {"p1_a.png": [x0, y0, x1, y1], "s4_a~close.png": [...]}, always as fractions of the SOURCE picture."""
+    W, H = _size(src); f = os.path.join(os.path.dirname(src), "..", "keep.json")
+    k = json.load(open(f)).get(name) if os.path.exists(f) else None
+    if k: return (k[0] * W, k[1] * H, k[2] * W, k[3] * H)
+    bs = head_boxes(src)
     if not bs: return None
-    W, H = _size(path)
     return (max(0, min(b[0] for b in bs)), max(0, min(b[1] for b in bs)), min(W, max(b[2] for b in bs)), min(H, max(b[3] for b in bs)))
+
+def keep_box(path):
+    """What the camera must keep whole in this picture, in its own pixels. For a crop: the source's area, seen through the crop."""
+    d, name = os.path.split(path)
+    if "~" not in name: return source_keep(path, name)
+    from zoomcrop import crop_box
+    src = os.path.join(d, name.split("~", 1)[0] + ".png")
+    if not os.path.exists(src): return source_keep(path, name)
+    k = source_keep(src, name)
+    if k is None: return None
+    x0, y0, x1, y1 = crop_box(src, name); W, H = _size(path); sx, sy = W / (x1 - x0), H / (y1 - y0)
+    return (max(0, (k[0] - x0) * sx), max(0, (k[1] - y0) * sy), min(W, (k[2] - x0) * sx), min(H, (k[3] - y0) * sy))
 
 def edge_cut(path, gap=0.3):
     """A head already touches the picture's edge, or sits so close to the top that a hat is cut: the model framed it
@@ -76,7 +88,7 @@ def fit_box(box, keep, W, H):
     lo, hi = keep[3] - ch / 2, keep[1] + ch / 2
     cy = min(max(cy, lo), hi) if lo <= hi else (keep[1] + keep[3]) / 2
     cx = min(max(cx, cw / 2), W - cw / 2); cy = min(max(cy, ch / 2), H - ch / 2)
-    return (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
+    return (max(0.0, cx - cw / 2), max(0.0, cy - ch / 2), min(float(W), cx + cw / 2), min(float(H), cy + ch / 2))
 
 def inside(keep, box, tol=1.0):
     return keep is None or (keep[0] >= box[0] - tol and keep[1] >= box[1] - tol and keep[2] <= box[2] + tol and keep[3] <= box[3] + tol)

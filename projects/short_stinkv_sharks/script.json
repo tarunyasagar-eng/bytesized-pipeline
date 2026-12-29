@@ -1,0 +1,32 @@
+{
+ "title": "There Are Sharks in London's River",
+ "voice": "en-US-BrianNeural",
+ "segments": [
+  {
+   "text": "There are sharks living in London's river.",
+   "pause": 1.03
+  },
+  {
+   "text": "Relax. They're small, and they stay out where the river meets the sea."
+  },
+  {
+   "text": "But here's the crazy part. In the nineteen fifties, scientists said big parts of this river were dead."
+  },
+  {
+   "text": "Years of sewage had choked it."
+  },
+  {
+   "text": "So London went to work. Better treatment works. Cleaner water. Year after year."
+  },
+  {
+   "text": "And slowly, life came home. Seals, lying on the mud. Even seahorses.",
+   "pause": 1.54
+  },
+  {
+   "text": "Then, in twenty twenty-five, the city finished a giant super sewer, deep under the river, to keep it that way."
+  },
+  {
+   "text": "From dead... to sharks. Not bad for a river that used to be a toilet."
+  }
+ ]
+}
