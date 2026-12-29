@@ -31,7 +31,8 @@ ORD = {1: "first", 2: "second", 3: "third", 5: "fifth", 8: "eighth", 9: "ninth",
 def _ordinal(n):
     if n in ORD: return [ORD[n]]
     if n > 20 and n % 10: return [TENS[n // 10]] + _ordinal(n % 10)
-    return [_cardinal(n)[0] + "th"]
+    w = _cardinal(n)[0]
+    return [w[:-1] + "ieth" if w.endswith("y") else w + "th"]
 def _hundreds(n):
     """1295 -> "twelve hundred ninety five" (prices and counts said in hundreds)"""
     return _cardinal(n // 100) + ["hundred"] + (_cardinal(n % 100) if n % 100 else [])
@@ -46,8 +47,8 @@ def _expand(tokens):
             if 1100 <= n <= 9999 and n % 1000 >= 100: alts.add(tuple(_hundreds(n)))
         elif re.fullmatch(r"\d+s", t):   # "1850s" -> "eighteen fifties"
             n = int(t[:-1]); y = _year(n); alts = {tuple(y[:-1] + [y[-1][:-1] + "ies" if y[-1].endswith("y") else y[-1] + "s"])}
-        elif re.fullmatch(r"\d+(st|nd|rd|th)", t):
-            alts = {(t,)}
+        elif re.fullmatch(r"\d+(st|nd|rd|th)", t):   # Whisper's "15th" = "fifteenth"
+            alts = {(t,), tuple(_ordinal(int(t[:-2])))}
         else:
             alts = {(t,)}
         outs = [o + list(a) for o in outs for a in alts][:64]
@@ -55,12 +56,14 @@ def _expand(tokens):
 UNITS = {"cm": "centimetres", "km": "kilometres", "mm": "millimetres"}
 SPELLING = {"centimeters": "centimetres", "kilometers": "kilometres", "millimeters": "millimetres", "meters": "metres",
             # same sound, different spelling (UK/US) or a proper noun Whisper spells by ear
-            "story": "storey", "gray": "grey", "neighbors": "neighbours", "neighbor": "neighbour", "tons": "tonnes", "ton": "tonne", "siwa": "sihwa", "shiwa": "sihwa"}
+            "story": "storey", "gray": "grey", "neighbors": "neighbours", "neighbor": "neighbour", "tons": "tonnes", "ton": "tonne",
+            "mustache": "moustache", "mustaches": "moustaches", "fertilizer": "fertiliser", "center": "centre", "centers": "centres", "siwa": "sihwa", "shiwa": "sihwa"}
 # True homophones (identical pronunciation) that speech-to-text picks between by guessing the meaning.
 HOMOPHONE = {"breaking": "braking", "break": "brake", "breaks": "brakes"}
 # Whisper spells uncommon names by sound; these are the same spoken word. Only names go here, never ordinary words.
 SOUNDALIKE = {"appert": {"apert", "upper", "apper"}, "bryan": {"brian"}, "beechey": {"beachy", "beechy", "beachey"},
-              "yeates": {"yates", "yeats"}, "durand": {"durant", "duran"}, "donkin": {"dunkin", "donkey"}, "lyman": {"leiman", "lymon"}}
+              "yeates": {"yates", "yeats"}, "durand": {"durant", "duran"}, "donkin": {"dunkin", "donkey"}, "lyman": {"leiman", "lymon"},
+              "abbey": {"abby"}}
 def _canon(ws):
     """number phrasing that sounds alike: "a hundred" = "one hundred", "hundred and forty" = "hundred forty"; names by SOUNDALIKE"""
     out = []
