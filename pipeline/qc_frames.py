@@ -85,9 +85,12 @@ if __name__ == "__main__":
     if a.json: json.dump(rep, open(a.json, "w"), indent=0)
     if a.sheets:
         os.makedirs(a.sheets, exist_ok=True)
-        for k in range(0, len(fs), 4):
-            tiles = [cv2.resize(cv2.imread(os.path.join(a.dir, f)), (768, 432)) for f in fs[k:k + 4]]
-            for t, f in zip(tiles, fs[k:k + 4]):
+        h0, w0 = cv2.imread(os.path.join(a.dir, fs[0])).shape[:2]
+        tall = h0 > w0                                     # vertical pictures: 3 side by side, never squashed
+        n, size = (3, (576, 1024)) if tall else (4, (768, 432))
+        for k in range(0, len(fs), n):
+            tiles = [cv2.resize(cv2.imread(os.path.join(a.dir, f)), size) for f in fs[k:k + n]]
+            for t, f in zip(tiles, fs[k:k + n]):
                 cv2.putText(t, f[:12] + " " + " ".join(rep[f]["flags"]), (8, 28), cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 0, 255), 2)
-            while len(tiles) < 4: tiles.append(np.zeros_like(tiles[0]))
-            cv2.imwrite(os.path.join(a.sheets, f"review_{k // 4:03d}.jpg"), np.vstack([np.hstack(tiles[:2]), np.hstack(tiles[2:])]), [cv2.IMWRITE_JPEG_QUALITY, 88])
+            while len(tiles) < n: tiles.append(np.zeros_like(tiles[0]))
+            cv2.imwrite(os.path.join(a.sheets, f"review_{k // n:03d}.jpg"), np.hstack(tiles) if tall else np.vstack([np.hstack(tiles[:2]), np.hstack(tiles[2:])]), [cv2.IMWRITE_JPEG_QUALITY, 88])

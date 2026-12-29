@@ -1,0 +1,44 @@
+[
+ {
+  "id": "b0",
+  "ref": "stick1",
+  "prompt": "two happy stickman brewery workers standing side by side facing the viewer, each holding up one big wooden mug of foamy beer in one hand with the other arm hanging down, one stickman in a brown leather apron over a white long-sleeved shirt and a flat cap, one stickman in a green apron over a blue long-sleeved shirt with a brown moustache, each with exactly two arms, a plain round white head, dot eyes and a small mouth, big oak barrels stacked behind them in a Victorian brewery",
+  "neg_add": "text, letters, writing, numbers, extra arms, three arms, four arms, second pair of arms"
+ },
+ {
+  "id": "b5",
+  "ref": "snow",
+  "prompt": "John Snow, a bareheaded stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair and no hat, a black coat over a white shirt with a dark blue cravat, and black shoes staring suspiciously at a tall old black iron water pump with a curved handle on the pavement, one finger pointing at the pump, a narrow 1850s London street",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars, hat, top hat, bowler hat, second person"
+ },
+ {
+  "id": "b6",
+  "ref": "snow",
+  "prompt": "John Snow, a bareheaded stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair and no hat, a black coat over a white shirt with a dark blue cravat, and black shoes on the left holding a small notebook, talking to a big round bald stickman brewer on the right with a bushy ginger moustache, a white shirt, a brown leather apron and a red neckerchief, a plain round white head, dot eyes and a small mouth, the brewer pointing at a round stone well, big oak barrels in a Victorian brewery yard",
+  "neg_add": "text, letters, writing, numbers, identical characters, hat, top hat, spiral notebook, twins"
+ },
+ {
+  "id": "b7",
+  "ref": "snow",
+  "prompt": "John Snow, a bareheaded stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair and no hat, a black coat over a white shirt with a dark blue cravat, and black shoes holding up a drinking glass of cloudy brown water to the light of a window and looking at it, small black dot eyes, raised eyebrows, mouth open in surprise, a Victorian room with bottles on shelves",
+  "neg_add": "text, letters, writing, numbers, big round eyes, white eyeballs, eye outlines, steam, smoke, hat"
+ },
+ {
+  "id": "b8",
+  "ref": "snow",
+  "prompt": "John Snow, a bareheaded stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair and no hat, a black coat over a white shirt with a dark blue cravat, and black shoes proudly holding a short curved black iron lever up in the air like a trophy with one hand, happy smile, the other hand on his hip, a narrow 1850s London street with tall brick houses and gas lamps",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars, long pole, stick, spear, hat, water pump"
+ },
+ {
+  "id": "c5",
+  "ref": "faraday",
+  "prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes with both hands on his cheeks and his mouth wide open in shock, standing in a small dry wooden rowing boat floating on empty murky brown water, the whole boat visible from the side, on the murky brown River Thames in 1850s London, old brick warehouses and smoking chimneys along the banks",
+  "neg_add": "blue water, clear water, modern buildings, skyscrapers, cars, water inside the boat, flooded boat, sinking boat"
+ },
+ {
+  "id": "s6",
+  "ref": "blank",
+  "prompt": "three fat grey seals lying lazily on a wide brown mud bank beside a wide calm river, one seal looking at the viewer, a low flat green English shore with a few small brick houses and a church steeple far in the background, big sky, warm sunlight",
+  "neg_add": "text, letters, writing, numbers, skyscrapers, tall buildings, modern skyline, towers"
+ }
+]
