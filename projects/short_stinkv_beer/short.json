@@ -1,0 +1,81 @@
+{
+ "title": "These Workers Drank Beer and Dodged Cholera",
+ "full": true,
+ "src": "../stink_shorts/scenes_qwen",
+ "hook": [
+  "BEER BEAT",
+  "CHOLERA?!"
+ ],
+ "segments": [
+  {
+   "text": "These workers drank beer, and dodged cholera.",
+   "imgs": [
+    "b0_a.png"
+   ]
+  },
+  {
+   "text": "It's eighteen fifty-four. In one small part of London, hundreds of people die in a few weeks. Doctors blame bad air.",
+   "imgs": [
+    "b1_a.png",
+    "b1_a~close.png"
+   ]
+  },
+  {
+   "text": "But one doctor, John Snow, isn't buying it. He knocks on doors, and marks every death on a map.",
+   "imgs": [
+    "b3_a.png",
+    "b4_a.png"
+   ]
+  },
+  {
+   "text": "The marks crowd around one water pump, on Broad Street.",
+   "imgs": [
+    "b5_a.png"
+   ]
+  },
+  {
+   "text": "But right next to that pump is a brewery. More than seventy men work there. And almost none of them get sick.",
+   "imgs": [
+    "b0_a~close.png",
+    "b6_a.png"
+   ]
+  },
+  {
+   "text": "Why? They get free beer. And the brewery has its own well, so nobody needs the pump.",
+   "imgs": [
+    "b6_a~close.png",
+    "b0_a.png"
+   ]
+  },
+  {
+   "text": "That was the clue. It was never the air. It was the water.",
+   "imgs": [
+    "b7_a.png"
+   ]
+  },
+  {
+   "text": "So Snow got the pump's handle taken off. No handle, no water.",
+   "imgs": [
+    "b8_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 6,
+   "sfx": "voice/wow_m",
+   "rot": 6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+[
+ {
+  "id": "p0",
+  "ref": "stick1",
+  "prompt": "two horrified stickman politicians holding white handkerchiefs over their noses, a stickman politician in a black top hat and black frock coat with a plain round white head, dot eyes and a small mouth, and a bald stickman politician in a brown suit with a plain round white head, dot eyes and a small mouth, green stink clouds floating in, in a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "p1",
+  "ref": "blank",
+  "prompt": "a blazing hot sun over a murky brown sludgy river, cracked mud banks with rubbish and flies, green stink clouds, a gothic stone parliament building with tall towers right at the water's edge in 1858 London",
+  "neg_add": "blue water, clear water, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "p2",
+  "ref": "stick1",
+  "prompt": "a stickman politician in a black top hat and black frock coat with a plain round white head, dot eyes and a small mouth hurrying down a long gothic stone corridor with a white handkerchief pressed on his nose, eyes squeezed small, green smoke following behind him",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "p3",
+  "ref": "stick1",
+  "prompt": "a stickman servant in a black waistcoat and white shirt with a plain round white head, dot eyes and a small mouth standing on a wooden ladder, hanging a huge dripping wet dark red curtain over a tall gothic window, a wooden bucket below, puddles on the floor",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "p5",
+  "ref": "disraeli",
+  "prompt": "Benjamin Disraeli, a stickman man with dot eyes and a small mouth, a plain round white head, one black curl of hair on his forehead, a small black pointed goatee, a dark purple waistcoat under a black frock coat, and black shoes running away through a big wooden doorway towards the viewer, loose papers flying from one hand, a white handkerchief pressed on his nose with the other hand, panicked eyes, green stink cloud behind him, dark panelled Victorian corridor",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "p6",
+  "ref": "stick1",
+  "prompt": "a stickman politician in a black top hat and black frock coat with a plain round white head, dot eyes and a small mouth sitting on a bulging suitcase to squash it shut, clothes and papers sticking out, worried face, in a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "p8",
+  "ref": "disraeli",
+  "prompt": "Benjamin Disraeli, a stickman man with dot eyes and a small mouth, a plain round white head, one black curl of hair on his forehead, a small black pointed goatee, a dark purple waistcoat under a black frock coat, and black shoes standing tall and holding a rolled-up paper scroll with a red ribbon high in the air, proud face, sunlight beams, in a grand Victorian debating chamber with green leather benches, dark carved wood panelling and tall gothic windows",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "k0",
+  "ref": "bazalgette",
+  "prompt": "Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots holding up a glowing lantern with one hand and twirling the end of his moustache with the other, standing in front of the round dark entrance of a huge red brick tunnel",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "k2",
+  "ref": "bazalgette",
+  "prompt": "Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots unrolling an enormously long paper plan that rolls off a wooden desk and across the floor towards the viewer, excited face, a Victorian office with shelves of paper rolls",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "k3",
+  "ref": "bazalgette",
+  "prompt": "Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots walking through a gigantic round red brick sewer tunnel holding a lantern, tiny compared to the tunnel, light glowing on the bricks, a shallow stream on the floor",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "k4",
+  "ref": "stick1",
+  "prompt": "a stickman engineer in a grey flat cap, white shirt and brown braces with a plain round white head, dot eyes and a small mouth pulling a big lever in front of a gigantic black and brass steam engine with a huge flywheel, white steam, a tall decorated Victorian pumping hall",
+  "neg_add": "text, letters, writing, numbers, train, locomotive"
+ },
+ {
+  "id": "k5",
+  "ref": "stick1",
+  "prompt": "two stickman bricklayers building the curved wall of a big brick tunnel, one stickman in a brown flat cap and blue shirt holding a trowel, one stickman in a red neckerchief and grey waistcoat carrying a stack of red bricks, each with a plain round white head, dot eyes and a small mouth, lanterns and wooden scaffolding",
+  "neg_add": "text, letters, writing, numbers, identical characters"
+ },
+ {
+  "id": "k6",
+  "ref": "bazalgette",
+  "prompt": "Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots standing proudly with hands on hips on top of an enormous mountain of red bricks, a sunny Victorian building site in London with scaffolding and brick houses behind",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "k7",
+  "ref": "byte1",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) strolling happily with hands in his hoodie pocket along a modern riverside path beside the River Thames in London, trees, lamp posts and modern glass buildings",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "k8",
+  "ref": "byte1",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) standing in a modern bathroom beside a white toilet, one hand on the flush button, looking down at the toilet with an amazed open mouth",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "t0",
+  "ref": "stick1",
+  "prompt": "a proud Victorian stickman gentleman in a grey top hat, red waistcoat and black coat with a plain round white head, dot eyes and a small mouth, pinching his nose with one hand and giving a big thumbs up with the other, green stink clouds around him, an 1850s London street",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "t1",
+  "ref": "stick1",
+  "prompt": "a terrified Victorian stickman woman in a blue bonnet and long purple dress with a plain round white head, dot eyes and a small mouth, running towards the viewer away from a giant rolling green stink cloud, a narrow cobbled 1850s London street",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "t3",
+  "ref": "stick1",
+  "prompt": "an embarrassed Victorian stickman doctor in a black top hat, black coat and round glasses with a plain round white head, dot eyes and a small mouth, shrugging with both hands up, a sweat drop on his forehead, a Victorian study with books and medicine bottles",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "t4",
+  "ref": "blank",
+  "prompt": "a big brass magnifying glass held over a glass of murky brown water on a wooden table, inside the magnifying glass many small green bean-shaped cartoon germs with little tails",
+  "neg_add": "text, letters, writing, numbers, faces on germs"
+ },
+ {
+  "id": "t5",
+  "ref": "stick1",
+  "prompt": "a Victorian stickman boy in a grey flat cap and brown jacket with a plain round white head, dot eyes and a small mouth, lifting a glass of murky brown water and looking at it doubtfully, beside an old black iron water pump on an 1850s London street",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "t6",
+  "ref": "stick1",
+  "prompt": "a delighted Victorian stickman woman in a yellow bonnet and green dress with a plain round white head, dot eyes and a small mouth, holding up a sparkling glass of perfectly clear water, a bright Victorian kitchen with a brass tap",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "t8",
+  "ref": "bazalgette",
+  "prompt": "Joseph Bazalgette, a stickman man with dot eyes and a small mouth, a plain round white head, a huge bushy black moustache and big black side-whiskers, a tall black top hat, a long dark green frock coat over a grey waistcoat, a white shirt with a black cravat, and black boots scratching his head with one hand with a surprised crooked smile, standing in a big red brick tunnel with a lantern on the floor",
+  "neg_add": "text, letters, writing, numbers"
+ }
+]

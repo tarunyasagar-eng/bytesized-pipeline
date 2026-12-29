@@ -1,0 +1,81 @@
+{
+ "title": "A Smell Made Parliament Panic",
+ "full": true,
+ "src": "../stink_shorts/scenes_qwen",
+ "hook": [
+  "TOO SMELLY",
+  "TO WORK?!"
+ ],
+ "segments": [
+  {
+   "text": "One smell made the whole Parliament panic.",
+   "imgs": [
+    "p0_a.png"
+   ]
+  },
+  {
+   "text": "It's the summer of eighteen fifty-eight. London's river is full of sewage, and the heat is cooking it.",
+   "imgs": [
+    "p1_a.png",
+    "p1_a~close.png"
+   ]
+  },
+  {
+   "text": "And Parliament sits right on the bank.",
+   "imgs": [
+    "p2_a.png"
+   ]
+  },
+  {
+   "text": "They soak the curtains in chemicals to block the stink. It doesn't work.",
+   "imgs": [
+    "p3_a.png",
+    "p0_a~close.png"
+   ]
+  },
+  {
+   "text": "Benjamin Disraeli is seen rushing out of a meeting, papers in one hand, and a handkerchief on his nose.",
+   "imgs": [
+    "p5_a.png",
+    "p5_a~close.png"
+   ]
+  },
+  {
+   "text": "Some of them even talk about moving out of London.",
+   "imgs": [
+    "p6_a.png"
+   ]
+  },
+  {
+   "text": "For years they'd argued about who should pay to clean the river. Now it was in their own noses.",
+   "imgs": [
+    "p2_a~close.png",
+    "p0_a.png"
+   ]
+  },
+  {
+   "text": "So they passed a law to fix it. In just eighteen days.",
+   "imgs": [
+    "p8_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 0,
+   "sfx": "voice/omg_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 5,
+   "sfx": "voice/what_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

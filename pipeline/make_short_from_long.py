@@ -57,6 +57,11 @@ E0 = {"layout": "panel", "panel_y": 520, "scene_dir": S["src"], "output": "final
                         **({"at": round(seg_t[o["seg"]] + o.get("off", 0.3), 2)} if "seg" in o else {}),
                         **({"until": round(seg_t[o["seg"]] + o.get("off", 0.3) + o["dur"], 2)} if "dur" in o else {}))
                    for o in S.get("overlays", []) if o.get("type") != "react"] + reacts}
+if S.get("full"):   # full-screen vertical art (market review 2026-12-29: breakout Shorts fill the screen; no blurred bars, no title strip)
+    for k in ("layout", "panel_y", "top_title"): E0.pop(k)
+    E0["caption_style"].update(y=1400, size=112, max_w=900)      # above the Shorts buttons and channel name
+    for o in E0["overlays"]:
+        if o["type"] == "react": o.setdefault("y", 1130)
 json.dump(E0, open(P("edit.json"), "w"), indent=1)
 subprocess.run([py, os.path.join(here, "music_explainer.py"), P("music.wav"), "--seconds", str(round(Wd["total"] + 3, 1)), "--style", "groove"], check=True)
 print(len(shots), "shots, avg", round(seg_t[-1] / len(shots), 2), "s, length", round(Wd["total"], 1), "s")

@@ -1,0 +1,77 @@
+{
+ "title": "He Tested a River With Paper Cards",
+ "full": true,
+ "src": "../stink_shorts/scenes_qwen",
+ "hook": [
+  "CARDS VANISHED",
+  "IN SECONDS?!"
+ ],
+ "segments": [
+  {
+   "text": "This scientist tested a river with paper cards.",
+   "imgs": [
+    "c0_a.png"
+   ]
+  },
+  {
+   "text": "In eighteen fifty-five, Michael Faraday took a boat down the Thames. The water was brown, and it stank.",
+   "imgs": [
+    "c1_a.png",
+    "c1_a~close.png"
+   ]
+  },
+  {
+   "text": "So he tore up some white cards, wet them so they'd sink, and dropped them in at every pier.",
+   "imgs": [
+    "c2_a.png",
+    "c0_a.png"
+   ]
+  },
+  {
+   "text": "Bright white cards. In bright sunshine. And before they sank a single inch... they were gone.",
+   "imgs": [
+    "c4_a.png",
+    "c5_a.png"
+   ]
+  },
+  {
+   "text": "Faraday wrote to a newspaper with a warning. Ignore this, he said, and don't be surprised when a hot summer makes you sorry.",
+   "imgs": [
+    "c6_a.png",
+    "c6_a~close.png"
+   ]
+  },
+  {
+   "text": "People laughed. A magazine even drew a cartoon of him. And nobody cleaned the river.",
+   "imgs": [
+    "c7_a.png",
+    "c7_a~close.png"
+   ]
+  },
+  {
+   "text": "Three years later, the hot summer came. And London stank so badly that they called it the Great Stink.",
+   "imgs": [
+    "c8_a.png",
+    "c5_a~close.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 3,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

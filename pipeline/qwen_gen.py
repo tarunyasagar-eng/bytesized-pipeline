@@ -61,6 +61,7 @@ def main():
     ap.add_argument("--attach", action="store_true", help="don't push; just poll and download an existing run")
     ap.add_argument("--detail", action="store_true", help="richly detailed backgrounds instead of simple scenery")
     ap.add_argument("--dry", action="store_true", help="print the final prompts and exit")
+    ap.add_argument("--vertical", action="store_true", help="576x1024 full-screen pictures for Shorts (owner's market review, 2026-12-29)")
     ap.add_argument("--pose", action="store_true", help="pose-library mode: 768x768 cut-out character on plain white")
     a = ap.parse_args()
     shots = json.load(open(a.shots))
@@ -115,6 +116,12 @@ def main():
     for sh in shots:   # repair batches: a per-shot "neg_add" appends to whatever negative the rules above chose
         if sh.get("neg_add"):
             sh["negative"] = sh.get("negative", NEG) + ", " + sh.pop("neg_add")
+    if a.vertical:
+        for sh in shots:
+            sh["style"] = sh.get("style", STYLE).replace("Frame it like a wide film shot: every character is fully inside the picture with clear empty space above the head and hat",
+                "Tall vertical phone-screen picture: the characters are large, in the middle of the picture and fully inside it, acting out the moment, with scenery and clear empty space above the head and hat")
+            sh["prompt"] += ". Tall vertical composition that fills the whole picture from top to bottom"
+            sh["negative"] = sh.get("negative", NEG) + ", landscape format, black bars, borders, split panels, comic panels, picture in picture"
     if a.dry:
         for sh in shots: print(sh["id"], "|", sh["prompt"], "| NEG+" if sh.get("negative") else "", "| EMPTY" if sh.get("style") else "")
         return
@@ -122,6 +129,7 @@ def main():
                lightning=not a.no_lightning, gguf_repo="QuantStack/Qwen-Image-Edit-2509-GGUF", gguf_quant=a.quant, debug_nan=a.debug_nan)
     if a.pose:
         cfg.update(style=POSE_STYLE, negative=NEG + ", background, scenery, room, landscape, floor, cropped body", height=768, width=768)
+    if a.vertical: cfg.update(height=1024, width=576)
     work = f"/tmp/kaggle_push_{a.slug}"
     shutil.rmtree(work, ignore_errors=True); os.makedirs(work)
     src = open(os.path.join(ROOT, "kaggle", "qwen_edit_template.py")).read()

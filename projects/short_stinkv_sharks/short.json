@@ -1,0 +1,82 @@
+{
+ "title": "There Are Sharks in London's River",
+ "full": true,
+ "src": "../stink_shorts/scenes_qwen",
+ "hook": [
+  "SHARKS",
+  "IN LONDON?!"
+ ],
+ "segments": [
+  {
+   "text": "There are sharks living in London's river.",
+   "imgs": [
+    "s0_a.png"
+   ]
+  },
+  {
+   "text": "Relax. They're small, and they stay out where the river meets the sea.",
+   "imgs": [
+    "s1_a.png"
+   ]
+  },
+  {
+   "text": "But here's the crazy part. In the nineteen fifties, scientists said big parts of this river were dead.",
+   "imgs": [
+    "s2_a.png",
+    "s3_a.png"
+   ]
+  },
+  {
+   "text": "Years of sewage had choked it.",
+   "imgs": [
+    "s2_a~close.png"
+   ]
+  },
+  {
+   "text": "So London went to work. Better treatment works. Cleaner water. Year after year.",
+   "imgs": [
+    "s4_a.png",
+    "s4_a~close.png"
+   ]
+  },
+  {
+   "text": "And slowly, life came home. Seals, lying on the mud. Even seahorses.",
+   "imgs": [
+    "s6_a.png",
+    "s7_a.png"
+   ]
+  },
+  {
+   "text": "Then, in twenty twenty-five, the city finished a giant super sewer, deep under the river, to keep it that way.",
+   "imgs": [
+    "s9_a.png",
+    "s9_a~close.png"
+   ]
+  },
+  {
+   "text": "From dead... to sharks. Not bad for a river that used to be a toilet.",
+   "imgs": [
+    "s0_a~close.png",
+    "s0_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 5,
+   "sfx": "voice/wow_m",
+   "rot": 6,
+   "color": "#2a9d8f"
+  }
+ ]
+}

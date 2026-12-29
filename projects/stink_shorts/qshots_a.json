@@ -1,0 +1,146 @@
+[
+ {
+  "id": "c0",
+  "ref": "faraday",
+  "prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes leaning over the side of a small wooden boat with one arm stretched out, dropping a small white card into the water, curious face, on the murky brown River Thames in 1850s London, old brick warehouses and smoking chimneys along the banks",
+  "neg_add": "blue water, clear water, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "c1",
+  "ref": "faraday",
+  "prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes standing on a small wooden steamboat holding his nose with one hand, disgusted face, green stink lines rising from the water, on the murky brown River Thames in 1850s London, old brick warehouses and smoking chimneys along the banks",
+  "neg_add": "blue water, clear water, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "c2",
+  "ref": "faraday",
+  "prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes tearing a plain white card in half with both hands, little pieces of white card flying around him, determined face, on a wooden boat on the murky brown River Thames in 1850s London, old brick warehouses and smoking chimneys along the banks",
+  "neg_add": "blue water, clear water, modern buildings, skyscrapers, cars, text, letters, writing, numbers"
+ },
+ {
+  "id": "c4",
+  "ref": "blank",
+  "prompt": "looking down at thick murky brown river water, one small plain white card sinking and fading out of sight just under the surface, ripples, bright sunlight, the wooden side of a boat at the edge",
+  "neg_add": "blue water, clear water, text, letters, writing, numbers"
+ },
+ {
+  "id": "c5",
+  "ref": "faraday",
+  "prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes with both hands on his cheeks and his mouth wide open in shock, looking down at empty murky brown water, on a wooden boat on the murky brown River Thames in 1850s London, old brick warehouses and smoking chimneys along the banks",
+  "neg_add": "blue water, clear water, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "c6",
+  "ref": "faraday",
+  "prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes writing a letter at a wooden desk with a quill pen, angry eyebrows, a candle and stacks of paper with wavy lines, a dark Victorian study",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "c7",
+  "ref": "stick1",
+  "prompt": "two Victorian stickman Londoners laughing out loud at an open newspaper, one stickman in a grey flat cap and green waistcoat, one stickman in a brown bowler hat and blue coat, each with a plain round white head, dot eyes and a small mouth, a cobbled 1850s London street",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "c8",
+  "ref": "blank",
+  "prompt": "a huge blazing yellow sun over a drying murky brown river in 1858 London, cracked mud and rubbish on the banks, thick green stink clouds rising up past a gothic stone parliament building with a tall clock tower",
+  "neg_add": "blue water, clear water, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "b0",
+  "ref": "stick1",
+  "prompt": "two happy stickman brewery workers clinking big wooden mugs of foamy beer, one stickman in a brown leather apron and flat cap, one stickman in a green apron with a brown moustache, each with a plain round white head, dot eyes and a small mouth, big oak barrels stacked behind them in a Victorian brewery",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "b1",
+  "ref": "stick1",
+  "prompt": "a sick stickman lying in a bed under a grey blanket with a cold cloth on his forehead, and a worried stickman woman in a blue bonnet and grey dress holding his hand, each with a plain round white head, dot eyes and a small mouth, a small dim Victorian bedroom with a candle",
+  "neg_add": "blood"
+ },
+ {
+  "id": "b3",
+  "ref": "snow",
+  "prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes knocking on a wooden front door with one hand and holding a small notebook in the other, serious face, a narrow 1850s London street with tall brick houses and gas lamps",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "b4",
+  "ref": "snow",
+  "prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes leaning over a big paper street map on a table, drawing small black marks on it with a pencil, eyebrows raised, an oil lamp glowing, a dark Victorian study",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "b5",
+  "ref": "snow",
+  "prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes staring suspiciously at a tall old black iron water pump with a long curved handle on the pavement, one finger pointing at the pump, a narrow 1850s London street",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "b6",
+  "ref": "snow",
+  "prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes on the left holding a notebook, talking to a round stickman brewer on the right in a white shirt, brown leather apron and red neckerchief with a plain round white head, dot eyes and a small mouth, big oak barrels and a stone well in a Victorian brewery yard",
+  "neg_add": "text, letters, writing, numbers, identical characters"
+ },
+ {
+  "id": "b7",
+  "ref": "snow",
+  "prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes holding up a glass of cloudy water to the light of a window and staring at it with wide eyes and an open mouth, a Victorian room with bottles on shelves",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "b8",
+  "ref": "snow",
+  "prompt": "John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes proudly holding a long black iron pump handle up in the air like a trophy with one hand, standing beside an old black iron water pump, a narrow 1850s London street",
+  "neg_add": "text, letters, writing, numbers, modern buildings, skyscrapers, cars"
+ },
+ {
+  "id": "s0",
+  "ref": "blank",
+  "prompt": "underwater view of a small slim grey shark swimming towards the viewer through green sunlit river water, bubbles, light rays from the surface above, weeds on the sandy bottom",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "s1",
+  "ref": "blank",
+  "prompt": "a small grey shark fin and back at the surface of a wide calm river mouth opening to the sea, small sailing boats and a flat shore far away, big sky",
+  "neg_add": "text, letters, writing, numbers, huge shark, open jaws"
+ },
+ {
+  "id": "s2",
+  "ref": "blank",
+  "prompt": "a dead grey polluted river in 1950s London, white foam and floating rubbish, dead fish on the surface, smoking factory chimneys and cranes, dark cloudy sky",
+  "neg_add": "text, letters, writing, numbers, blue water, modern skyscrapers"
+ },
+ {
+  "id": "s3",
+  "ref": "stick1",
+  "prompt": "a sad 1950s stickman scientist in a white lab coat and round glasses with a plain round white head, dot eyes and a small mouth, standing on a wooden pier lifting a completely empty dripping fishing net out of a grey foamy river, factory chimneys behind",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "s4",
+  "ref": "stick1",
+  "prompt": "a cheerful stickman engineer in a yellow hard hat and orange safety vest with a plain round white head, dot eyes and a small mouth, holding up a glass jar of clear water, standing by huge round water treatment tanks, blue sky",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "s6",
+  "ref": "blank",
+  "prompt": "three fat grey seals lying lazily on a sandy mud bank beside a wide river, one seal looking at the viewer, city skyline far in the background, warm sunlight",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "s7",
+  "ref": "blank",
+  "prompt": "underwater close-up of a small golden seahorse holding on to green seagrass with its tail in clear green water, light rays, tiny bubbles",
+  "neg_add": "text, letters, writing, numbers"
+ },
+ {
+  "id": "s9",
+  "ref": "stick1",
+  "prompt": "a tiny stickman engineer in a white hard hat and orange safety vest with a plain round white head, dot eyes and a small mouth, arms raised in joy inside a gigantic clean round concrete tunnel deep underground, bright lights along the walls",
+  "neg_add": "text, letters, writing, numbers"
+ }
+]

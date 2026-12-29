@@ -1,0 +1,82 @@
+{
+ "title": "This Moustache Hid a World Under London",
+ "full": true,
+ "src": "../stink_shorts/scenes_qwen",
+ "hook": [
+  "318 MILLION",
+  "BRICKS?!"
+ ],
+ "segments": [
+  {
+   "text": "This man hid a whole world under London.",
+   "imgs": [
+    "k0_a.png"
+   ]
+  },
+  {
+   "text": "In the eighteen fifties, more than two million people were flushing straight into the river. The city stank.",
+   "imgs": [
+    "p1_a.png",
+    "c8_a.png"
+   ]
+  },
+  {
+   "text": "So Joseph Bazalgette drew a plan so big it sounded ridiculous.",
+   "imgs": [
+    "k2_a.png"
+   ]
+  },
+  {
+   "text": "Giant tunnels, running beside the river, to catch the waste before it got there.",
+   "imgs": [
+    "k3_a.png",
+    "k3_a~close.png"
+   ]
+  },
+  {
+   "text": "Where the land was too flat, huge steam engines would lift it up, so it could keep flowing.",
+   "imgs": [
+    "k4_a.png",
+    "k4_a~close.png"
+   ]
+  },
+  {
+   "text": "Eighty-two miles of giant sewers. And around three hundred and eighteen million bricks.",
+   "imgs": [
+    "k5_a.png",
+    "k6_a.png"
+   ]
+  },
+  {
+   "text": "He even hid some of it inside a brand-new riverbank. Today, people walk right over it.",
+   "imgs": [
+    "k7_a.png"
+   ]
+  },
+  {
+   "text": "And when you flush in London, there's a good chance it still goes through his tunnels.",
+   "imgs": [
+    "k8_a.png",
+    "k0_a~close.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WOWWW!",
+   "after": 0,
+   "sfx": "voice/wow_m2",
+   "rot": -6,
+   "color": "#2a9d8f"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 5,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}

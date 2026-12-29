@@ -1,0 +1,75 @@
+{
+ "title": "This Mistake Saved Thousands of Lives",
+ "full": true,
+ "src": "../stink_shorts/scenes_qwen",
+ "hook": [
+  "RIGHT FIX,",
+  "WRONG REASON?!"
+ ],
+ "segments": [
+  {
+   "text": "This giant mistake saved thousands of lives.",
+   "imgs": [
+    "t0_a.png"
+   ]
+  },
+  {
+   "text": "In Victorian London, people were sure that bad smells could kill you. Breathe one in, and you'd catch cholera.",
+   "imgs": [
+    "t1_a.png",
+    "t1_a~close.png"
+   ]
+  },
+  {
+   "text": "So when the river started to stink, they were terrified. They built giant tunnels to carry the smell away.",
+   "imgs": [
+    "p1_a~close.png",
+    "k5_a.png"
+   ]
+  },
+  {
+   "text": "One problem. They were wrong.",
+   "imgs": [
+    "t3_a.png"
+   ]
+  },
+  {
+   "text": "Cholera is a germ. It gets in through your mouth, usually in dirty water. A smell can't give it to you.",
+   "imgs": [
+    "t4_a.png",
+    "t5_a.png"
+   ]
+  },
+  {
+   "text": "But look at what those tunnels really did. They carried the waste away from the drinking water.",
+   "imgs": [
+    "k3_a.png",
+    "t6_a.png"
+   ]
+  },
+  {
+   "text": "They aimed at the smell... and hit the real killer, by accident.",
+   "imgs": [
+    "t8_a.png"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "react",
+   "text": "WHAT?!",
+   "after": 0,
+   "sfx": "voice/what_m",
+   "rot": -6,
+   "color": "#e63946"
+  },
+  {
+   "type": "react",
+   "text": "OMGG!",
+   "after": 3,
+   "sfx": "voice/omg_m",
+   "rot": 6,
+   "color": "#e63946"
+  }
+ ]
+}
