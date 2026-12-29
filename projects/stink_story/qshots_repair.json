@@ -1,0 +1,128 @@
+[
+ {
+  "id": "n001_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) leaning over the stone railing and looking down at the water, curious face, on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun",
+  "seg": 1,
+  "ref": "byte1",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains, modern buildings, skyscrapers, tower blocks, Tower Bridge, cars"
+ },
+ {
+  "id": "n002_0",
+  "prompt": "close-up of Byte (the only stickman in an orange cap and teal hoodie) with watery eyes pulling the collar of his teal hoodie up over his nose, disgusted face, standing on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun",
+  "seg": 2,
+  "ref": "byte1",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains, forest, trees"
+ },
+ {
+  "id": "n002_1",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) with his hoodie pulled over his nose, green stink lines in the air around him, miserable face, on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun",
+  "seg": 2,
+  "ref": "byte1",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains, wooden bridge, modern buildings, skyscrapers, tower blocks, Tower Bridge, cars"
+ },
+ {
+  "id": "n003_0",
+  "prompt": "close-up of the murky brown water of the River Thames in 1858 London bubbling and thick with sludge, floating rubbish and old planks, a brick river wall and wooden barges behind, no people",
+  "seg": 3,
+  "ref": "blank",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains"
+ },
+ {
+  "id": "n004_0",
+  "prompt": "a crowded 1850s London street with tall brick houses, cobblestones, horse carts and gas lamps, six different stickman Londoners, each with a plain round white head, dot eyes and a small mouth, walking about: a man in a top hat and black coat, a woman in a blue bonnet and long grey dress, a boy in a flat cap, a woman in a white apron, a man in a brown bowler hat, a man in a green waistcoat",
+  "seg": 4,
+  "ref": "stick1",
+  "neg_add": "human face, realistic face, nose, skin colour, pink skin, wrinkles, beard, hair on women, giant character, stick figure without clothes, open mouth with teeth, modern buildings, skyscrapers, tower blocks, Tower Bridge, cars"
+ },
+ {
+  "id": "n005_0",
+  "prompt": "a huge gothic stone parliament building with tall towers standing right on the riverbank of the murky brown River Thames in 1858 London, old brick buildings and church spires around it, hazy summer sky, no people",
+  "seg": 5,
+  "ref": "blank",
+  "neg_add": "modern buildings, skyscrapers, tower blocks, Tower Bridge, cars"
+ },
+ {
+  "id": "n007_2",
+  "prompt": "a huge neat stack of red bricks piled high on a Victorian building site in 1860s London, wooden scaffolding, brick houses and chimneys behind, no people",
+  "seg": 7,
+  "ref": "blank",
+  "neg_add": "modern buildings, skyscrapers, tower blocks, Tower Bridge, cars"
+ },
+ {
+  "id": "n008_0",
+  "prompt": "Byte (the only stickman in an orange cap and teal hoodie) squeezing his nose shut between the finger and thumb of one hand and giving a thumbs-up with the other hand, determined grin, on an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun",
+  "seg": 8,
+  "ref": "byte1",
+  "neg_add": "nose, big nose, drip, extra hand, missing hand, modern buildings, skyscrapers, tower blocks, Tower Bridge, cars"
+ },
+ {
+  "id": "n017_0",
+  "prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes tearing a white card into small pieces with both hands, standing on a small wooden steamboat on the murky greenish-brown River Thames in 1858 London, old brick warehouses and barges along the banks",
+  "seg": 17,
+  "ref": "faraday",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains"
+ },
+ {
+  "id": "n017_1",
+  "prompt": "small pieces of white card dropping into the murky brown water of the River Thames in 1858 London, the side of a wooden boat and old brick warehouses behind, no people",
+  "seg": 17,
+  "ref": "blank",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains"
+ },
+ {
+  "id": "n018_0",
+  "prompt": "close-up of the murky brown water of the River Thames, a small white card fading out of sight just under the surface, the dark wooden side of a boat at the edge, no people",
+  "seg": 18,
+  "ref": "blank",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains, rocks, canyon"
+ },
+ {
+  "id": "n018_1",
+  "prompt": "Michael Faraday, a stickman man with dot eyes and a small mouth, a plain round white head, wavy grey hair, a brown frock coat, a white high collar with a black bow tie, and brown shoes leaning over the boat rail and staring down at the murky brown water in shock, on a small wooden steamboat on the murky greenish-brown River Thames in 1858 London, old brick warehouses and barges along the banks",
+  "seg": 18,
+  "ref": "faraday",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains"
+ },
+ {
+  "id": "n020_1",
+  "prompt": "the murky brown River Thames in 1858 London, greenish-brown sludge on the muddy banks, old wooden barges and brick warehouses, hazy heat, still brown and dirty, a dead fish floating, old church spires and smoky chimneys in the distance, no people",
+  "seg": 20,
+  "ref": "blank",
+  "neg_add": "modern buildings, skyscrapers, tower blocks, Tower Bridge, cars, suspension bridge, towers"
+ },
+ {
+  "id": "n022_0",
+  "prompt": "a dark Victorian London street at night with a thick greenish fog swirling between the brick houses, gas lamps glowing, plain shop fronts with blank boards and no signs, no people",
+  "seg": 22,
+  "ref": "blank",
+  "neg_add": "text, letters, sign, lettering, shop sign, writing"
+ },
+ {
+  "id": "n024_0",
+  "prompt": "three different Victorian stickman doctors, each with a plain round white head, dot eyes and a small mouth, in top hats and black coats: one with a grey moustache and a monocle, one with round spectacles, one with a red cravat, standing side by side and nodding together confidently in a wood-panelled room, all three facing the camera",
+  "seg": 24,
+  "ref": "stick1",
+  "neg_add": "human face, realistic face, nose, skin colour, pink skin, wrinkles, beard, faceless, blank face, missing eyes, missing mouth"
+ },
+ {
+  "id": "n027_1",
+  "prompt": "head-and-shoulders close-up of John Snow, a stickman man with dot eyes and a small mouth, a plain round white head, short neat dark brown hair, a black coat over a white shirt with a dark blue cravat, and black shoes, thoughtful face, in a Victorian doctor's study with bookshelves",
+  "seg": 27,
+  "ref": "snow",
+  "neg_add": "snow, winter, alley, mountains, full body"
+ },
+ {
+  "id": "n028_1",
+  "prompt": "three different Victorian stickman doctors, each with a plain round white head, dot eyes and a small mouth, in top hats and black coats: one with a grey moustache and a monocle, one with round spectacles, one with a red cravat, waving their hands dismissively and turning away in a wood-panelled room, every face showing dot eyes and a small mouth",
+  "seg": 28,
+  "ref": "stick1",
+  "neg_add": "human face, realistic face, nose, skin colour, pink skin, wrinkles, beard, faceless, blank face, missing eyes, missing mouth"
+ },
+ {
+  "id": "n034_1",
+  "prompt": "a narrow 1854 London street with brick houses, an old black iron water pump post on the pavement with NO handle at all, only a bare round stump where the handle used to be and a spout, no people",
+  "seg": 34,
+  "ref": "blank",
+  "neg_add": "pump handle, lever, long handle, curved handle"
+ }
+]
