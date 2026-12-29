@@ -44,8 +44,12 @@ def head_boxes(path):
     return boxes
 
 def keep_box(path):
-    """The union of all head + hat boxes, clipped to the picture."""
-    bs = head_boxes(path)
+    """The union of all head + hat boxes, clipped to the picture. A project can also name objects that must stay whole
+    (a sun, a raised trophy) in <scene_dir>/../keep.json: {"p1_a.png": [x0, y0, x1, y1]} as fractions of the picture."""
+    bs = list(head_boxes(path)); f = os.path.join(os.path.dirname(path), "..", "keep.json")
+    if os.path.exists(f):
+        k = json.load(open(f)).get(os.path.basename(path))
+        if k: w, h = _size(path); bs.append((k[0] * w, k[1] * h, k[2] * w, k[3] * h))
     if not bs: return None
     W, H = _size(path)
     return (max(0, min(b[0] for b in bs)), max(0, min(b[1] for b in bs)), min(W, max(b[2] for b in bs)), min(H, max(b[3] for b in bs)))
