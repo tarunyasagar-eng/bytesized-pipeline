@@ -99,8 +99,17 @@ FIX2 = {
  "n081_0": ("a giant modern tunnel boring machine inside a huge round concrete tunnel deep underground, bright work lights, "
             "no people at all", "people, workers, men, figures, hard hats"),
 }
+FIX3 = {  # third pass: still failing after repair 1/2 (seed 4242)
+ "n001_0": (f"one single lone stickman, {BYTE}, standing alone in the middle of {BRIDGE}, both hands on the stone railing, "
+            "leaning forward to look down at the river, curious face, nobody else on the bridge",
+            WATER + ", " + OLD + ", two people, second person, duplicate, twins, clone, two stickmen, crowd"),
+ "n049_0": ("a pile of bulging brown cloth money sacks tied with string beside tall neat stacks of gold coins seen from the side, "
+            "on a wooden desk in a Victorian office in 1858 London, bookshelves and a window behind, no people",
+            "dollar sign, $, symbols on coins, letters, text, numbers, writing, treasure chest, paper money"),
+}
 mk = lambda fix: [dict(shots[i], prompt=p, neg_add=n) for i, (p, n) in fix.items()]
 json.dump(mk(FIX), open(f"{D}/qshots_repair1.json", "w"), indent=1)
 json.dump(mk(FIX2), open(f"{D}/qshots_repair2.json", "w"), indent=1)
+json.dump(mk(FIX3), open(f"{D}/qshots_repair3.json", "w"), indent=1)
 json.dump(mk(FIX) + mk(FIX2), open(f"{D}/qshots_repair.json", "w"), indent=1)
 print(len(FIX), "+", len(FIX2), "repair shots")

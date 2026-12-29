@@ -1,0 +1,16 @@
+[
+ {
+  "id": "n001_0",
+  "prompt": "one single lone stickman, Byte (the only stickman in an orange cap and teal hoodie), standing alone in the middle of an old stone bridge over the murky brown River Thames in 1858 London, sailing barges on the water, smoky chimneys and old brick warehouses along the banks, hazy summer sun, both hands on the stone railing, leaning forward to look down at the river, curious face, nobody else on the bridge",
+  "seg": 1,
+  "ref": "byte1",
+  "neg_add": "clear water, blue water, blue river, sea, lake, desert, cactus, cacti, countryside, mountains, modern buildings, skyscrapers, tower blocks, Tower Bridge, cars, two people, second person, duplicate, twins, clone, two stickmen, crowd"
+ },
+ {
+  "id": "n049_0",
+  "prompt": "a pile of bulging brown cloth money sacks tied with string beside tall neat stacks of gold coins seen from the side, on a wooden desk in a Victorian office in 1858 London, bookshelves and a window behind, no people",
+  "seg": 49,
+  "ref": "blank",
+  "neg_add": "dollar sign, $, symbols on coins, letters, text, numbers, writing, treasure chest, paper money"
+ }
+]
