@@ -18,7 +18,7 @@
    "318 MILLION",
    "BRICKS?!"
   ],
-  "until": 1.85,
+  "until": 2.48,
   "y": 1210
  },
  "keywords": [],
@@ -31,84 +31,84 @@
   },
   {
    "img": "p1_a.png",
-   "at": 3.51,
+   "at": 4.16,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "c8_a.png",
-   "at": 6.583,
+   "at": 6.922,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "k2_a.png",
-   "at": 9.657,
+   "at": 9.684,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
    "img": "k3_a.png",
-   "at": 13.544,
+   "at": 13.68,
    "move": "drift_l",
    "group": 3,
    "transition": "cut"
   },
   {
    "img": "k3_a~close.png",
-   "at": 15.633,
+   "at": 15.76,
    "move": "drift_l",
    "group": 3,
    "transition": "cut"
   },
   {
    "img": "k4_a.png",
-   "at": 17.721,
+   "at": 17.84,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "k4_a~close.png",
-   "at": 20.011,
+   "at": 20.681,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "k5_a.png",
-   "at": 22.3,
+   "at": 23.523,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
    "img": "k6_a.png",
-   "at": 25.258,
+   "at": 26.422,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
    "img": "k7_a.png",
-   "at": 28.216,
+   "at": 29.322,
    "move": "drift_r",
    "group": 6,
    "transition": "cut"
   },
   {
    "img": "k8_a.png",
-   "at": 33.203,
+   "at": 34.993,
    "move": "drift",
    "group": 7,
    "transition": "cut"
   },
   {
    "img": "k0_a~close.png",
-   "at": 35.435,
+   "at": 37.275,
    "move": "drift",
    "group": 7,
    "transition": "cut"
@@ -122,7 +122,7 @@
    "rot": -6,
    "color": "#2a9d8f",
    "y": 1210,
-   "at": 1.85,
+   "at": 2.48,
    "dur": 1.44
   },
   {
@@ -132,7 +132,7 @@
    "rot": 6,
    "color": "#e63946",
    "y": 1210,
-   "at": 26.9,
+   "at": 27.98,
    "dur": 1.1
   }
  ]

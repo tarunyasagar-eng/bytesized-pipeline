@@ -10,6 +10,8 @@
   - `python pipeline/qwen_vo.py projects/<name> [projects/<name2> ...]` (Qwen3-TTS on a Kaggle GPU; one run can voice several projects).
     It is an original designed voice (`assets/voice_refs/dry_storyteller.flac` + `.txt`), nobody's clone. Never clone a real person's voice.
   - Shorts: `make_short_from_long.py <short> --script-only` for each, one `qwen_vo.py ... --short --tempo 1.08` run for all, then `make_short_from_long.py <short>`.
+  - Names: a name the voice says wrong gets a phonetic spelling in `assets/voice_refs/say.json` ("Bazalgette" was spoken "Bazal-get").
+    Speech-to-text hides this by writing the correct spelling, so check every unusual name in a new script separately, before the render.
   - It speaks at about 173 words a minute: a 10-minute long video is about 1,600 words.
   - Older voices (Kokoro Michael, Chatterbox) are only a fallback if the owner agrees.
     Never use the edge voice through this environment's proxy: WebSockets get cut off, which repeated and dropped lines.
