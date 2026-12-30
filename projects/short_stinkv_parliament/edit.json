@@ -18,7 +18,7 @@
    "TOO SMELLY",
    "TO WORK?!"
   ],
-  "until": 2.19
+  "until": 2.22
  },
  "keywords": [],
  "shots": [
@@ -30,77 +30,77 @@
   },
   {
    "img": "p1_a.png",
-   "at": 3.507,
+   "at": 3.559,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "p1_a~close.png",
-   "at": 6.135,
+   "at": 6.137,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "p2_a.png",
-   "at": 8.762,
+   "at": 8.715,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
    "img": "p3_a.png",
-   "at": 10.885,
+   "at": 11.033,
    "move": "drift_l",
    "group": 3,
    "transition": "cut"
   },
   {
    "img": "p0_a~close.png",
-   "at": 12.947,
+   "at": 12.986,
    "move": "drift_l",
    "group": 3,
    "transition": "cut"
   },
   {
    "img": "p5_a.png",
-   "at": 15.009,
+   "at": 14.939,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "p5_a~close.png",
-   "at": 17.931,
+   "at": 17.73,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "p6_a.png",
-   "at": 20.852,
+   "at": 20.521,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
    "img": "p2_a~close.png",
-   "at": 24.423,
+   "at": 24.019,
    "move": "drift_r",
    "group": 6,
    "transition": "cut"
   },
   {
    "img": "p0_a.png",
-   "at": 26.892,
+   "at": 26.383,
    "move": "drift_r",
    "group": 6,
    "transition": "cut"
   },
   {
    "img": "p8_a.png",
-   "at": 29.361,
+   "at": 28.747,
    "move": "drift",
    "group": 7,
    "transition": "cut"
@@ -113,7 +113,7 @@
    "sfx": "voice/omg_m",
    "rot": -6,
    "color": "#e63946",
-   "at": 2.19,
+   "at": 2.22,
    "dur": 1.1,
    "y": 285
   },
@@ -123,7 +123,7 @@
    "sfx": "voice/what_m",
    "rot": 6,
    "color": "#e63946",
-   "at": 23.42,
+   "at": 23.0,
    "dur": 1.0,
    "y": 285
   }

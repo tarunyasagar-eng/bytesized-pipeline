@@ -18,7 +18,7 @@
    "BEER BEAT",
    "CHOLERA?!"
   ],
-  "until": 2.6
+  "until": 3.16
  },
  "keywords": [],
  "shots": [
@@ -30,77 +30,77 @@
   },
   {
    "img": "b1_a.png",
-   "at": 3.626,
+   "at": 4.179,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "b1_a~close.png",
-   "at": 7.441,
+   "at": 7.692,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "b3_a.png",
-   "at": 11.256,
+   "at": 11.206,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
    "img": "b4_a.png",
-   "at": 14.079,
+   "at": 14.406,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
    "img": "b5_a.png",
-   "at": 16.901,
+   "at": 17.606,
    "move": "drift_l",
    "group": 3,
    "transition": "cut"
   },
   {
    "img": "b0_a~close.png",
-   "at": 19.982,
+   "at": 21.243,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "b6_a.png",
-   "at": 22.886,
+   "at": 24.294,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "b6_a~close.png",
-   "at": 25.789,
+   "at": 27.346,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
    "img": "b0_a.png",
-   "at": 28.661,
+   "at": 30.108,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
    "img": "b7_a.png",
-   "at": 31.533,
+   "at": 32.871,
    "move": "drift_r",
    "group": 6,
    "transition": "cut"
   },
   {
    "img": "b8_a.png",
-   "at": 36.955,
+   "at": 38.011,
    "move": "drift",
    "group": 7,
    "transition": "cut"
@@ -113,7 +113,7 @@
    "sfx": "voice/what_m",
    "rot": -6,
    "color": "#e63946",
-   "at": 2.6,
+   "at": 3.16,
    "dur": 1.0,
    "y": 285
   },
@@ -123,7 +123,7 @@
    "sfx": "voice/wow_m",
    "rot": 6,
    "color": "#2a9d8f",
-   "at": 35.44,
+   "at": 36.48,
    "dur": 1.29,
    "y": 285
   }

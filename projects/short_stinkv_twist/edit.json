@@ -18,7 +18,7 @@
    "RIGHT FIX,",
    "WRONG REASON?!"
   ],
-  "until": 2.55,
+  "until": 2.6,
   "y": 1210
  },
  "keywords": [],
@@ -31,70 +31,70 @@
   },
   {
    "img": "t1_a.png",
-   "at": 3.561,
+   "at": 3.623,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "t1_a~close.png",
-   "at": 6.534,
+   "at": 6.848,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "p1_a~close.png",
-   "at": 9.508,
+   "at": 10.073,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
    "img": "k5_a.png",
-   "at": 12.239,
+   "at": 13.172,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
    "img": "t3_a.png",
-   "at": 14.97,
+   "at": 16.272,
    "move": "drift_l",
    "group": 3,
    "transition": "cut"
   },
   {
    "img": "t4_a.png",
-   "at": 18.525,
+   "at": 19.357,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "t5_a.png",
-   "at": 21.681,
+   "at": 22.422,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "k3_a.png",
-   "at": 24.838,
+   "at": 25.488,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
    "img": "t6_a.png",
-   "at": 27.061,
+   "at": 27.896,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
    "img": "t8_a.png",
-   "at": 29.284,
+   "at": 30.305,
    "move": "drift_r",
    "group": 6,
    "transition": "cut"
@@ -108,7 +108,7 @@
    "rot": -6,
    "color": "#e63946",
    "y": 1210,
-   "at": 2.55,
+   "at": 2.6,
    "dur": 1.0
   },
   {
@@ -118,7 +118,7 @@
    "rot": 6,
    "color": "#e63946",
    "y": 1210,
-   "at": 17.21,
+   "at": 18.02,
    "dur": 1.1
   }
  ]

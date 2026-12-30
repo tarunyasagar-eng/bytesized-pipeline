@@ -18,7 +18,7 @@
    "SHARKS",
    "IN LONDON?!"
   ],
-  "until": 2.17
+  "until": 2.3
  },
  "keywords": [],
  "shots": [
@@ -30,84 +30,84 @@
   },
   {
    "img": "s1_a.png",
-   "at": 3.17,
+   "at": 3.321,
    "move": "drift_r",
    "group": 1,
    "transition": "cut"
   },
   {
    "img": "s2_a.png",
-   "at": 7.355,
+   "at": 7.979,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
    "img": "s3_a.png",
-   "at": 10.105,
+   "at": 10.645,
    "move": "drift",
    "group": 2,
    "transition": "cut"
   },
   {
    "img": "s2_a~close.png",
-   "at": 12.855,
+   "at": 13.311,
    "move": "drift_l",
    "group": 3,
    "transition": "cut"
   },
   {
    "img": "s4_a.png",
-   "at": 14.591,
+   "at": 15.34,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "s4_a~close.png",
-   "at": 17.597,
+   "at": 18.059,
    "move": "pull",
    "group": 4,
    "transition": "cut"
   },
   {
    "img": "s6_a.png",
-   "at": 20.603,
+   "at": 20.778,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
    "img": "s7_a.png",
-   "at": 23.687,
+   "at": 23.821,
    "move": "push",
    "group": 5,
    "transition": "cut"
   },
   {
    "img": "s9_a.png",
-   "at": 26.771,
+   "at": 26.864,
    "move": "drift_r",
    "group": 6,
    "transition": "cut"
   },
   {
    "img": "s9_a~close.png",
-   "at": 29.604,
+   "at": 29.889,
    "move": "drift_r",
    "group": 6,
    "transition": "cut"
   },
   {
    "img": "s0_a~close.png",
-   "at": 32.437,
+   "at": 32.913,
    "move": "drift",
    "group": 7,
    "transition": "cut"
   },
   {
    "img": "s0_a.png",
-   "at": 35.252,
+   "at": 35.678,
    "move": "drift",
    "group": 7,
    "transition": "cut"
@@ -120,7 +120,7 @@
    "sfx": "voice/what_m",
    "rot": -6,
    "color": "#e63946",
-   "at": 2.17,
+   "at": 2.3,
    "dur": 1.0,
    "y": 285
   },
@@ -130,7 +130,7 @@
    "sfx": "voice/wow_m",
    "rot": 6,
    "color": "#2a9d8f",
-   "at": 25.22,
+   "at": 25.33,
    "dur": 1.29,
    "y": 285
   }

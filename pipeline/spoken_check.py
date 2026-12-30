@@ -59,7 +59,7 @@ SPELLING = {"centimeters": "centimetres", "kilometers": "kilometres", "millimete
             "story": "storey", "gray": "grey", "neighbors": "neighbours", "neighbor": "neighbour", "tons": "tonnes", "ton": "tonne",
             "mustache": "moustache", "mustaches": "moustaches", "fertilizer": "fertiliser", "center": "centre", "centers": "centres", "siwa": "sihwa", "shiwa": "sihwa"}
 # True homophones (identical pronunciation) that speech-to-text picks between by guessing the meaning.
-HOMOPHONE = {"breaking": "braking", "break": "brake", "breaks": "brakes"}
+HOMOPHONE = {"breaking": "braking", "break": "brake", "breaks": "brakes", "marx": "marks"}
 # Whisper spells uncommon names by sound; these are the same spoken word. Only names go here, never ordinary words.
 SOUNDALIKE = {"appert": {"apert", "upper", "apper"}, "bryan": {"brian"}, "beechey": {"beachy", "beechy", "beachey"},
               "yeates": {"yates", "yeats"}, "durand": {"durant", "duran"}, "donkin": {"dunkin", "donkey"}, "lyman": {"leiman", "lymon"},

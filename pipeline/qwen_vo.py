@@ -5,6 +5,8 @@ takes that say exactly the script's words count, and of those the one closest to
 Several projects (e.g. all Shorts of a week) go through one GPU run.
 usage: python pipeline/qwen_vo.py projects/<a> [projects/<b> ...] [--slug bytesized-qwen-vo] [--attach] [--tempo 1.0] [--redo]
        python pipeline/qwen_vo.py projects/<a> --join          (no GPU: rebuild vo.wav from takes already downloaded)
+A name the voice says wrong goes in assets/voice_refs/say.json. Speech-to-text often writes the right spelling anyway, so check
+new names by ear or with a spectrogram.
 --redo voices only the lines that have no good take yet; --only 003,007 voices those lines again."""
 import argparse, base64, glob, hashlib, json, os, shutil, sys, time
 import numpy as np
@@ -21,13 +23,17 @@ ap.add_argument("--keep", type=int, default=3); ap.add_argument("--tries", type=
 names = {os.path.basename(os.path.abspath(p)): os.path.abspath(p) for p in a.projects}
 Sc = {n: json.load(open(os.path.join(p, "script.json"))) for n, p in names.items()}
 sha = lambda t: hashlib.sha1(t.encode()).hexdigest()[:8]
-items = [{"k": f"{n}__{i:03d}_{sha(g['text'])}", "text": g["text"]} for n in names for i, g in enumerate(Sc[n]["segments"])]
+SAY = json.load(open(os.path.join(REFS, "say.json")))   # names the voice gets wrong -> how to spell them for it (captions keep the real name)
+def say(t):
+    for w, how in SAY.items(): t = t.replace(w, how)
+    return t
+items = [{"k": f"{n}__{i:03d}_{sha(say(g['text']))}", "text": g["text"], "say": say(g["text"])} for n in names for i, g in enumerate(Sc[n]["segments"])]
 def takes(k):
     """good takes of a line, checked with the current spoken_check rules"""
-    n = k.split("__")[0]; text = next(it["text"] for it in items if it["k"] == k); res = []
+    n = k.split("__")[0]; it = next(it for it in items if it["k"] == k); text = it["text"]; res = []
     for j in sorted(glob.glob(os.path.join(names[n], "qwen_vo", k + "_*.json"))):
         m = json.load(open(j)); nw = len(text.split())
-        if same_words(text, m["heard"]) and (nw < 4 or 1.2 <= nw / m["dur"] <= 6.0): res.append(dict(m, path=j[:-5] + ".flac"))
+        if (same_words(text, m["heard"]) or same_words(it["say"], m["heard"])) and (nw < 4 or 1.2 <= nw / m["dur"] <= 6.0): res.append(dict(m, path=j[:-5] + ".flac"))
     return res
 if not a.join:
     todo = items
@@ -64,7 +70,7 @@ for n, it in enumerate(C["items"]):
         if good >= C["keep"]: break
         try:
             seed = C["seed"] + 7 + 7919 * tr; torch.manual_seed(seed)
-            w, sr = m.generate_voice_clone(text=it["text"], language="English", voice_clone_prompt=prompt, max_new_tokens=int(12.5 * (nw / 1.5 + 5)))
+            w, sr = m.generate_voice_clone(text=it["say"], language="English", voice_clone_prompt=prompt, max_new_tokens=int(12.5 * (nw / 1.5 + 5)))
             w = np.asarray(w[0], np.float32); nz = np.where(np.abs(w) > 0.02 * np.abs(w).max())[0]
             if len(nz) == 0: continue
             w = w[max(0, nz[0] - int(0.03 * sr)): nz[-1] + int(0.08 * sr)]; y16 = librosa.resample(w, orig_sr=sr, target_sr=16000)
@@ -75,7 +81,7 @@ for n, it in enumerate(C["items"]):
             quiet = 0; run = 0
             for q in librosa.feature.rms(y=y16, frame_length=640, hop_length=320)[0] < 0.02 * np.abs(y16).max():
                 run = run + 1 if q else 0; quiet = max(quiet, run)
-            ok = same_words(it["text"], heard); good += ok
+            ok = same_words(it["text"], heard) or same_words(it["say"], heard); good += ok
             sf.write(f"{OUT}/{it['k']}_{seed}.flac", w, sr)
             json.dump({"heard": heard, "words": words, "dur": len(w) / sr, "pitch": pitch, "quiet": quiet * 0.02, "seed": seed}, open(f"{OUT}/{it['k']}_{seed}.json", "w"))
             if not ok: print(f"retry {it['k']} try {tr}: {heard!r}", flush=True)
