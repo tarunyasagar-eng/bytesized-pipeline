@@ -18,3 +18,4 @@ projects/*/voice_test/*.log
 projects/*/chatterbox_vo*/
 projects/train_bg/kept/*.png
 projects/voice_audition/clips/
+projects/*/qwen_vo/

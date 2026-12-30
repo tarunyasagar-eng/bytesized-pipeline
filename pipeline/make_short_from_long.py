@@ -5,11 +5,13 @@ projects/<short>/short.json:
    "segments": [{"text": "...", "imgs": ["c035_0_a.png", ...]}, ...]}
 Steps: script.json -> tts.py (vo.wav, words.json) -> edit.json (every image used, segment split evenly, hard cuts,
 one camera move per segment) -> music_curious.py.  Then: python pipeline/assemble.py projects/<short>
-usage: python pipeline/make_short_from_long.py projects/<short> [--rate +12%]"""
+Channel voice: 1) --script-only for every Short  2) qwen_vo.py projects/<short1> projects/<short2> ... (one GPU run)  3) this script again.
+usage: python pipeline/make_short_from_long.py projects/<short> [--script-only]"""
 import argparse, json, os, subprocess, sys
 ap = argparse.ArgumentParser(); ap.add_argument("proj"); ap.add_argument("--rate", default="+12%")
-ap.add_argument("--engine", default="kokoro", choices=["kokoro", "edge"]); ap.add_argument("--voice", default="am_michael")
-ap.add_argument("--pace", default="1.08"); a = ap.parse_args()
+ap.add_argument("--script-only", action="store_true")
+ap.add_argument("--engine", default="qwen", choices=["qwen", "kokoro", "edge"]); ap.add_argument("--voice", default="am_michael")
+ap.add_argument("--pace", default="1.08"); ap.add_argument("--tempo", default="1.08", help="qwen voice: speed-up for Shorts"); a = ap.parse_args()
 P = lambda f: os.path.join(a.proj, f)
 S = json.load(open(P("short.json")))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -28,8 +30,11 @@ if bad: sys.exit("react overlays must use {'after': <segment index>} so they pla
 json.dump({"title": S["title"], "voice": S.get("voice", "en-US-BrianNeural"),
            "segments": [dict({"text": s["text"]}, **({"pause": round(clip_len(REACT_AFTER[i]["sfx"]) + 0.25, 2)} if i in REACT_AFTER else {}))
                         for i, s in enumerate(S["segments"])]}, open(P("script.json"), "w"), indent=1)
+if a.script_only: sys.exit()
 py = sys.executable; here = os.path.dirname(os.path.abspath(__file__))
 tts_cmd = [py, os.path.join(here, "tts.py"), a.proj] + (["--engine", "kokoro", "--voice", a.voice, "--pace", a.pace] if a.engine == "kokoro" else ["--rate", a.rate])
+if a.engine == "qwen":   # the channel voice: takes come from one GPU run for all Shorts, here they are only joined
+    tts_cmd = [py, os.path.join(here, "qwen_vo.py"), a.proj, "--join", "--short", "--tempo", str(S.get("tempo", a.tempo))]
 subprocess.run(tts_cmd, check=True)
 Wd = json.load(open(P("words.json"))); seg_t = Wd["seg_t"] + [Wd["total"] + 0.5]
 MOVES = ["push", "drift_r", "drift", "drift_l", "pull"]

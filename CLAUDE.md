@@ -6,10 +6,14 @@
   - During curation, **reject any image with a human-style face** (e.g. clock_story c041, d057, d058, d062, d063, d064 would fail).
 - Recurring cast from `characters.json` (Byte, Nova, Boss, Gramps); keep continuity.
 - White captions. Energetic voice. Long-form gets the longer description format with chapters and sources.
-- **Voice and music (owner-approved, money video, 2026-11-29):**
-  - Voiceover: offline Kokoro voice Michael, generated with `tts.py --engine kokoro --voice am_michael`.
+- **Voice (owner's pick, 2026-12-30: voice A, "dry storyteller")** for long videos and Shorts:
+  - `python pipeline/qwen_vo.py projects/<name> [projects/<name2> ...]` (Qwen3-TTS on a Kaggle GPU; one run can voice several projects).
+    It is an original designed voice (`assets/voice_refs/dry_storyteller.flac` + `.txt`), nobody's clone. Never clone a real person's voice.
+  - Shorts: `make_short_from_long.py <short> --script-only` for each, one `qwen_vo.py ... --short --tempo 1.08` run for all, then `make_short_from_long.py <short>`.
+  - It speaks at about 173 words a minute: a 10-minute long video is about 1,600 words.
+  - Older voices (Kokoro Michael, Chatterbox) are only a fallback if the owner agrees.
     Never use the edge voice through this environment's proxy: WebSockets get cut off, which repeated and dropped lines.
-  - Dynamic pacing (`kokoro_speed`): explanations fast; questions, punchlines and "..." beats slow; a breath before chapters.
+- **Narration and music (owner-approved, money video, 2026-11-29):**
   - Add short re-hook lines at chapter ends.
   - Music: `music_explainer.py --style groove` (original synthesis).
   - Mix: `music_volume` 0.075, `vo_volume` 1.15 (set in `build_edit_long.py`). The owner does not like the synthwave bed.
@@ -19,7 +23,7 @@
     and a teaser of the weirdest payoffs.
   - Keep re-hooks between chapters; never dry.
   - Byte is the on-screen "you", but the narration speaks to the viewer.
-  - Long-form target is **about 10 minutes**: about 1,800 words with `tts.py --rate=+0%` (1,600 words came out at 8.9 min).
+  - Long-form target is **about 10 minutes** (word count: see Voice).
 - **Visuals match the narration exactly:** show what the line says. Add no extra characters unless the line mentions people.
 - **Movie-style continuity (owner, 2026-12-12):** plan each video like a movie.
   - Add characters only when the script demands them (a person the narration talks about). Never add cast members
